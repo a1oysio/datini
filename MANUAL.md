@@ -499,7 +499,21 @@ python -m exchanges.foggia.olivicoli --dest data/foggia-olivicoli   # ~100 PDF
 python -m pipeline.rebuild --exchange foggia-olivicoli
 ```
 
-### Una terza borsa
+### Torino
+
+Anche Torino passa per `pipeline/bologna.py`, via `pipeline/torino.py`. I link ai
+listini si leggono da un'unica pagina; il testo dei PDF si legge per coordinate.
+Le diciture diverse dello stesso prodotto si uniscono in
+`exchanges/torino/aliases.py`; le date sbagliate nella fonte in `_MISDATED` del
+parser.
+
+```bash
+python -m exchanges.torino.fetcher --dest data/torino     # ~770 PDF, ~30 minuti
+python -m pipeline.rebuild --exchange torino
+python -m tests.test_torino
+```
+
+### Un'altra borsa ancora
 
 Perché un'altra borsa arrivi fino ai CSV serve:
 

@@ -10,6 +10,8 @@ I dati nella cartella dataset/ seguono invece la licenza
 La CC BY 4.0 riguarda dataset/verona/.  I dati di dataset/bologna/ vengono
 dai listini pubblici e di libera consultazione della Borsa Merci di Bologna:
 chiunque può usarli citando la fonte. Vedi dataset/bologna/README.md.
+I dati di dataset/torino/ seguono la licenza dichiarata dalla Camera di
+commercio di Torino, CC BY-NC-ND 3.0 Italia. Vedi dataset/torino/README.md.
 
 Fonte
 -----

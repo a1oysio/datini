@@ -1,0 +1,13 @@
+{
+  "name": "Borsa Merci di Torino",
+  "place": "Torino",
+  "publisher": "Camera di commercio di Torino",
+  "source_url": "https://www.to.camcom.it/borsa-merci-di-torino",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di commercio di Torino",
+  "description": "Listino settimanale dei prezzi all'ingrosso accertati alla Borsa Merci di Torino: frumenti, farine e cascami, mais e cereali minori, semi oleosi e farine di estrazione, risi e legumi, sementi, foraggi, anticrittogamici e fertilizzanti. Dal 2011.",
+  "notes": [
+    "Le voci sono quelle del listino: quando cambia una caratteristica (proteine, peso specifico, titolo) nasce una voce nuova e la vecchia si ferma.",
+    "Prezzi in euro per tonnellata, base Torino, I.V.A. esclusa; fertilizzanti e anticrittogamici franco magazzino rivenditore. I sacchi sono quotati a pezzi e non hanno unità.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino della Camera di commercio di Torino."
+  ]
+}

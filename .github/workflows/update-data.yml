@@ -74,6 +74,11 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange foggia-olivicoli
 
+      - name: Scarica i listini nuovi di Torino
+        id: torino
+        continue-on-error: true
+        run: python -m pipeline.update --exchange torino
+
       # Prodotti petroliferi di Verona: stessa regola di Bologna, un guasto qui
       # non ferma le borse ma fa fallire il workflow dopo il commit.
       - name: Scarica le rilevazioni nuove dei petroliferi
@@ -106,10 +111,10 @@ jobs:
           git commit -m "$messaggio"
           git push
 
-      - name: Fa valere i guasti di Bologna, Foggia (cereali e olivicoli) e dei petroliferi
-        if: steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.energia.outcome == 'failure'
+      - name: Fa valere i guasti di Bologna, Foggia (cereali e olivicoli), Torino e dei petroliferi
+        if: steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure'
         run: |
-          echo "Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, petroliferi: ${{ steps.energia.outcome }}. Vedi i passi sopra."
+          echo "Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

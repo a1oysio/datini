@@ -8,7 +8,8 @@ esclusivamente il listino pubblicato dalla Camera di Commercio competente.
 
 Le sezioni che seguono descrivono la Borsa Merci di Verona. Le particolarità dei
 listini PDF di Bologna sono in
-[`dataset/bologna/README.md`](dataset/bologna/README.md).
+[`dataset/bologna/README.md`](dataset/bologna/README.md). I listini di Torino
+sono in [`dataset/torino/README.md`](dataset/torino/README.md).
 
 ## Cosa il progetto modifica rispetto alla fonte
 

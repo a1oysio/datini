@@ -32,6 +32,7 @@ li mantiene aggiornati.
 | Borsa Merci di Bologna | AGER per la Camera di Commercio di Bologna, listini PDF | 2004 | frumenti, granoturco, cereali minori, farine, semi oleosi, risi, foraggi, sementi | [`dataset/bologna/`](dataset/bologna/README.md) |
 | Borsa Merci di Foggia | Camera di Commercio di Foggia, listini PDF | 2021 | grano duro, grano tenero, cereali minori e legumi, granoturco, foraggi, semole e farine, cruscami, paste | [`dataset/foggia/`](dataset/foggia/README.md) |
 | Prodotti olivicoli di Foggia | Camera di Commercio di Foggia, listini PDF | 2024 | olio extravergine, vergine e lampante, DOP e IGP, olive da olio e da mensa | [`dataset/foggia-olivicoli/`](dataset/foggia-olivicoli/README.md) |
+| Borsa Merci di Torino | Camera di commercio di Torino, listini PDF | 2011 | frumenti, farine, mais, semi oleosi, risi, legumi, sementi, foraggi, anticrittogamici, fertilizzanti | [`dataset/torino/`](dataset/torino/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -96,7 +97,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://a1oysio.github.io/datini/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -118,7 +119,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona, PDF di Bologna e Foggia)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona, PDF di Bologna, Foggia e Torino)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -130,7 +131,7 @@ sugli stessi dati producono CSV identici byte per byte (in `meta.json` cambia
 solo `generated_at`).
 
 Dipendenze minime: `requests` per lo scaricamento e `pdftotext`
-(`poppler-utils`) per i listini PDF di Bologna e Foggia. Parsing, validazione e
+(`poppler-utils`) per i listini PDF di Bologna, Foggia e Torino. Parsing, validazione e
 pubblicazione usano solo la libreria standard.
 
 ## Aggiornamento automatico
@@ -170,7 +171,8 @@ Codice: [MIT](LICENSE). Dati di Verona (borsa merci e prodotti petroliferi):
 dai listini pubblici e di libera consultazione della borsa: chiunque può usarli
 citando la fonte, vedi [`dataset/bologna/README.md`](dataset/bologna/README.md). Lo
 stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
-[`dataset/foggia/README.md`](dataset/foggia/README.md).
+[`dataset/foggia/README.md`](dataset/foggia/README.md). I dati di Torino hanno una licenza
+più restrittiva, CC BY-NC-ND 3.0 IT: vedi [`dataset/torino/README.md`](dataset/torino/README.md).
 
 Questa è una ricostruzione non ufficiale: per usi contrattuali, fiscali o legali
 fa fede esclusivamente il listino pubblicato dalla Camera di Commercio.

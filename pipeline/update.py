@@ -21,6 +21,7 @@ Tutto questo e' Verona, che resta la borsa predefinita.  Le altre hanno fonti
 fatte diversamente e ognuna ha il suo modulo:
 
     python -m pipeline.update --exchange bologna         # vedi pipeline/bologna.py
+    python -m pipeline.update --exchange torino          # vedi pipeline/torino.py
     python -m pipeline.update --exchange verona-energia  # vedi pipeline/energia.py
 """
 from __future__ import annotations
@@ -175,7 +176,7 @@ def update(dataset: Path, staging: Path, start: int | None = None,
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "verona-energia"],
+    ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "torino", "verona-energia"],
                     default="verona")
     ap.add_argument("--dataset", type=Path, default=None)
     ap.add_argument("--staging", type=Path, default=None,
@@ -199,6 +200,9 @@ def main() -> int:
     if args.exchange in ("foggia", "foggia-olivicoli"):
         from pipeline import foggia
         return foggia.main_update(args)
+    if args.exchange == "torino":
+        from pipeline import torino
+        return torino.main_update(args)
     if args.exchange == "verona-energia":
         from pipeline import energia
         return energia.main_update(args)

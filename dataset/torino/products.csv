@@ -1,0 +1,272 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,"Frumento di forza 78/80, prot. 14% W>350 um. 14% imp. 1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2010-12-30,2017-06-29,314,284
+2,"Panificabile superiore 76/79, prot.14% W>250 um.14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2010-12-30,2015-01-29,196,178
+3,"Panificabile 76/78, prot. 12% W>150 um. 14% imp. 1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2010-12-30,2014-07-03,170,160
+4,"Biscottiero 74/77, prot. 11% W>90 um. 14% imp. 1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2010-12-30,2014-07-03,170,152
+5,Altri usi 65/70,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2010-12-30,2014-07-24,173,43
+6,Canadese a) Western Red Spring n.2 c.e.1% prot.15%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2026-12-10,769,715
+7,Canadese b) Utility c.e. 2%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2026-12-10,769,0
+8,Statunitense: NorthernSpring c.e.2% prot.15%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2026-12-10,769,747
+9,Francese base 76/78 c.e. 2% um.15%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2014-08-07,175,154
+10,Francese base 76 c.e.2% um.15% F.co Modane,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2014-08-07,175,0
+11,"Comunitario tenero p.s.72/73 c.e.2% um.15,5%",1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2010-12-30,2014-08-07,175,0
+12,Ad alto tenore di glutine (sacco carta) - tipo 00 W 300 prot. 13,1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2015-01-22,195,192
+13,"Ad alto tenore di glutine (sacco carta) - """" 00 W 250 prot. 12",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2015-01-22,195,192
+14,"Ad alto tenore di glutine (sacco carta) - """" 00 W 180 prot. 11",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2015-01-22,195,192
+15,A caratteristiche minime di glutine (nazionali sacco carta) - tipo 00 granito,1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2026-12-10,769,747
+16,Semola con caratteristiche di legge rinfusa,1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2026-12-10,769,768
+17,Semola con caratteristiche sup. ai min. di legge rinfusa,1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2010-12-30,2026-12-10,769,768
+18,Farinetta - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2023-07-06,603,0
+19,Farinetta - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2023-07-06,603,0
+20,Farinaccio - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,768
+21,Farinaccio - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,726,725
+22,Tritello - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,768
+23,Tritello - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,726,725
+24,Crusca / cruschello - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,768
+25,Crusca / cruschello - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,726,725
+26,Crusca - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2012-01-12,50,50
+27,Crusca - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2012-01-12,50,50
+28,Estero - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,0
+29,Cubettato nazionale,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,0
+30,Germe,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2010-12-30,2026-12-10,769,768
+31,Farinetta rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento duro,EUR/t,2010-12-30,2026-12-10,769,0
+32,Farinaccio rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento duro,EUR/t,2010-12-30,2026-12-10,769,697
+33,Tritello rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento duro,EUR/t,2010-12-30,2026-12-10,769,697
+34,Cruschello rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento duro,EUR/t,2010-12-30,2026-12-10,769,697
+35,Cubettato rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento duro,EUR/t,2010-12-30,2026-12-10,769,0
+36,Bramata,1° GRUPPO > FARINE E CASCAMI > Farine di mais,EUR/t,2010-12-30,2026-12-10,769,768
+37,Fioretto,1° GRUPPO > FARINE E CASCAMI > Farine di mais,EUR/t,2010-12-30,2026-12-10,769,768
+38,Nostrana,1° GRUPPO > FARINE E CASCAMI > Farine di mais,EUR/t,2010-12-30,2012-01-12,50,0
+39,Farinetta (macinazione integrale ibrido),1° GRUPPO > FARINE E CASCAMI > Farine di mais,EUR/t,2010-12-30,2014-01-02,145,144
+40,Germe b.20% grassi s.t.q.,1° GRUPPO > FARINE E CASCAMI > Cascami di mais,EUR/t,2010-12-30,2026-12-10,769,768
+41,Germe tal quale,1° GRUPPO > FARINE E CASCAMI > Cascami di mais,EUR/t,2010-12-30,2026-12-10,769,0
+42,"Nazionale - comune, ibrido essiccato",2° GRUPPO > Granoturco/mais,EUR/t,2010-12-30,2026-12-10,768,767
+43,Estero - Yellow corn,2° GRUPPO > Granoturco/mais,EUR/t,2010-12-30,2011-12-29,48,0
+44,Estero - Plata,2° GRUPPO > Granoturco/mais,EUR/t,2010-12-30,2011-12-29,48,0
+45,Estero - Brasiliano,2° GRUPPO > Granoturco/mais,EUR/t,2010-12-30,2013-11-21,140,0
+46,Estero - Francese,2° GRUPPO > Granoturco/mais,EUR/t,2010-12-30,2013-11-21,140,34
+47,Nazionale base p.s. 60/62%,2° GRUPPO > Orzo,EUR/t,2010-12-30,2018-06-14,361,106
+48,Nazionale pesante p.s. 63/65%,2° GRUPPO > Orzo,EUR/t,2010-12-30,2018-06-21,362,234
+49,Estero - comunitario,2° GRUPPO > Orzo,EUR/t,2010-12-30,2026-12-10,769,0
+50,Francese a) comune p.s. 63/65%,2° GRUPPO > Orzo,EUR/t,2010-12-30,2018-07-12,365,311
+51,Francese b) pesante p.s. 66/70%,2° GRUPPO > Orzo,EUR/t,2010-12-30,2026-07-09,415,381
+52,Nazionale p.s. 40% 45%,2° GRUPPO > Avena,EUR/t,2010-12-30,2016-09-08,274,24
+53,Estera - Tedesca,2° GRUPPO > Avena,EUR/t,2010-12-30,2026-12-10,769,75
+54,Estera - Francese bianca p.s. 50/52%,2° GRUPPO > Avena,EUR/t,2010-12-30,2021-08-05,510,424
+55,Estera - Francese nera p.s. 50/52%,2° GRUPPO > Avena,EUR/t,2010-12-30,2021-08-05,510,441
+56,Di soia nazionale,2° GRUPPO > Semi oleosi,EUR/t,2010-12-30,2026-12-10,769,632
+57,Di soia estera,2° GRUPPO > Semi oleosi,EUR/t,2010-12-30,2026-12-10,769,435
+58,Semi di cotone,2° GRUPPO > Semi oleosi,EUR/t,2010-12-30,2020-09-10,466,451
+59,Di girasole (rif. 28% s.t.q.) nazionale,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2018-12-20,385,385
+60,Di girasole (rif. 26/28% s.t.q.) produzione estera in pellet,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2026-12-10,769,211
+61,Semi di soia integrale tostata,2° GRUPPO > Semi oleosi,EUR/t,2010-12-30,2026-12-10,769,768
+62,Di soia tostata - nazionale a) prot. 44% s.t.q.,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2016-07-07,267,267
+63,"Di soia tostata - nazionale b) "" 48% """,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2016-07-07,267,134
+64,Di soia tostata - estera a) Argentina 42% s.t.q.pellets,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2016-07-07,267,0
+65,Di soia tostata - estera b) Argentina (farina 44% s.t.q.),2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2016-07-07,267,267
+66,Di soia proteica estera,2° GRUPPO > Farine di estrazione,EUR/t,2010-12-30,2016-07-07,267,267
+67,Di erba med. pellet prot. 16% stq cellulosa 25% stq,2° GRUPPO > Farina disidr.,EUR/t,2010-12-30,2026-12-10,769,749
+68,Di erba med. pellet prot.10% stq cellulosa 30% stq,2° GRUPPO > Farina integrale,EUR/t,2010-12-30,2026-12-10,769,0
+69,Di barbabietola in pellet,2° GRUPPO > Polpe essiccate,EUR/t,2010-12-30,2026-12-10,769,768
+70,Glutine di mais prot. 58% s.t.q.,2° GRUPPO > Amidi,EUR/t,2010-12-30,2026-12-10,769,768
+71,Semola glutinata di mais,2° GRUPPO > Amidi,EUR/t,2010-12-30,2026-12-10,769,768
+72,Superfini - Arborio,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+73,Superfini - Baldo,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+74,Superfini - Roma,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+75,Fini - S. Andrea,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+76,Fini - Ribe/Ringo,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2018-02-15,344,338
+77,Semifini - Padano-Italico,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,744
+78,Semifini - Carnaroli,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+79,Originario,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2010-12-30,2026-12-10,769,761
+80,Corpetto,3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+81,Mezzagrana,3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+82,Granaverde,3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+83,Farinaccio,3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+84,"Pula 2,50%",3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+85,"Pula 1,70%",3° GRUPPO > RISI E SOTTOPRODOTTI > Sottoprodotti,EUR/t,2010-12-30,2026-12-10,769,768
+86,Borlotto Lamon,3° GRUPPO > LEGUMI NAZIONALI > Fagioli,EUR/t,2010-12-30,2026-12-10,769,490
+87,Borlotto Billò,3° GRUPPO > LEGUMI NAZIONALI > Fagioli,EUR/t,2010-12-30,2026-12-10,769,489
+88,Cannellini bianchi,3° GRUPPO > LEGUMI ESTERI > Fagioli,EUR/t,2010-12-30,2026-12-10,769,413
+89,Corona,3° GRUPPO > LEGUMI ESTERI > Fagioli,EUR/t,2010-12-30,2026-12-10,769,379
+90,Borlotti,3° GRUPPO > LEGUMI ESTERI > Fagioli,EUR/t,2010-12-30,2026-12-10,769,410
+91,Sgusciati - verdi,3° GRUPPO > LEGUMI ESTERI > Piselli,EUR/t,2010-12-30,2026-12-10,769,413
+92,Calibro 29/30 - 31/32,3° GRUPPO > LEGUMI ESTERI > Ceci,EUR/t,2010-12-30,2026-12-10,769,399
+93,Calibro 33 e oltre,3° GRUPPO > LEGUMI ESTERI > Ceci,EUR/t,2010-12-30,2026-12-10,769,413
+94,Lenticchie,3° GRUPPO > LEGUMI ESTERI,EUR/t,2010-12-30,2026-12-10,769,404
+95,Sorghi - Gentile,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2018-12-20,385,128
+96,Sorghi - Zuccherino,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2018-12-20,385,128
+97,Sorghi - Ibrido,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2018-12-20,385,128
+98,Erba medica,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2026-12-10,769,655
+99,Loyetto Italico,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2026-12-10,769,650
+100,Trifoglio Ladino,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2026-12-10,769,624
+101,Trifoglio pratense,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2026-12-10,769,655
+102,Veccia sativa,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2010-12-30,2026-12-10,769,706
+103,Fieno - maggengo,4° GRUPPO > FORAGGI,EUR/t,2010-12-30,2026-12-10,769,696
+104,Fieno - agostano,4° GRUPPO > FORAGGI,EUR/t,2010-12-30,2026-12-10,769,653
+105,Fieno - francese,4° GRUPPO > FORAGGI,EUR/t,2010-12-30,2018-12-20,385,1
+106,Erba medica,4° GRUPPO > FORAGGI,EUR/t,2010-12-30,2026-12-10,769,669
+107,Paglia di grano nazionale pressata,4° GRUPPO > FORAGGI,EUR/t,2010-12-30,2026-12-10,769,751
+108,"Di carta a valvola (50x60x15,5) (25 kg) x 1000 sacchi",4° GRUPPO > SACCHI,unknown,2010-12-30,2026-12-10,769,768
+109,Di carta a valvola (60x80) (50 kg) x 1000 sacchi,4° GRUPPO > SACCHI,unknown,2010-12-30,2023-07-06,603,565
+110,Di carta aperto (50x80x15) a 2 fogli (25 kg) x 1000 sacchi,4° GRUPPO > SACCHI,unknown,2010-12-30,2026-12-10,769,768
+111,Di carta aperto (60x105) a 2 fogli (50 kg) x 1000 sacchi,4° GRUPPO > SACCHI,unknown,2010-12-30,2026-12-10,769,768
+112,Di juta 70x120 aperto - per sacco,4° GRUPPO > SACCHI,unknown,2010-12-30,2026-12-10,769,768
+113,Ossicloruro di rame (tit. garant. 16% Cu),4° GRUPPO > ANTICRITTOGAMICI,EUR/t,2010-12-30,2014-01-02,145,145
+114,Solfato di rame 98-99%,4° GRUPPO > ANTICRITTOGAMICI,EUR/t,2010-12-30,2026-12-10,769,624
+115,Zolfo puro doppio ventilato,4° GRUPPO > ANTICRITTOGAMICI,EUR/t,2010-12-30,2026-12-10,769,568
+116,Nitrato ammonico 26%,4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2026-12-10,769,740
+117,Nitrato di calcio 16%,4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2026-12-10,769,757
+118,Solfato ammonico 21%,4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2026-12-10,769,766
+119,Urea agricola 46%,4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2026-12-10,769,766
+120,Calciocianamide - oleata 20/21% (polvere),4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2018-12-20,385,309
+121,Calciocianamide - granulare 21%,4° GRUPPO > FERTILIZZANTI > Azotati semplici,EUR/t,2010-12-30,2026-12-10,769,719
+122,Perfosfato minerale granulare 21% di P2 O5,4° GRUPPO > FERTILIZZANTI > Fosfatici,EUR/t,2010-12-30,2026-12-10,769,737
+123,Triplogranulare 46%,4° GRUPPO > FERTILIZZANTI > Fosfatici,EUR/t,2010-12-30,2026-12-10,769,710
+124,Cloruro potassico 60%,4° GRUPPO > FERTILIZZANTI > Potassici,EUR/t,2010-12-30,2026-12-10,769,768
+125,Solfato potassico 50%,4° GRUPPO > FERTILIZZANTI > Potassici,EUR/t,2010-12-30,2026-12-10,769,656
+126,18-46-0,4° GRUPPO > FERTILIZZANTI > Complessi,EUR/t,2010-12-30,2026-12-10,769,768
+127,20-10-10 C,4° GRUPPO > FERTILIZZANTI > Complessi,EUR/t,2010-12-30,2026-12-10,769,751
+128,15-15-15 C,4° GRUPPO > FERTILIZZANTI > Complessi,EUR/t,2010-12-30,2026-12-10,769,761
+129,8-24-24 C,4° GRUPPO > FERTILIZZANTI > Complessi,EUR/t,2010-12-30,2023-02-23,584,320
+130,Semola rimacinata (sacco carta - franco forno),1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2011-08-04,2026-12-10,740,739
+131,Nazionale,2° GRUPPO > Sorgo,EUR/t,2012-01-05,2026-12-10,721,324
+132,Di colza,2° GRUPPO > Farine di estrazione,EUR/t,2012-01-05,2026-12-10,721,710
+133,Di girasole decorticato,2° GRUPPO > Farine di estrazione,EUR/t,2012-01-05,2026-12-10,721,720
+134,Crusca foglia larga - rinfusa,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2012-01-19,2026-12-10,719,718
+135,Crusca foglia larga - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2012-01-19,2026-12-10,676,675
+136,Estero - non comunitario,2° GRUPPO > Granoturco/mais,EUR/t,2013-11-28,2026-12-10,629,104
+137,Estero - comunitario,2° GRUPPO > Granoturco/mais,EUR/t,2013-11-28,2026-12-10,629,466
+138,Farinetta,1° GRUPPO > FARINE E CASCAMI > Farine di mais,EUR/t,2014-01-09,2026-12-10,624,623
+139,Ossicloruro di rame (tit. garant. 30% Cu),4° GRUPPO > ANTICRITTOGAMICI,EUR/t,2014-01-09,2026-12-10,624,618
+140,"Panificabile 74/76, prot. 11% Hagberg 220",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2014-07-10,2015-07-02,48,46
+141,"Biscottiero 73/75, prot. 10% Hagberg 220",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2014-07-10,2014-08-07,5,5
+142,Altri usi 65/74,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2014-07-31,2014-10-02,8,8
+143,"Biscottiero 73/75, prot. 10% Hagberg 200",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2014-08-28,2015-07-02,43,41
+144,Francese base 76/78 c.e. 2%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2014-08-28,2014-10-02,6,0
+145,Francese base 76 min. c.e.2%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2014-08-28,2017-02-02,118,0
+146,Comunitario tenero p.s.72/73 c.e.2% altri usi,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2014-08-28,2026-12-10,594,49
+147,Altri usi 65/72,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2014-10-09,2019-07-11,231,103
+148,Francese base 76/78 c.e. 2% prot. 11% Hagberg 220 min.,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2014-10-09,2017-02-02,112,76
+149,Ad alto tenore di glutine (sacco carta) - tipo 00 W 350 - 400 prot. 14,1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2015-01-29,2021-04-29,302,286
+150,"Ad alto tenore di glutine (sacco carta) - """" 00 W 280 - 300 prot. 13",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2015-01-29,2021-04-29,302,286
+151,"Ad alto tenore di glutine (sacco carta) - """" 00 W 180 - 200 prot. 12",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2015-01-29,2021-04-29,302,286
+152,"Panificabile superiore 76/79, prot.13% W>250 um.14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2015-02-05,2015-07-02,22,19
+153,Nazionale,2° GRUPPO > Triticale,EUR/t,2015-05-28,2026-06-25,535,125
+154,Francese b) pesante p.s. 66/69%,2° GRUPPO > Orzo,EUR/t,2015-06-25,2015-06-25,1,0
+155,"Panificabile superiore 78/80, prot.13% W>250 um.14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2015-07-09,2017-06-29,96,88
+156,"Panificabile 77/79, prot. 11% Hagberg 220",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2015-07-09,2017-06-29,96,89
+157,"Biscottiero 77/79, prot. 10% Hagberg 200",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2015-07-09,2017-06-29,96,88
+158,"Nazionale - comune, ibrido essiccato ( * )",2° GRUPPO > Granoturco/mais,EUR/t,2015-08-27,2015-08-27,1,1
+159,Nazionale - ibrido essiccato con caratteristiche,2° GRUPPO > Granoturco/mais,EUR/t,2015-10-01,2026-12-10,541,160
+160,Nazionale - altri usi,2° GRUPPO > Granoturco/mais,EUR/t,2015-10-01,2026-12-10,541,0
+161,"Di soia tostata - nazionale a) proteine 43,75 - 44% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2016-07-14,2018-12-20,118,118
+162,"Di soia tostata - nazionale b) proteine 46,50 - 47% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2016-07-14,2018-12-20,118,118
+163,"Di soia tostata - estera a) proteine 43,75 - 44% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2016-07-14,2018-12-20,118,118
+164,"Di soia tostata - estera b) proteine 46,50 - 47% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2016-07-14,2018-12-20,118,118
+165,20-10-10 MX,4° GRUPPO > FERTILIZZANTI > Miscele,EUR/t,2016-07-14,2026-12-10,502,499
+166,15-15-15 MX,4° GRUPPO > FERTILIZZANTI > Miscele,EUR/t,2016-07-14,2026-12-10,502,499
+167,8-24-24 MX,4° GRUPPO > FERTILIZZANTI > Miscele,EUR/t,2016-07-14,2023-02-23,317,314
+168,Nazionale p.s. 40% 48%,2° GRUPPO > Avena,EUR/t,2016-09-15,2026-07-09,475,37
+169,Comunitario base 76/78 c.e. 2% prot. 11% Hagberg 220 min.,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2017-02-09,2026-12-10,476,449
+170,Comunitario base 74/76 min. c.e. 2%,1° GRUPPO > FRUMENTI TENERI > Esteri,EUR/t,2017-02-09,2026-12-10,476,0
+171,"Frumento di forza 78/80, prot. 15% W>350 um. 14% imp. 1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2017-07-06,2018-07-19,52,4
+172,"Panificabile superiore 78/80, prot.14% W>250 um.14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2017-07-06,2018-07-19,52,44
+173,"Panificabile 77/79, prot. 12% W 160 min. Hagberg 220",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2017-07-06,2018-07-19,52,42
+174,"Biscottiero 75/77, prot. 11% Hagberg 200",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2017-07-06,2018-06-28,49,42
+175,Farinetta farinaccio - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2017-09-28,2018-07-26,43,43
+176,Farinetta tritello - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2017-09-28,2018-07-26,43,43
+177,Farinetta crusca / cruschello - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2017-09-28,2018-07-26,43,43
+178,Farinetta crusca foglia larga - sacco,1° GRUPPO > FARINE E CASCAMI > Cascami di frumento tenero,EUR/t,2017-09-28,2018-07-26,43,43
+179,Fini - Ribe,3° GRUPPO > RISI E SOTTOPRODOTTI > Risi (in confezione),EUR/t,2018-02-22,2026-12-10,425,423
+180,Buccette di soia OGM in pellet,2° GRUPPO > Farine di estrazione,EUR/t,2018-05-17,2026-12-10,413,407
+181,Nazionale base p.s. < 60%,2° GRUPPO > Orzo,EUR/t,2018-06-21,2019-06-20,48,27
+182,Nazionale pesante p.s. 61/63%,2° GRUPPO > Orzo,EUR/t,2018-06-28,2018-09-20,11,11
+183,Biscottiero,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-07-05,2021-07-15,12,12
+184,Francese a) comune p.s. 62/65%,2° GRUPPO > Orzo,EUR/t,2018-07-19,2026-07-09,384,343
+185,Francese b) pesante p.s. 66/68%,2° GRUPPO > Orzo,EUR/t,2018-07-19,2025-06-26,333,301
+186,"Frumento di forza 78/80, prot. 15% W>350 um. 14% imp. 1 DON max 1250",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-07-26,2018-07-26,1,1
+187,"Panificabile superiore 77/78, prot.14% W>250 um.14% imp.1 DON max 1250",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-07-26,2018-07-26,1,1
+188,"Panificabile 76/77, prot. 12% W 160 min. Hagberg 220 DON max 1250",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-07-26,2018-07-26,1,1
+189,Biscottiero 74/76 DON max 1250,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-07-26,2019-07-04,45,40
+190,"Frumento di forza 78/80, prot. 15% W>350 um. 14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-08-02,2019-07-11,45,37
+191,"Panificabile superiore 77/78, prot. 14% W>250 um. 14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-08-02,2019-07-11,45,37
+192,"Panificabile 76/77, prot. 12% W 160 min. Hagberg 220, DON",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2018-08-02,2019-07-04,44,39
+193,Nazionale pesante p.s. 60/63%,2° GRUPPO > Orzo,EUR/t,2018-09-27,2019-06-20,36,28
+194,Di girasole (rif. 27% s.t.q.) nazionale,2° GRUPPO > Farine di estrazione,EUR/t,2019-01-03,2026-12-10,384,380
+195,"Di soia tostata - nazionale a) proteine 43,50 - 43,75% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2019-01-03,2026-12-10,384,383
+196,"Di soia tostata - nazionale b) proteine 46,50% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2019-01-03,2026-12-10,384,383
+197,"Di soia tostata - estera a) proteine 43 - 43,50% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2019-01-03,2026-12-10,384,383
+198,"Di soia tostata - estera b) proteine 46,50% s.t.q.",2° GRUPPO > Farine di estrazione,EUR/t,2019-01-03,2026-12-10,384,383
+199,Sorghi ibridi - Plurisfalcio,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2019-01-03,2026-12-10,384,132
+200,Sorghi ibridi - Da granella,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2019-01-03,2026-12-10,384,132
+201,Sorghi ibridi - Monosfalcio da insilaggio,4° GRUPPO > SEMENTI DA PRATO,EUR/t,2019-01-03,2026-12-10,384,132
+202,Fieno - comunitario,4° GRUPPO > FORAGGI,EUR/t,2019-01-03,2026-12-10,384,225
+203,Fieno - Lolium multiflorum,4° GRUPPO > FORAGGI,EUR/t,2019-01-03,2026-12-10,384,329
+204,Nazionale base,2° GRUPPO > Orzo,EUR/t,2019-06-27,2019-07-11,3,3
+205,Nazionale pesante,2° GRUPPO > Orzo,EUR/t,2019-06-27,2021-07-22,15,15
+206,Panificabile BMA,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-11,2019-07-11,1,1
+207,Biscottiero BMA,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-11,2019-07-11,1,1
+208,"Frumento di forza 80/82, prot. 15% W>350 um. 14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-18,2020-07-02,46,43
+209,"Panificabile superiore 78/80, prot. 14% W>250 um. 14% imp.1",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-18,2020-07-02,46,43
+210,"Panificabile 77/78, prot. 11,50% W 150 DON 1250",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-18,2020-07-02,46,42
+211,"Biscottiero 76/77, prot. 10,50% W 100 DON 1250",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-18,2020-07-02,46,42
+212,Altri usi 68/72,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2019-07-18,2020-07-02,46,6
+213,Nazionale leggero p.s.60/63,2° GRUPPO > Orzo,EUR/t,2019-07-18,2020-06-18,44,26
+214,Nazionale pesante p.s. 64/66,2° GRUPPO > Orzo,EUR/t,2019-07-18,2020-06-18,44,42
+215,Nazionale leggero,2° GRUPPO > Orzo,EUR/t,2020-06-25,2021-07-22,12,12
+216,"Frumento di forza, um. 14%",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-07-09,2020-09-03,7,7
+217,"Panificabile superiore, um. 14%",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-07-09,2020-09-03,7,7
+218,Panificabile,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-07-09,2021-07-15,9,9
+219,Altri usi,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-07-09,2021-07-08,8,7
+220,"Frumento di forza 78 min. prot. 14% W 320 p/l 1,5 um. 14%",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-09-10,2022-06-23,86,78
+221,Panificabile superiore 77 min. prot 13% W 250 p/l 1 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-09-10,2022-06-23,85,78
+222,"Panificabile 76 min. prot. 11,50% W 160 p/l 1 um. 14%",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-09-10,2022-06-23,85,79
+223,"Biscottiero 75 min. prot. 10,5% W 80/120 p/l 0,50 um 14%",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-09-10,2022-06-23,85,79
+224,Altri usi 68/73 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2020-09-10,2021-07-01,40,37
+225,Nazionale leggero p.s. 58/61%,2° GRUPPO > Orzo,EUR/t,2020-09-10,2026-12-10,113,77
+226,Nazionale pesante p.s. 62/64%,2° GRUPPO > Orzo,EUR/t,2020-09-10,2021-07-01,40,28
+227,Semi di cotone (prezzo min.per camion fissi; prezzo max per ribaltabili),2° GRUPPO > Semi oleosi,EUR/t,2020-09-17,2026-12-10,281,266
+228,Semi di cotone (prezzo min.per camion fissi; prezzo max per,2° GRUPPO > Semi oleosi,EUR/t,2020-09-24,2021-03-11,22,22
+229,"Per panificazione, in sacco carta, reso forno - tipo 00 W 350 - 400 prot. 14",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2021-05-06,2026-12-10,272,269
+230,"Per panificazione, in sacco carta, reso forno - """" 00 W 280 - 300 prot. 13",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2021-05-06,2026-12-10,272,269
+231,"Per panificazione, in sacco carta, reso forno - """" 00 W 180 - 200 prot. 12",1° GRUPPO > FARINE E CASCAMI > Farine di frumento,EUR/t,2021-05-06,2026-12-10,272,269
+232,Panificabile superiore,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2021-07-08,2021-07-15,2,1
+233,Frumento di forza,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2021-07-15,2021-07-15,1,1
+234,Altri usi 68/72 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2021-07-15,2024-07-04,146,61
+235,Nazionale leggero p.s. 60/63%,2° GRUPPO > Orzo,EUR/t,2021-07-29,2023-06-15,92,34
+236,Nazionale pesante p.s. 64/67%,2° GRUPPO > Orzo,EUR/t,2021-07-29,2023-06-15,92,60
+237,Estera - Francese bianca p.s. 48/50%,2° GRUPPO > Avena,EUR/t,2021-08-26,2026-12-10,259,178
+238,Estera - Francese nera p.s. 48/50%,2° GRUPPO > Avena,EUR/t,2021-08-26,2026-12-10,259,178
+239,Frumento di forza 78 min. um. 14% max,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-06-30,2022-06-30,1,0
+240,Panificabile superiore 77 min. um. 14% max,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-06-30,2022-06-30,1,0
+241,Panificabile 76 min. um. 14% max,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-06-30,2022-06-30,1,1
+242,Biscottiero 75 min. um 14% max,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-06-30,2022-06-30,1,1
+243,Frumento di forza 79 min. um. 14% max prot. 15% w 320,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-07-07,2024-07-18,101,92
+244,Panificabile superiore 77 min. um. 14% max prot. 14% w 250,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-07-07,2025-06-26,145,135
+245,Panificabile 76 min. um. 14% max prot. 12% w 160,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-07-07,2024-07-04,99,93
+246,Biscottiero 76 min. um 14% max prot. 11% w 80/120,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2022-07-07,2024-07-04,99,93
+247,5-15-30 MX,4° GRUPPO > FERTILIZZANTI > Miscele,EUR/t,2023-03-02,2026-12-10,185,185
+248,Nazionale leggero p.s. 56/60%,2° GRUPPO > Orzo,EUR/t,2023-06-22,2024-06-27,51,42
+249,Nazionale pesante p.s. 61/65%,2° GRUPPO > Orzo,EUR/t,2023-06-22,2024-06-27,51,47
+250,Insilato di granoturco in campo/in piedi,4° GRUPPO > FORAGGI,EUR/t,2023-07-13,2026-12-10,166,56
+251,Insilato di sorgo in campo/in piedi,4° GRUPPO > FORAGGI,EUR/t,2023-07-13,2026-12-10,166,48
+252,Insilato di cereali vernini in campo/in piedi,4° GRUPPO > FORAGGI,EUR/t,2023-07-13,2026-12-10,166,28
+253,Nazionale leggero p.s. 54/58%,2° GRUPPO > Orzo,EUR/t,2024-07-04,2025-06-12,45,14
+254,Nazionale pesante p.s. 59/63%,2° GRUPPO > Orzo,EUR/t,2024-07-04,2025-06-12,45,28
+255,Panificabile 74/76 um. 14% max prot. 12% w 160,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2024-07-11,2025-06-26,46,44
+256,Biscottiero 71/73 um 14% max prot. 11% w 80/120,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2024-07-11,2025-06-26,46,43
+257,Altri usi 65/70 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2024-07-11,2025-06-26,46,21
+258,Frumento di forza 77/79 um. 14% max prot. 15% w 320,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2024-07-25,2025-06-26,44,42
+259,Nazionale pesante p.s. 63/66%,2° GRUPPO > Orzo,EUR/t,2025-06-19,2026-12-10,73,70
+260,Frumento di forza 80 min. um. 14% max prot. 14% w 320,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2025-07-03,2026-12-10,71,69
+261,Panificabile superiore 78 min. um. 14% max prot. 13% w 250,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2025-07-03,2026-12-10,71,69
+262,"Panificabile 77 min. um. 14% max prot. 11,5% w 160",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2025-07-03,2026-06-18,48,47
+263,"Biscottiero 76 min. um 14% max prot. 10,5% w 80/120",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2025-07-03,2026-12-10,71,70
+264,Altri usi 70/74 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2025-07-03,2026-06-18,48,0
+265,"Panificabile 78 min. um. 14% max prot. 11,5% w 160",1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2026-06-25,2026-06-25,1,1
+266,Altri usi 72/74 um. 14%,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2026-06-25,2026-12-10,23,0
+267,Panificabile 78 min. um. 14% max prot. 11% w 160,1° GRUPPO > FRUMENTI TENERI > Nazionali,EUR/t,2026-07-02,2026-12-10,22,22
+268,Nazionale p.s. 63/73,2° GRUPPO > Triticale,EUR/t,2026-07-02,2026-12-10,22,6
+269,Francese a) comune p.s. 62/63%,2° GRUPPO > Orzo,EUR/t,2026-07-16,2026-12-10,20,20
+270,Francese b) pesante p.s. 67/70%,2° GRUPPO > Orzo,EUR/t,2026-07-16,2026-12-10,20,20
+271,Nazionale p.s. 44% 48%,2° GRUPPO > Avena,EUR/t,2026-07-16,2026-12-10,20,4
