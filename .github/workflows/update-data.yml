@@ -32,14 +32,14 @@ jobs:
   aggiorna:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # DATA_PAT, se presente, tiene vivo il cron: GitHub disattiva i
           # workflow schedulati dopo 60 giorni senza attivita' del repository, e
           # i commit fatti con GITHUB_TOKEN non sempre contano come attivita'.
           token: ${{ secrets.DATA_PAT || secrets.GITHUB_TOKEN }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
