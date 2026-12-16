@@ -3,13 +3,13 @@
   "exchange_name": "Prodotti petroliferi di Verona",
   "source_url": "https://www.portaleprezziverona.it/camcom-verona/it/prodotti-petroliferi",
   "license": "CC-BY-4.0",
-  "generated_at": "2026-12-16T02:36:27+00:00",
-  "last_issue_number": 1470,
+  "generated_at": "2026-12-16T17:31:53+00:00",
+  "last_issue_number": 1474,
   "first_date": "2016-01-15",
-  "last_date": "2026-11-30",
+  "last_date": "2026-12-15",
   "n_products": 32,
-  "n_observations": 5814,
-  "n_quoted": 5814,
+  "n_observations": 5836,
+  "n_quoted": 5836,
   "n_averages": 0,
   "n_revisions": 9,
   "observations_per_year": {
@@ -23,6 +23,6 @@
     "2023": 568,
     "2024": 528,
     "2025": 528,
-    "2026": 484
+    "2026": 506
   }
 }
