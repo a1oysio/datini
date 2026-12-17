@@ -3,13 +3,13 @@
   "exchange_name": "Borsa Merci di Torino",
   "source_url": "https://www.to.camcom.it/borsa-merci-di-torino",
   "license": "CC BY-NC-ND 3.0 IT, Camera di commercio di Torino",
-  "generated_at": "2026-12-11T09:46:07+00:00",
-  "last_issue_number": 47,
+  "generated_at": "2026-12-17T23:01:17+00:00",
+  "last_issue_number": 48,
   "first_date": "2010-12-30",
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-17",
   "n_products": 271,
-  "n_observations": 102814,
-  "n_quoted": 78235,
+  "n_observations": 102949,
+  "n_quoted": 78333,
   "n_averages": 0,
   "n_revisions": 0,
   "observations_per_year": {
@@ -29,6 +29,6 @@
     "2023": 6758,
     "2024": 6480,
     "2025": 6480,
-    "2026": 6345
+    "2026": 6480
   }
 }
