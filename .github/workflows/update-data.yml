@@ -51,11 +51,20 @@ jobs:
             ${{ inputs.from && format('--from {0}', inputs.from) || '' }} \
             ${{ inputs.recheck && format('--recheck {0}', inputs.recheck) || '' }}
 
-      # Bologna pubblica PDF: per leggerli serve pdftotext.  Il suo passo non
-      # ferma il resto -- se il sito di AGER non risponde, Verona si aggiorna lo
-      # stesso -- ma il guasto viene fatto valere in fondo, dopo il commit.
+      # Bologna, Foggia e Torino pubblicano PDF: per leggerli serve pdftotext.
+      # Come i passi delle borse, anche questo non ferma il resto: se i server
+      # dei pacchetti di Ubuntu non rispondono (successo il 2026-12-21) Verona e
+      # i petroliferi si pubblicano lo stesso, le borse in PDF falliscono senza
+      # scrivere nulla e il guasto viene fatto valere in fondo, dopo il commit.
       - name: Installa pdftotext
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+        id: pdftotext
+        continue-on-error: true
+        run: |
+          for tentativo in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils && exit 0
+            sleep 30
+          done
+          exit 1
 
       - name: Scarica i listini nuovi di Bologna
         id: bologna
@@ -112,9 +121,9 @@ jobs:
           git push
 
       - name: Fa valere i guasti di Bologna, Foggia (cereali e olivicoli), Torino e dei petroliferi
-        if: steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure'
+        if: steps.pdftotext.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure'
         run: |
-          echo "Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Bologna:${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue
@@ -122,6 +131,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Senza l'etichetta gh issue create fallisce e il guasto resta muto.
+          gh label create pipeline --color B60205 \
+             --description "Guasti dell'aggiornamento automatico" --force
           # Una sola issue aperta alla volta: un guasto che dura una settimana
           # non deve produrre sette segnalazioni identiche.
           existing=$(gh issue list --label pipeline --state open \
@@ -131,8 +143,8 @@ jobs:
 
           Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
-          Il dataset **non** e' stato modificato: i CSV pubblicati restano quelli
-          dell'ultima esecuzione riuscita."
+          Le fonti fallite (vedi il log) restano all'ultima esecuzione riuscita;
+          le altre possono essere state aggiornate e pubblicate normalmente."
           if [ -n "$existing" ]; then
             gh issue comment "$existing" --body "$body"
           else

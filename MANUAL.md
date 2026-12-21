@@ -68,12 +68,9 @@ committare due volte gli stessi dati.
 
 ### 1.3 Crea l'etichetta per le segnalazioni
 
-```bash
-gh label create pipeline --color B60205 --description "Guasti dell'aggiornamento automatico"
-```
-
-Senza questa etichetta il passo che apre la issue in caso di guasto fallisce a
-sua volta, e il guasto resta muto.
+Non serve farlo a mano: l'etichetta `pipeline` la crea il workflow stesso,
+appena prima di aprire la issue di un guasto. Senza, il passo che apre la issue
+fallirebbe a sua volta e il guasto resterebbe muto.
 
 ### 1.4 Token per tenere vivo il cron — consigliato
 
@@ -341,8 +338,9 @@ verde/rosso indicherebbe una direzione che la fonte non pubblica.
 
 ### Il workflow ha aperto una issue
 
-Il dataset **non** è stato toccato: i CSV pubblicati restano quelli dell'ultima
-esecuzione riuscita. Riproduci in locale:
+Le fonti fallite non sono state toccate: i loro CSV restano quelli dell'ultima
+esecuzione riuscita. Le altre possono essere state aggiornate normalmente: il
+log dice quali passi sono falliti. Riproduci in locale:
 
 ```bash
 python -m pipeline.update --dry-run
