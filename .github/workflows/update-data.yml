@@ -98,6 +98,34 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange verona-energia
 
+      # I siti delle Camere di Commercio a volte non rispondono per qualche minuto
+      # (Foggia e Torino il 2026-12-27) o danno un indice vuoto: si aspetta e si
+      # ritentano solo le fonti fallite, prima di chiamarlo guasto.
+      - name: Riprova le fonti fallite
+        id: riprova
+        if: steps.pdftotext.outcome == 'success' && (steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure')
+        continue-on-error: true
+        env:
+          FALLITE: >-
+            ${{ steps.bologna.outcome == 'failure' && 'bologna' || '' }}
+            ${{ steps.foggia.outcome == 'failure' && 'foggia' || '' }}
+            ${{ steps.olivicoli.outcome == 'failure' && 'foggia-olivicoli' || '' }}
+            ${{ steps.torino.outcome == 'failure' && 'torino' || '' }}
+            ${{ steps.energia.outcome == 'failure' && 'verona-energia' || '' }}
+        run: |
+          for minuti in 2 5 10; do
+            echo "Da riprovare fra $minuti minuti: $FALLITE"
+            sleep "${minuti}m"
+            ancora=""
+            for borsa in $FALLITE; do
+              python -m pipeline.update --exchange "$borsa" || ancora="$ancora $borsa"
+            done
+            FALLITE=$ancora
+            if [ -z "$FALLITE" ]; then exit 0; fi
+          done
+          echo "Ancora fallite:$FALLITE"
+          exit 1
+
       - name: Valida il dataset
         run: python -m pipeline.validate
 
@@ -124,9 +152,9 @@ jobs:
           git push
 
       - name: Fa valere i guasti di Bologna, Foggia (cereali e olivicoli), Torino e dei petroliferi
-        if: steps.pdftotext.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure'
+        if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Bologna:${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Bologna:${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

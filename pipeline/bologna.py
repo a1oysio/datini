@@ -170,6 +170,10 @@ def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
         raise SystemExit(f"dataset {slug} vuoto: prima `python -m pipeline.rebuild --exchange {slug}`.")
 
     bulletins = source.fetcher.list_bulletins()
+    if not bulletins:
+        # L'archivio non e' mai vuoto: e' la pagina a essere sbagliata (successo a
+        # Bologna e Foggia nel dicembre 2026), non una settimana senza listini.
+        raise SystemExit(f"nessun listino nell'indice {source.exchange.SOURCE_URL}")
     old = [b for b in bulletins if b.date.isoformat() <= last][-recheck:] if recheck else []
     new = [b for b in bulletins if b.date.isoformat() > last]
 

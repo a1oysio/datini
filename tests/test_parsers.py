@@ -14,12 +14,14 @@ import csv
 import gzip
 from datetime import date
 from pathlib import Path
+from types import SimpleNamespace
 
 from exchanges.bologna import layouts
 from exchanges.bologna.pdfwords import parse_tsv
 from exchanges.bologna.table import parse_day, parse_number
 from exchanges.foggia import parser as fg_parser
 from exchanges.verona import parser as vr_parser
+from pipeline import bologna
 
 FIXTURES = Path(__file__).parent / "fixtures"
 DATASET = Path(__file__).parent.parent / "dataset"
@@ -144,6 +146,18 @@ def test_numbers_and_dates():
     assert parse_day("25 mar", date(2026, 3, 26)) == date(2026, 3, 25)
     assert parse_day("30 dic", date(2026, 1, 2)) == date(2025, 12, 30)
     assert parse_day("1-ott-26", date(2026, 10, 1)) == date(2026, 10, 1)
+
+
+def test_empty_index_is_a_failure():
+    # La fonte risponde, ma con una pagina senza listini: non e' "niente di nuovo".
+    empty = SimpleNamespace(list_bulletins=lambda: [])
+    source = bologna.Source(bologna.exchange, empty, None)
+    try:
+        bologna.update(DATASET / "bologna", Path("unused"), dry_run=True, source=source)
+    except SystemExit as exc:
+        assert bologna.exchange.SOURCE_URL in str(exc)
+    else:
+        raise AssertionError("un indice vuoto e' passato per buono")
 
 
 if __name__ == "__main__":
