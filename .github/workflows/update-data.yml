@@ -45,7 +45,11 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # Un guasto di Verona non ferma le altre borse.  Solo un run manuale con
+      # parametri si ferma subito: il passo "Riprova" non li ripeterebbe.
       - name: Scarica i bollettini nuovi e ricontrolla i recenti
+        id: verona
+        continue-on-error: ${{ !inputs.from && !inputs.recheck }}
         run: |
           python -m pipeline.update \
             ${{ inputs.from && format('--from {0}', inputs.from) || '' }} \
@@ -103,10 +107,11 @@ jobs:
       # ritentano solo le fonti fallite, prima di chiamarlo guasto.
       - name: Riprova le fonti fallite
         id: riprova
-        if: steps.pdftotext.outcome == 'success' && (steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure')
+        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.energia.outcome == 'failure')
         continue-on-error: true
         env:
           FALLITE: >-
+            ${{ steps.verona.outcome == 'failure' && 'verona' || '' }}
             ${{ steps.bologna.outcome == 'failure' && 'bologna' || '' }}
             ${{ steps.foggia.outcome == 'failure' && 'foggia' || '' }}
             ${{ steps.olivicoli.outcome == 'failure' && 'foggia-olivicoli' || '' }}
@@ -151,10 +156,10 @@ jobs:
           git commit -m "$messaggio"
           git push
 
-      - name: Fa valere i guasti di Bologna, Foggia (cereali e olivicoli), Torino e dei petroliferi
+      - name: Fa valere i guasti delle fonti
         if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Bologna:${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

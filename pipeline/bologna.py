@@ -35,11 +35,16 @@ from typing import Optional
 import exchanges.bologna as exchange
 from exchanges.bologna import fetcher, parser
 from exchanges.bologna.layouts import Entry
+from exchanges.bologna.pdfwords import read_pages
 from pipeline import csvstore
 
 # Quanti listini gia' acquisiti riscaricare a ogni esecuzione: capita che la
 # borsa ne ripubblichi uno corretto ("Ed. 2") allo stesso indirizzo o a uno nuovo.
 RECHECK_ISSUES = 3
+
+# Sotto queste parole un PDF senza prezzi e' un avviso di chiusura o una pagina
+# vuota: il listino vero piu' corto (Foggia, olivicoli, n. 1 del 2024) ne ha 372.
+NOTICE_WORDS = 100
 
 Prices = dict[tuple[str, str], tuple[Optional[float], Optional[float]]]
 
@@ -54,6 +59,13 @@ class Source:
 
 
 BOLOGNA = Source(exchange, fetcher, parser)
+
+
+def _is_notice(path: Path) -> bool:
+    try:
+        return sum(len(p.words) for p in read_pages(path)) < NOTICE_WORDS
+    except ValueError:
+        return False        # PDF corrotto: un guasto
 
 
 class Codebook:
@@ -91,6 +103,11 @@ def merge(files: list[Path], prices: Prices, book: Codebook, source: Source = BO
         try:
             meta, entries = source.parser.parse_file(path)
         except ValueError as exc:
+            if _is_notice(path):
+                # shortcut: anche un listino scansionato ha zero parole e finisce
+                # qui; "::warning::" lo mostra nella pagina del run.
+                print(f"::warning::{path.name} saltato, e' un avviso o una pagina vuota: {exc}")
+                continue
             stats["failed"] += 1
             print(f"  ! {exc}", file=sys.stderr)
             continue

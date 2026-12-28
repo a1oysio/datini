@@ -92,6 +92,17 @@ def _date(root: ET.Element, near: Optional[date]) -> Optional[date]:
                key=lambda d: abs(d - near))
 
 
+def is_empty(path: Path) -> bool:
+    """Una rilevazione senza nemmeno un prodotto: l'avviso di un giorno di
+    chiusura.  Una pagina d'errore non lo e'.  Vale anche per la borsa merci."""
+    try:
+        root = ET.parse(str(path)).getroot()
+    except ET.ParseError:
+        return False
+    return (_localname(root.tag) == "rilevazione"
+            and not any(_localname(e.tag) == "prodotto" for e in root.iter()))
+
+
 def parse_file(path: Path, near: Optional[date] = None
                ) -> tuple[date, list[tuple[str, str, tuple[str, ...], str, tuple]]]:
     """Data della rilevazione e righe ``(codice, nome, percorso, unita', valori)``.

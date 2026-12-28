@@ -59,7 +59,8 @@ def merge(files: list[tuple[int, Path]], prices: Prices,
         try:
             day, rows = source.parse_file(path, near)
         except ValueError as exc:
-            stats["failed"] += 1
+            if not source.is_empty(path):
+                stats["failed"] += 1
             print(f"  ! {exc}", file=sys.stderr)
             continue
         near = day

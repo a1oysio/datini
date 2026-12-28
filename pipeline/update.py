@@ -33,7 +33,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from exchanges.verona import fetcher, parser as vr_parser
+from exchanges.verona import energia as vr_energia, fetcher, parser as vr_parser
 from pipeline import csvstore, paths
 
 # Quanti numeri consecutivi mancanti prima di concludere che siamo in pari.
@@ -48,10 +48,19 @@ PROBE_LIMIT = 6
 RECHECK_ISSUES = 8
 
 
-def _fetch(number: int, staging: Path, overwrite: bool) -> Path | None:
+def _fetch(number: int, staging: Path, overwrite: bool, last: int | None) -> Path | None:
+    """Il bollettino, o None se quel numero non e' pubblicato.
+
+    Per i numeri che non esistono il portale risponde 500, lo stesso stato di un
+    server guasto.  A distinguerli e' ``last``, l'ultimo bollettino acquisito, che
+    esiste di sicuro: se non arriva nemmeno quello, il guasto e' della fonte.
+    """
     status, path = fetcher.fetch_one(number, dest=staging, overwrite=overwrite,
                                      timeout=20.0)
-    return path if status == 200 else None
+    if status not in (200, 404, 500) or (path is None and number == last):
+        raise SystemExit(f"bollettino {number} non scaricato (stato {status}, 0 = rete): "
+                         "il dataset non e' stato toccato.")
+    return path
 
 
 def update(dataset: Path, staging: Path, start: int | None = None,
@@ -62,8 +71,8 @@ def update(dataset: Path, staging: Path, start: int | None = None,
     averages = csvstore.read_prices(dataset / "averages")
     products = csvstore.read_products(dataset / "products.csv")
 
+    last = meta.get("last_issue_number")
     if start is None:
-        last = meta.get("last_issue_number")
         if last is None:
             raise SystemExit(
                 "meta.json non indica l'ultimo bollettino: passa --from esplicitamente."
@@ -85,7 +94,7 @@ def update(dataset: Path, staging: Path, start: int | None = None,
             time.sleep(sleep)
         requests_made += 1
         stats["rechecked"] += 1
-        path = _fetch(number, staging, overwrite=True)
+        path = _fetch(number, staging, overwrite=True, last=last)
         if path is not None:
             downloaded.append((number, path))
 
@@ -96,7 +105,7 @@ def update(dataset: Path, staging: Path, start: int | None = None,
             time.sleep(sleep)       # una richiesta al secondo verso un portale pubblico
         requests_made += 1
         stats["probed"] += 1
-        path = _fetch(number, staging, overwrite=False)
+        path = _fetch(number, staging, overwrite=False, last=last)
         if path is not None:
             downloaded.append((number, path))
             stats["downloaded"] += 1
@@ -117,8 +126,12 @@ def update(dataset: Path, staging: Path, start: int | None = None,
         try:
             _meta, records = vr_parser.parse_xml_file(path)
         except ValueError as exc:
-            print(f"  ! bollettino {issue}: {exc}", file=sys.stderr)
-            continue
+            if not vr_energia.is_empty(path):
+                raise SystemExit(f"bollettino {issue} illeggibile: {exc} "
+                                 "Il dataset non e' stato toccato.")
+            # Un avviso di chiusura scritto in modo nuovo: nessun prezzo da perdere.
+            print(f"  ! bollettino {issue} senza prodotti: {exc}", file=sys.stderr)
+            _meta, records = None, []
         if stats["last_issue"] is None or issue > int(stats["last_issue"]):
             stats["last_issue"] = issue
         if not records:
