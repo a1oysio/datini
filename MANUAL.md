@@ -18,11 +18,11 @@ workflow sono gia' in `.github/workflows/` e GitHub li trova da solo al push.
 ```bash
 # 1. un repository vuoto (senza README, licenza o .gitignore generati da
 #    GitHub: sono gia' nel progetto e costringerebbero a un merge)
-gh repo create datini --public
+gh repo create spai --public
 
 # 2. il codice
-git clone https://github.com/a1oysio/datini.git && cd datini
-git remote set-url origin git@github.com:<utente>/datini.git
+git clone https://github.com/a1oysio/spai.git && cd spai
+git remote set-url origin git@github.com:<utente>/spai.git
 git push -u origin main     # il branch DEVE chiamarsi main: i workflow lo citano
 
 # 3. le impostazioni: paragrafi 1.1 - 1.4
@@ -103,7 +103,7 @@ trigger `workflow_run` invece che direttamente sul push.
 `Actions` → `Aggiorna i dati` → `Run workflow`.
 
 Verifica poi che `Pubblica il sito` sia partito e che
-`https://<utente>.github.io/datini/` risponda.
+`https://<utente>.github.io/spai/` risponda.
 
 Se il dataset e' gia' aggiornato, questa prima esecuzione trovera' **zero
 bollettini nuovi** e non committera' nulla: e' il comportamento corretto, non un
@@ -283,7 +283,7 @@ fallisce.
 
 ## 4. Il sito
 
-`https://<utente>.github.io/datini/` — catalogo con ricerca, filtri per
+`https://<utente>.github.io/spai/` — catalogo con ricerca, filtri per
 comparto e unità, grafico per prodotto con banda minimo-massimo, statistiche,
 download della singola serie in CSV.
 
@@ -297,12 +297,19 @@ deploy:
 | `site/api/<borsa>/index.json` | scheda della borsa e catalogo completo, ~150 KB |
 | `site/api/<borsa>/series/<code>.json` | una serie, scaricata solo quando si apre |
 
-La prima pagina elenca le borse; `?b=<borsa>` apre il catalogo di una,
+La prima pagina è una mappa con un pallino per città; `?c=<città>` ne apre il
+pannello, con le sezioni che la borsa pubblica (a Verona i prodotti agricoli e i
+petroliferi). `?b=<borsa>` apre il catalogo di una sezione,
 `?b=<borsa>&p=<codice>` un prodotto. Una borsa è una cartella di `dataset/` con
 dentro `products.csv`: `pipeline.publish` le pubblica tutte. Quello che il sito
-dice di ciascuna — nome, ente, fonte, descrizione, avvertenze — sta in
+dice di ciascuna — nome, città, ente, fonte, descrizione, avvertenze — sta in
 `dataset/<borsa>/exchange.json`, scritto a mano; `meta.json` invece lo rigenera
 la pipeline e non va toccato.
+
+Le cartelle con lo stesso `place` stanno sotto un pallino solo e si distinguono
+per `section`; `lat` e `lon` dicono dove posarlo. `site/italia.svg` viene da
+Natural Earth (pubblico dominio) in proiezione lineare: se si ridisegna con altri
+limiti va aggiornata anche la costante `MAP` di `app.js`.
 
 Scaricare i 4 MB dell'intero dataset per disegnare un grafico sarebbe
 inaccettabile: da qui la divisione.
@@ -523,5 +530,6 @@ Perché un'altra borsa arrivi fino ai CSV serve:
    `--exchange` di `pipeline/update.py` e `pipeline/rebuild.py`;
 3. un passo nel workflow `update-data.yml`;
 4. scrivere `dataset/<nome>/exchange.json` sul modello di quello di Verona: il
-   sito e `pipeline.publish` sono già multi-borsa, la nuova cartella compare da
-   sola in prima pagina.
+   sito e `pipeline.publish` sono già multi-borsa, il pallino compare da solo
+   sulla mappa. Servono `place`, `lat`, `lon` e `section`: li controlla
+   `python -m tests.test_publish`.

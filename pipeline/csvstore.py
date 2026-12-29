@@ -266,9 +266,9 @@ def datapackage(dataset: Path, title: str, source_url: str, license: Optional[st
     lic = ({"name": license, "path": "https://creativecommons.org/licenses/by/4.0/"}
            if license == "CC-BY-4.0" else {"title": license or "non verificata"})
     return {
-        "name": f"datini-{dataset.name}",
+        "name": f"spai-{dataset.name}",
         "title": title,
-        "homepage": "https://github.com/a1oysio/datini",
+        "homepage": "https://github.com/a1oysio/spai",
         "licenses": [lic],
         "sources": [{"title": title, "path": source_url}],
         "resources": resources,

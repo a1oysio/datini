@@ -13,7 +13,7 @@ BASE_URL = (
 )
 
 _HEADERS = {
-    "User-Agent": "datini/1.0 (+https://github.com/a1oysio/datini)",
+    "User-Agent": "spai/1.0 (+https://github.com/a1oysio/spai)",
     "Accept": "application/xml,text/xml,*/*;q=0.8",
 }
 

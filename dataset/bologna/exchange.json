@@ -1,6 +1,9 @@
 {
   "name": "Borsa Merci di Bologna",
   "place": "Bologna",
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "section": "Prodotti agricoli",
   "publisher": "Camera di Commercio di Bologna, gestione AGER (Associazione Granaria Emiliana Romagnola)",
   "source_url": "https://www.agerborsamerci.it/listino-borsa/settimanale-ager/",
   "license": "Dati pubblici di libera consultazione, riutilizzabili da chiunque citando la fonte",

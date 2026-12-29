@@ -27,7 +27,7 @@ import requests
 INDEX_URL = "https://www.agerborsamerci.it/listino-borsa/settimanale-ager/"
 
 _HEADERS = {
-    "User-Agent": "datini/1.0 (+https://github.com/a1oysio/datini)",
+    "User-Agent": "spai/1.0 (+https://github.com/a1oysio/spai)",
 }
 
 MONTHS = {m: i + 1 for i, m in enumerate(

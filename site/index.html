@@ -3,59 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datini — i prezzi delle borse merci agricole italiane</title>
-<meta name="description" content="Serie storiche dei prezzi dei prodotti agricoli delle borse merci italiane, aggiornate automaticamente e disponibili in CSV.">
+<title>SPAI – Storico dei prezzi agricoli italiani</title>
+<meta name="description" content="SPAI, Storico dei prezzi agricoli italiani: le serie storiche dei listini delle borse merci, aggiornate automaticamente e disponibili in CSV.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <div>
-    <h1><a href="./">Datini</a></h1>
-    <div class="sub">I prezzi delle borse merci agricole. Serie storiche in CSV, aggiornate in automatico. Dati non ufficiali.</div>
-  </div>
+  <h1><a href="./">SPAI</a></h1>
+  <div class="sub">Storico dei prezzi agricoli italiani</div>
   <nav>
-    <a id="nav-csv" href="https://github.com/a1oysio/datini/tree/main/dataset">Scarica i CSV</a>
-    <a id="nav-bulk" hidden>Tutta la borsa in un file</a>
-    <a href="https://github.com/a1oysio/datini">Codice</a>
+    <a id="nav-csv" href="https://github.com/a1oysio/spai/tree/main/dataset">Scarica i CSV</a>
+    <a id="nav-bulk" hidden>Tutta la sezione in un file</a>
     <a id="nav-source" hidden>Fonte</a>
+    <a href="https://github.com/a1oysio/spai">Codice</a>
   </nav>
 </header>
 
-<!-- Prima pagina: l'elenco delle borse. -->
-<section id="home" hidden>
-  <div>
-    <h2>Scegli una borsa merci</h2>
-    <div id="exchanges"></div>
+<!-- Prima pagina: la mappa e, accanto, la presentazione o la borsa scelta (?c=<città>). -->
+<main id="home" hidden>
+  <div class="map">
+    <img src="italia.svg" alt="" width="944" height="1220">
+    <nav id="pins" aria-label="Borse merci sulla mappa"></nav>
   </div>
-  <div class="intro">
-    <h2>Cos'è Datini</h2>
-    <p>Datini raccoglie i listini delle borse merci e li mette in un posto solo.
-      Li scarica da sé appena escono: nessuno li deve copiare a mano.</p>
-    <p>Per ogni prodotto trovi l'<b>ultimo prezzo</b>, minimo e massimo,
-      <b>quanto è cambiato</b> dalla volta prima e tutto lo <b>storico</b> in un
-      grafico. Per Bologna si torna fino al 2004.</p>
-    <h2>Come si usa</h2>
-    <ol>
-      <li>Scegli una borsa.</li>
-      <li>Cerca il prodotto: grano duro, mais, olio, fieno…</li>
-      <li>Aprilo per vedere il grafico, o scarica i dati per il tuo foglio di calcolo.</li>
-    </ol>
-    <h2>Gratis e aperto</h2>
-    <p>Niente registrazione e niente pubblicità. I dati si scaricano e si
-      riusano liberamente, citando la fonte.</p>
-    <p>I prezzi sono letti in automatico dai listini delle Camere di Commercio:
-      per un contratto fa fede il listino originale, a cui porta il link «Fonte».</p>
-    <h2>Il nome</h2>
-    <p>Francesco Datini, mercante di Prato del Trecento, annotava i prezzi di
-      tutto ciò che comprava e vendeva. Le sue carte ci dicono ancora quanto
-      costava il grano seicento anni fa.</p>
+  <div class="panel">
+    <section id="place" tabindex="-1" hidden></section>
+    <section id="intro">
+      <h2>Quanto valeva il grano, il mais, l'olio</h2>
+      <p class="lead">Le Camere di Commercio pubblicano i prezzi delle borse merci un
+        listino alla volta. SPAI li raccoglie e ne fa uno storico da consultare.</p>
+      <p><b>Scegli una borsa sulla mappa</b> per vedere quali listini pubblica.</p>
+      <h3>Come si usa</h3>
+      <ol>
+        <li>Scegli una borsa, poi una sezione: prodotti agricoli, petroliferi, olivicoli.</li>
+        <li>Cerca il prodotto: grano duro, mais, olio, fieno…</li>
+        <li>Aprilo per vedere il grafico, o scarica i dati per il tuo foglio di calcolo.</li>
+      </ol>
+      <h3>Gratis, con la fonte in vista</h3>
+      <p>Non servono registrazioni. Le condizioni per riusare i dati cambiano da
+        una borsa all'altra e sono indicate nella scheda di ciascuna.</p>
+      <p>I prezzi sono letti in automatico dai listini delle Camere di Commercio:
+        per un contratto fa fede il listino originale, a cui porta il link «Fonte».</p>
+    </section>
   </div>
-</section>
+</main>
 
-<!-- Una borsa (?b=<nome>): catalogo a sinistra, scheda del prodotto a destra. -->
+<!-- Una sezione (?b=<nome>): catalogo a sinistra, scheda del prodotto a destra. -->
 <div id="exchange" hidden>
-<div class="crumbs"><a href="./">Borse</a> &gt; <b id="exchange-name"></b></div>
+<nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> › <a id="crumb-place"></a> › <b id="crumb-section"></b></nav>
 <section class="stats" id="stats"></section>
 
 <div class="layout">

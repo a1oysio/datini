@@ -1,6 +1,9 @@
 {
   "name": "Borsa Merci di Foggia",
   "place": "Foggia",
+  "lat": 41.4622,
+  "lon": 15.5446,
+  "section": "Prodotti agricoli",
   "publisher": "Camera di Commercio di Foggia",
   "source_url": "https://www.fg.camcom.gov.it/servizi/storico-dei-listini-settimanali",
   "license": "Listini pubblici della Camera di Commercio di Foggia, riutilizzabili citando la fonte",

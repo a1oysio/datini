@@ -1,6 +1,9 @@
 {
   "name": "Prodotti petroliferi di Verona",
   "place": "Verona",
+  "lat": 45.4384,
+  "lon": 10.9916,
+  "section": "Prodotti petroliferi",
   "publisher": "Camera di Commercio di Verona",
   "source_url": "https://www.portaleprezziverona.it/camcom-verona/it/prodotti-petroliferi",
   "license": "CC BY 4.0",

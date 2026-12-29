@@ -1,6 +1,6 @@
 /* Dashboard dei prezzi delle borse merci.
-   Sito statico: la prima pagina legge api/index.json (l'elenco delle borse);
-   scelta una borsa (?b=<nome>) tutto arriva da api/<nome>/index.json e
+   Sito statico: la prima pagina legge api/index.json e mette le borse sulla
+   mappa, una per città (?c=<città>); scelta una sezione (?b=<nome>) tutto arriva da api/<nome>/index.json e
    api/<nome>/series/<code>.json. */
 'use strict';
 
@@ -10,7 +10,7 @@ const fmtNum = (n) => n.toLocaleString('it-IT');
 const fmtPrice = (v) => v == null ? '—'
   : v.toLocaleString('it-IT', { maximumFractionDigits: Math.abs(v) < 10 ? 3 : 2 });
 
-const REPO = 'https://github.com/a1oysio/datini';
+const REPO = 'https://github.com/a1oysio/spai';
 
 let EXCHANGE = null, API = '';
 let CATALOG = [];
@@ -61,9 +61,11 @@ async function boot() {
     CATALOG.forEach((p) => { p.live = true; });
   }
 
-  document.title = `${EXCHANGE.name} — Datini`;
+  document.title = `${EXCHANGE.name} — SPAI`;
   $('#exchange').hidden = false;
-  $('#exchange-name').textContent = EXCHANGE.name;
+  $('#crumb-place').textContent = EXCHANGE.place;
+  $('#crumb-place').href = placeUrl(EXCHANGE.place);
+  $('#crumb-section').textContent = EXCHANGE.section;
   $('#nav-csv').href = `${REPO}/tree/main/dataset/${EXCHANGE.slug}`;
   // Generato al deploy da pipeline.publish: prezzi e anagrafica in un CSV solo.
   $('#nav-bulk').href = `${API}/all.csv.gz`;
@@ -124,15 +126,69 @@ async function bootHome(params) {
     return;
   }
 
+  // Verona pubblica due listini, ma la borsa è una: un pallino per città.
+  const places = new Map();
+  list.forEach((x) => {
+    const key = x.place.toLowerCase();
+    places.set(key, (places.get(key) || []).concat(x));
+  });
+
   $('#home').hidden = false;
-  $('#exchanges').innerHTML = list.map((x) => `
-    <article class="exchange">
-      <h3><a href="?b=${x.slug}">${escapeHtml(x.name)}</a></h3>
-      ${x.publisher ? `<div>${escapeHtml(x.publisher)}</div>` : ''}
+  $('#pins').innerHTML = [...places.values()].map(([x]) => `
+    <a class="pin" href="${placeUrl(x.place)}" style="${pinPosition(x)}">${escapeHtml(x.place)}</a>`).join('');
+
+  const show = () => showPlace(places);
+  $('#pins').addEventListener('click', (e) => {
+    const pin = e.target.closest('.pin');
+    // Ctrl, Maiusc e simili aprono un'altra scheda: ci pensa il browser.
+    if (!pin || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (pin.href !== location.href) history.pushState(null, '', pin.href);
+    show();
+    $('#place').focus({ preventScroll: true });
+    // Su telefono il pannello sta sotto la mappa, fuori dallo schermo.
+    if (matchMedia('(max-width: 820px)').matches) $('#place').scrollIntoView();
+  });
+  window.addEventListener('popstate', show);
+  show();
+}
+
+const placeUrl = (place) => `./?c=${encodeURIComponent(place.toLowerCase())}`;
+
+// I limiti di italia.svg, in gradi: la proiezione è lineare.
+const MAP = { west: 6.2, east: 18.9, north: 47.4, south: 35.2 };
+const pinPosition = ({ lat, lon }) =>
+  `left:${100 * (lon - MAP.west) / (MAP.east - MAP.west)}%;` +
+  `top:${100 * (MAP.north - lat) / (MAP.north - MAP.south)}%`;
+
+// Il pannello accanto alla mappa: la borsa in ?c=, o la presentazione.
+function showPlace(places) {
+  const group = places.get(new URLSearchParams(location.search).get('c'));
+  $('#place').hidden = !group;
+  $('#intro').hidden = Boolean(group);
+  document.title = group
+    ? `${group[0].place} — SPAI` : 'SPAI – Storico dei prezzi agricoli italiani';
+  document.querySelectorAll('.pin').forEach((pin) => {
+    if (group && pin.textContent === group[0].place) pin.setAttribute('aria-current', 'true');
+    else pin.removeAttribute('aria-current');
+  });
+  if (!group) return;
+  $('#place').innerHTML = `
+    <h2>${escapeHtml(group[0].place)}</h2>
+    <p class="lead">${escapeHtml(group[0].publisher || '')}</p>
+    ${group.map(sectionHtml).join('')}
+    <p><a href="./">Che cos'è SPAI</a></p>`;
+}
+
+function sectionHtml(x) {
+  const m = x.meta || {};
+  return `
+    <article class="section">
+      <h3><a href="?b=${x.slug}">${escapeHtml(x.section)}</a></h3>
+      <div class="when">${fmtNum(m.n_products || 0)} voci, dal ${(m.first_date || '—').slice(0, 4)}. Ultimo listino: ${fmtDate(m.last_date)}</div>
       ${x.description ? `<p>${escapeHtml(x.description)}</p>` : ''}
-      ${x.license ? `<p>Licenza dei dati: ${escapeHtml(x.license)}</p>` : ''}
-      <div class="stats">${statsHtml(x.meta || {})}</div>
-    </article>`).join('');
+      ${x.license ? `<p class="lic">Licenza dei dati: ${escapeHtml(x.license)}</p>` : ''}
+    </article>`;
 }
 
 // La scheda della borsa (dataset/<nome>/exchange.json), nel riquadro di destra

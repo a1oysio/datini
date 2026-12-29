@@ -1,6 +1,9 @@
 {
   "name": "Borsa Merci di Torino",
   "place": "Torino",
+  "lat": 45.0703,
+  "lon": 7.6869,
+  "section": "Prodotti agricoli",
   "publisher": "Camera di commercio di Torino",
   "source_url": "https://www.to.camcom.it/borsa-merci-di-torino",
   "license": "CC BY-NC-ND 3.0 IT, Camera di commercio di Torino",

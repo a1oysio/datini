@@ -32,7 +32,7 @@ from exchanges.verona.processors import (
 PORTAL = "https://www.portaleprezziverona.it/camcom-verona/it/prodotti-petroliferi"
 INDEX_URL = PORTAL
 XML_URL = PORTAL + "/rilevazione/download/xml/{num}"
-_HEADERS = {"User-Agent": "datini/1.0 (+https://github.com/a1oysio/datini)"}
+_HEADERS = {"User-Agent": "spai/1.0 (+https://github.com/a1oysio/spai)"}
 
 # I quattro campi di ogni prodotto, nell'ordine delle colonne del CSV.
 FIELDS = ("prezzoeuro", "prezzoconaccisa", "aliquotaiva", "prezzoalconsumo")

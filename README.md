@@ -1,7 +1,7 @@
-# Datini
+# SPAI – Storico dei prezzi agricoli italiani
 
-[![Aggiorna i dati](https://github.com/a1oysio/datini/actions/workflows/update-data.yml/badge.svg)](https://github.com/a1oysio/datini/actions/workflows/update-data.yml)
-[![Pubblica il sito](https://github.com/a1oysio/datini/actions/workflows/pages.yml/badge.svg)](https://github.com/a1oysio/datini/actions/workflows/pages.yml)
+[![Aggiorna i dati](https://github.com/a1oysio/spai/actions/workflows/update-data.yml/badge.svg)](https://github.com/a1oysio/spai/actions/workflows/update-data.yml)
+[![Pubblica il sito](https://github.com/a1oysio/spai/actions/workflows/pages.yml/badge.svg)](https://github.com/a1oysio/spai/actions/workflows/pages.yml)
 [![Codice: MIT](https://img.shields.io/badge/codice-MIT-blue.svg)](LICENSE)
 [![Dati: CC BY 4.0](https://img.shields.io/badge/dati-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
@@ -9,10 +9,12 @@ Serie storiche dei prezzi all'ingrosso dei prodotti agricoli rilevati dalle
 borse merci italiane, in formato aperto (CSV) e aggiornate automaticamente ogni
 giorno.
 
-Il nome viene da Francesco Datini, mercante di Prato del Trecento: il suo
-archivio di lettere e conti è una delle grandi fonti sui prezzi del Medioevo.
+Fino al dicembre 2026 il progetto si chiamava Datini. L'indirizzo del sito e
+dell'interfaccia JSON è cambiato da `a1oysio.github.io/datini/` a
+`a1oysio.github.io/spai/`, senza reindirizzamento; i percorsi sotto `api/` sono
+gli stessi.
 
-**[Consulta i grafici](https://a1oysio.github.io/datini/)** ·
+**[Consulta i grafici](https://a1oysio.github.io/spai/)** ·
 **[Scarica i dati](dataset/)** ·
 **[Avvertenze](DISCLAIMER.md)**
 
@@ -49,7 +51,7 @@ dataset/<borsa>/
 ├── revisions.csv       valori corretti dalla fonte dopo la prima pubblicazione
 ├── meta.json           ultimo bollettino, conteggi, data di generazione
 ├── datapackage.json    descrittore Frictionless: file, colonne, tipi, licenza
-└── exchange.json       scheda della borsa: nome, ente, fonte, avvertenze
+└── exchange.json       scheda della borsa: nome, città, sezione, ente, fonte, avvertenze
 ```
 
 `datapackage.json` segue lo standard [Frictionless Data
@@ -94,7 +96,7 @@ già uniti (`date, code, name, category_path, unit, low, high`; per i
 petroliferi i quattro prezzi al posto di `low, high`):
 
 ```python
-df = pd.read_csv("https://a1oysio.github.io/datini/api/verona/all.csv.gz")
+df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ```
 
 `verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `verona-energia`. Si rigenera a ogni aggiornamento.
@@ -102,11 +104,11 @@ df = pd.read_csv("https://a1oysio.github.io/datini/api/verona/all.csv.gz")
 ### Interfaccia JSON
 
 Il sito non ha un backend: legge file JSON statici, che chiunque può usare.
-L'indirizzo base è `https://a1oysio.github.io/datini/api/`.
+L'indirizzo base è `https://a1oysio.github.io/spai/api/`.
 
 | Percorso | Contenuto |
 |---|---|
-| `index.json` | Le borse: `{"exchanges": [{slug, name, publisher, license, meta, …}]}` |
+| `index.json` | Le borse: `{"exchanges": [{slug, name, place, section, lat, lon, publisher, license, meta, …}]}` |
 | `<borsa>/index.json` | La scheda della borsa e il catalogo: `{"exchange": …, "products": [{code, name, path, group, category, unit, n, first, last}]}` |
 | `<borsa>/series/<code>.json` | Una serie: `{"code", "name", "unit", "points": [[data, minimo, massimo], …]}`, solo le rilevazioni quotate |
 | `<borsa>/all.csv.gz` | La borsa intera in CSV, vedi sopra |
