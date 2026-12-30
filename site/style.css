@@ -113,6 +113,16 @@ header nav { margin-left: auto; display: flex; gap: 6px 22px; flex-wrap: wrap; }
 .panel p, .panel ol { margin: 0 0 12px; }
 .panel ol { padding-left: 1.4em; }
 .panel .lead { font: 500 21px/1.35 var(--serif); }
+#tickers { margin-bottom: 30px; border-bottom: 1px solid var(--rule); }
+#tickers h3 { margin-top: 0; }
+.ticker { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; align-items: baseline;
+  padding: 10px 0; border-top: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.ticker b { font: 600 22px/1.2 var(--serif); color: var(--accent); }
+.ticker:hover b { text-decoration: underline; }
+.ticker .v { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ticker small { font-size: 13px; font-weight: 400; color: var(--muted); }
+.ticker .m { grid-column: 1 / -1; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ticker .chg { color: var(--ochre); font-weight: 600; }
 .section { padding: 18px 0 8px; border-top: 1px solid var(--rule); }
 .section h3 { margin: 0 0 4px; font-size: 29px; }
 .section .when { font-weight: 600; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
@@ -185,6 +195,13 @@ aside { border-right: 1px solid var(--rule); display: flex; flex-direction: colu
 #legend i { font-style: normal; color: var(--muted); }
 .facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .facts div span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+#markets { margin-top: 24px; max-width: 640px; overflow-x: auto; }
+#markets table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+#markets caption { text-align: left; font: 600 21px/1.2 var(--serif); color: var(--accent); padding-bottom: 6px; }
+#markets th { font-size: 13px; font-weight: 400; color: var(--muted); }
+#markets th, #markets td { padding: 6px 10px 6px 0; text-align: right; border-bottom: 1px solid var(--border); }
+#markets th:first-child, #markets td:first-child { text-align: left; }
+#markets ul { padding-left: 1.2em; }
 .note { margin-top: 16px; padding: 10px 12px; border: 1px solid var(--band); background: var(--accent-soft); font-size: 14px; max-width: 80ch; }
 footer { padding: 9px var(--gutter); border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
 

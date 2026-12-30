@@ -33,6 +33,7 @@
     </div>
     <section id="place" tabindex="-1" hidden></section>
     <section id="intro">
+      <div id="tickers" hidden></div>
       <h2>Quanto valeva il grano, il mais, l'olio</h2>
       <p class="lead">Le Camere di Commercio pubblicano i prezzi delle borse merci un
         listino alla volta. SPAI li raccoglie e ne fa uno storico da consultare.</p>
@@ -54,7 +55,7 @@
 
 <!-- Una sezione (?b=<nome>): catalogo a sinistra, scheda del prodotto a destra. -->
 <div id="exchange" hidden>
-<nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> › <a id="crumb-place"></a> › <b id="crumb-section"></b></nav>
+<nav class="crumbs" aria-label="Percorso"><a href="./">Mappa</a> › <span id="crumb-city"><a id="crumb-place"></a> › </span><b id="crumb-section"></b></nav>
 <section class="stats" id="stats"></section>
 
 <div class="layout">
@@ -98,6 +99,7 @@
       </div>
       <div id="chart"><div id="legend"></div></div>
       <div class="facts" id="facts"></div>
+      <div id="markets" hidden></div>
       <div class="note" id="note" hidden></div>
     </div>
   </main>

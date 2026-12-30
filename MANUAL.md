@@ -296,6 +296,7 @@ deploy:
 | `site/api/index.json` | elenco delle borse, per la prima pagina |
 | `site/api/<borsa>/index.json` | scheda della borsa e catalogo completo, ~150 KB |
 | `site/api/<borsa>/series/<code>.json` | una serie, scaricata solo quando si apre |
+| `site/api/indici/` | gli indici SPAI, nella stessa forma: vedi sotto |
 
 La prima pagina è una mappa con un pallino per città; `?c=<città>` ne apre il
 pannello, con le sezioni che la borsa pubblica (a Verona i prodotti agricoli e i
@@ -343,6 +344,19 @@ apertura e chiusura: costruire un OHLC vero significherebbe inventare due valori
 su quattro. Apertura e chiusura valgono quindi quanto minimo e massimo, così il
 corpo copre esattamente l'escursione, senza stoppini e con un colore solo — il
 verde/rosso indicherebbe una direzione che la fonte non pubblica.
+
+### Gli indici
+
+`?b=indici` apre gli indici nazionali, che la prima pagina riassume sopra la
+presentazione. Li calcola `pipeline/indices.py` durante `pipeline.publish`: non hanno
+una cartella in `dataset/` e non compaiono in `api/index.json`.
+
+I panieri sono in `INDICES`, scritti a mano. Quando una borsa cambia il codice di una
+voce, la piazza invecchia e dopo 28 giorni esce dal calcolo **senza errori**: si vede
+solo nella tabella sotto il grafico, «fuori dal calcolo: prezzo vecchio». Se le altre
+piazze quotano e quella no, si cerca il codice nuovo in `products.csv` e lo si aggiunge
+in coda a `codes`, senza togliere il vecchio, come per Pavia-Voghera. Se invece un codice
+sparisce da `products.csv` o cambia unità, la pubblicazione si ferma.
 
 ---
 
