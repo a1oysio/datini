@@ -1,0 +1,1076 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+22,Panificabile Sup.(c.e.1%max.;p.s.non inf. a Kg.80/hl;u.max.14%;prot.13% min.;w min.250),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2001-11-22,2026-12-23,1270,778
+29,Fino (c.e. 1% max.; p.s. non inf. a Kg. 78/hl; u. max. 14%; prot. 11% min.),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2001-11-29,2026-12-23,1269,1208
+30,Buono mercantile (p.s. non inf. a Kg. 76/hl; c.e. 1% max.; u. max. 14%),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2001-11-29,2026-12-23,1269,1144
+31,Mercantile (p.s. non inf. a Kg. 73/hl; c.e. 3% max.; u. max. 14%),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2001-11-29,2026-12-23,1269,676
+32,"Granoturco nazionale, a f. farinosa, ibridi e similari (u. max. 14%)",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2001-11-29,2026-12-23,1269,1259
+33,"Granella verde, umidità al 25%",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2001-11-29,2026-12-23,1269,122
+34,trinciati di mais 1° raccolto,Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2001-11-29,2022-12-22,1072,78
+35,Semi di soia nazionali (umidità 13% - Impurità 2% max),Cereali e Prodotti Affini e Derivati > Semi oleosi,EUR/t,2001-11-29,2026-12-23,1269,968
+37,Semi di soia esteri (franco arrivo),Cereali e Prodotti Affini e Derivati > Semi oleosi,EUR/t,2001-11-29,2026-12-23,1269,427
+38,Orzo nostrano in natura: p.s. oltre 56 sino a 58 (u. max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2001-11-29,2025-06-12,1193,879
+39,Orzo nostrano in natura: p.s. oltre 59 sino a 61 (u. max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2001-11-29,2025-06-12,1193,1027
+40,Orzo nostrano in natura: p.s. oltre 62 sino a 64 (u. max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2001-11-29,2026-12-23,1269,1074
+41,Orzo estero p.s. oltre 66 (franco destino del compratore),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2001-11-29,2026-12-23,1269,1061
+42,"W 150/200 - proteine sul secco min. 11,0","Cereali e Prodotti Affini e Derivati > Sfarinati di frumento tenero tipo ""0""",EUR/t,2001-11-29,2007-03-29,273,161
+43,"W 200/250 - proteine sul secco min. 11,5","Cereali e Prodotti Affini e Derivati > Sfarinati di frumento tenero tipo ""0""",EUR/t,2001-11-29,2007-03-29,273,161
+44,"W 250/300 - proteine sul secco min. 12,0","Cereali e Prodotti Affini e Derivati > Sfarinati di frumento tenero tipo ""0""",EUR/t,2001-11-29,2007-03-29,273,161
+45,"W oltre 300 - proteine sul secco min. 13,0","Cereali e Prodotti Affini e Derivati > Sfarinati di frumento tenero tipo ""0""",EUR/t,2001-11-29,2007-03-29,273,161
+46,di produzione nazionale (insaccata - imballaggio compreso),Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata,EUR/t,2001-11-29,2007-03-29,273,271
+47,alla rinfusa,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata,EUR/t,2001-11-29,2007-03-29,273,273
+48,di produzione estera - convenzionale - 44% di prot.,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2001-11-29,2026-12-23,1269,533
+49,Panello di lino in scaglie,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata,EUR/t,2001-11-29,2002-10-17,46,0
+50,Crusca in sacchi (consegna con motrice),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+51,Crusca in sacchi (per autotreno completo di provenienza da altre province),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+52,Crusca alla rinfusa (consegna con motrice),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+53,Crusca alla rinfusa (per autotreno completo di provenienza da altre province),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+54,Tritello in sacchi (consegna con motrice),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+55,Tritello alla rinfusa (consegna con motrice),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1267
+56,Farinaccio in sacchi (prot. min. 15%; amido min. 34%; ceneri max. 5%),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+57,Farinaccio alla rinfusa (prot. min. 15%; amido min. 34%; ceneri max. 5%),Cereali e Prodotti Affini e Derivati > Sottoprodotti della macinazione del frumento,EUR/t,2001-11-29,2026-12-23,1269,1268
+58,Integrale,Cereali e Prodotti Affini e Derivati > Farina di granoturco,EUR/t,2001-11-29,2009-12-30,416,402
+59,Abburattata,Cereali e Prodotti Affini e Derivati > Farina di granoturco,EUR/t,2001-11-29,2009-12-30,416,402
+60,Bramata,Cereali e Prodotti Affini e Derivati > Farina di granoturco,EUR/t,2001-11-29,2009-12-30,416,402
+64,Kg. 15,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,832
+65,Kg. 25,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,836
+66,Kg. 30,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,836
+67,Kg. 40,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,836
+68,Kg. 50,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,836
+69,Kg. 65,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,836
+70,Kg. 80,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,833
+71,Kg. 100,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/kg,2001-11-29,2018-05-24,845,833
+72,oltre 130 a 145 kg.,Suini (a peso vivo) > Suini da macello,EUR/kg,2001-11-29,2018-05-24,845,373
+73,oltre 145 a 160 Kg.,Suini (a peso vivo) > Suini da macello,EUR/kg,2001-11-29,2018-05-24,845,373
+74,oltre 160 a 180 Kg.,Suini (a peso vivo) > Suini da macello,EUR/kg,2001-11-29,2018-05-24,845,373
+75,oltre 180 Kg.,Suini (a peso vivo) > Suini da macello,EUR/kg,2001-11-29,2018-05-24,845,373
+76,1^ qualità,Suini (a peso vivo) > Scrofe da macello,EUR/kg,2001-11-29,2018-05-24,845,753
+77,2^ qualità,Suini (a peso vivo) > Scrofe da macello,EUR/kg,2001-11-29,2018-05-24,845,536
+89,Vacche di 1^ qualità *(O2 - O3 - R2 - R3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+90,Vacche di 2^ qualità *(P2 - P3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+91,Vitelloni incroci naz. con tori pie blue belga *(O2 - O3 - R2 - R3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+92,"Vitelloni incroci naz. con tori da carne (limousine, charolaise e piemontese)*(O2 - O3 - R2 - R3)",Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+93,Vitelloni limousine *(U2 - U3 - E2 - E3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+94,Vitelloni charolaise *(U2 - U3 - E2 - E3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+95,Vitelloni incroci francesi *(R2 - R3 - U2 - U3 - E2),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+96,Vitelloni simmenthal bavaresi *(R2 - R3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+97,Vitelloni polacchi *(O2 - O3 - R2 - R3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+98,Vitelloni pezzati neri nazionali *(P1 - P2 - P3 - O2 - O3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+99,Tori pezzati neri da monta *(P1 - P2 - P3 - O2 - O3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+100,Manze pezzate nere nazionali *(P1 - P2 - P3 - O2 - O3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+101,Manze incroci naz. con tori pie blue belga *(O2 - O3 - R2 - R3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+102,"Manze incroci naz. con tori da carne (limousine, charolaise e piemontese) *(P1 - P2 - P3 - O2 - O3 - R2 - R3)",Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+103,Manze limousine *(U2 - U3 - E2 - E3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+104,Scottone charolaise *(U2 - U3 - E2 - E3),Bovini (a peso vivo) > Da macello,EUR/kg,2001-11-29,2006-12-28,260,260
+105,Pezzati neri/rossi esteri,Bovini (a peso vivo) > Vitelli da carne bianca da 230 a 260 Kg.,EUR/kg,2001-11-29,2006-12-28,260,259
+106,Pezzati neri nazionali,Bovini (a peso vivo) > Vitelli da carne bianca da 230 a 260 Kg.,EUR/kg,2001-11-29,2006-12-28,260,259
+107,Manzette pezzate nere da ingravidare,Bovini (a peso vivo) > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+108,Manze pezzate nere gravide da 3 a 7 mesi,Bovini (a peso vivo) > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+109,Manze pezzate nere gravide oltre i 7 mesi,Bovini (a peso vivo) > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+110,Vacche da latte pezzate nere sotto 5 anni,Bovini (a peso vivo) > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+111,Vacche da latte pezzate nere oltre i 5 anni,Bovini (a peso vivo) > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+112,Manzette pezzate nere da ingravidare,Bovini (a peso vivo) > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+113,Manze pezzate nere gravide da 3 a 7 mesi,Bovini (a peso vivo) > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+114,Manze pezzate nere gravide oltre i 7 mesi,Bovini (a peso vivo) > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+115,Vacche da latte pezzate nere sotto 5 anni,Bovini (a peso vivo) > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+116,Vacche da latte pezzate nere oltre i 5 anni,Bovini (a peso vivo) > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2001-11-29,2006-12-28,260,260
+117,Svezzati maschi incroci francesi da carne da 160 a180 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/pz,2001-11-29,2006-12-28,260,260
+119,Svezzati maschi Simmenthal-austriaci da 180 a 200 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/pz,2001-11-29,2006-12-28,260,260
+120,da 45 - 50 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2001-11-29,2003-12-30,106,106
+121,da 51 - 60 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2001-11-29,2003-12-30,106,106
+122,da 61 - 70 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2001-11-29,2003-12-30,106,106
+123,da 45 - 50 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2001-11-29,2003-12-30,106,73
+124,da 51 - 60 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2001-11-29,2003-12-30,106,106
+125,da 61 - 70 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2001-11-29,2003-12-30,106,106
+126,da 45 - 50 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2001-11-29,2003-12-30,106,88
+127,da 51 - 60 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2001-11-29,2003-12-30,106,106
+128,da 61 - 70 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2001-11-29,2003-12-30,106,106
+132,Zangolato di creme fresche per la burrificazione *,Lattiero - Caseari > Burro,EUR/kg,2001-11-29,2026-12-23,1268,1265
+133,Burro mantovano pastorizzato *,Lattiero - Caseari > Burro,EUR/kg,2001-11-29,2026-12-23,1268,905
+134,Burro mantovano fresco classificazione CEE,Lattiero - Caseari > Burro,EUR/kg,2001-11-29,2026-12-23,1268,1267
+135,Siero di latte,Lattiero - Caseari > Burro,EUR/t,2001-11-29,2007-03-08,270,270
+136,Produzione 2000 (1/4-30/6),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2001-11-29,2002-01-31,10,10
+137,Produzione 2000 (1/7-30/9),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2001-11-29,2002-05-09,24,24
+138,Produzione 2000 (1/10-31/12),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2001-11-29,2002-06-20,30,30
+139,Produzione 2001 (1/1 - 31/3),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2001-12-06,2002-10-24,46,46
+140,Produzione 1999 (1/5-31/12),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2001-11-29,2002-05-09,24,24
+141,Produzione 1999 (1/1-31/12),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2001-11-29,2002-03-14,16,15
+142,Produzione 2000 (1/1-30/4),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2001-11-29,2002-07-25,35,35
+143,Produzione 2000 (1/1-31/12),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2001-11-29,2003-05-15,75,75
+147,Vialone nano (resa 51 - 56),"Risone, Riso e Sottoprodotti > Risone",EUR/t,2001-11-29,2026-12-23,1269,1050
+148,Carnaroli (resa 55 - 61),"Risone, Riso e Sottoprodotti > Risone",EUR/t,2001-11-29,2026-12-23,1269,1057
+149,Arborio (resa 52 - 57),"Risone, Riso e Sottoprodotti > Risone",EUR/t,2001-11-29,2026-12-23,1269,993
+150,Vialone nano,"Risone, Riso e Sottoprodotti > Riso",EUR/t,2001-11-29,2026-12-23,1269,1244
+151,Arborio,"Risone, Riso e Sottoprodotti > Riso",EUR/t,2001-11-29,2026-12-23,1269,1248
+152,Corpetto,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,1266
+153,Mezzagrana,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,1266
+154,Granaverde,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,1266
+155,Farinaccio,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,304
+156,Pula,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,1117
+157,Pula vergine,"Risone, Riso e Sottoprodotti > Sottoprodotti della lavorazione del riso",EUR/t,2001-11-29,2026-12-23,1269,1266
+160,"Prosciutto per crudo da 11,5 a 14,5 Kg. (produzioni tipiche)",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+161,"Prosciutto per crudo da 9,8 a 11,5 Kg. (produzioni tipiche)",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+162,Prosciutto per cotto da 9 a 11 Kg.,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,56
+163,Lombi taglio di Modena,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+164,Lombi taglio di Milano,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,106
+165,Lombi taglio di Bologna,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,5
+166,Spalla fresca per cotto da 5 a 7 Kg.,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,56
+167,Spalla fresca disossata e sgrassata,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+168,"Coppa fresca, refilata sino a 2,5 Kg.",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,622
+169,"Coppa fresca, refilata oltre 2,5 Kg.",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+170,Fegato,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+171,Pancetta fresca squadrata da 4 a 6 Kg.,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+172,Pancettone,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+173,Grasso da fondere,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+174,Lardo fresco spessore 3 cm. oltre (*),Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+175,Lardo fresco spessore 4 cm. oltre (*),Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,139
+176,"Lardello raffreddato, con cotenna",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+177,"Strutto grezzo, allo stato sfuso in cisterna",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+178,"Strutto raffinato deodorato, sfuso in cisterna",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2003-12-30,106,106
+179,Gola con cotenna e magro,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2001-11-29,2014-12-29,672,672
+180,"Mortadella 1^ qualità (marca ""oro"")",Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+181,Mortadella 2^ qualità,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+182,Salame Mantovano,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+183,Salame tipo Milano P.S. - 4 Kg.,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+184,Prosciutto crudo nostrano,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+185,Prosciutto cotto nazionale,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+186,Strutto raffinato in cartoni da 25 Kg.,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+187,Salsicce di puro suino allo stato fresco,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2001-11-29,2006-12-28,260,260
+192,Maggengo di prato irriguo 2006,"Foraggi, Paglia e Mangimi > Foraggio secco",EUR/t,2001-11-29,2006-12-28,260,233
+193,Agostano,"Foraggi, Paglia e Mangimi > Foraggio secco",EUR/t,2001-11-29,2006-12-28,260,230
+194,Terzuolo,"Foraggi, Paglia e Mangimi > Foraggio secco",EUR/t,2001-11-29,2006-12-28,260,198
+195,Erba medica fienata 1° taglio 2006,"Foraggi, Paglia e Mangimi > Foraggio secco",EUR/t,2001-11-29,2006-12-28,260,233
+196,Erba medica fienata 2° taglio e successivi,"Foraggi, Paglia e Mangimi > Foraggio secco",EUR/t,2001-11-29,2006-12-28,260,230
+197,da mietitrebbia in cascina (Rotoballe),Foraggi e paglia > Paglia di frumento pressata,EUR/t,2001-11-29,2026-12-23,1269,1005
+198,da mietitrebbia in campo (Rotoballe),Foraggi e paglia > Paglia di frumento pressata,EUR/t,2001-11-29,2026-12-23,1269,204
+199,Fieno 1° taglio 2001,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2001-11-29,2002-05-23,26,25
+200,Erba medica 2° taglio 2001,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2001-11-29,2002-07-11,33,25
+201,Paglia di frumento 2001,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2001-11-29,2002-06-20,30,28
+202,Mangime composto per vacche da latte,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+203,Mangime composto per suini da ingrasso,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+204,Mangime composto per scrofe,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+205,Polpe secche comuni da barbabietola (alla rinfusa),"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,258
+206,Mangimi proteici concentrati per bovini,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+207,Mangimi proteici concentrati per suini con 30-32 per cento di proteine,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+208,Mangimi proteici concentrati per suini con 40-42 per cento di proteine,"Foraggi, Paglia e Mangimi > Mangimi",EUR/t,2001-11-29,2006-12-28,260,260
+213,Erba medica da seme di 1^ moltiplicazione,Sementi > Sementi in natura certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,0
+214,Erba medica da seme di 2^ moltiplicazione,Sementi > Sementi in natura certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,0
+215,Trifoglio Violetto,Sementi > Sementi in natura certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,0
+216,Trifoglio Ladino,Sementi > Sementi in natura certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,0
+217,Erba medica da seme di 1^ moltiplicazione,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,45
+218,Erba medica da seme di 2^ moltiplicazione,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,139
+219,Trifoglio Violetto,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,139
+220,Trifoglio Ladino,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,139
+221,Frumento di 1^ moltiplicazione trattato,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,93
+222,Frumento di 2^ moltiplicazione trattato,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,93
+223,Orzo di 1^ moltiplicazione trattato,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,92
+224,Orzo di 2^ moltiplicazione trattato,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,93
+225,Segale nostrana,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,71
+226,Segale di 1^ moltiplicazione,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,9
+227,Avena,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,108
+228,Erbai,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,94
+229,Erbai polifiti,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-12-28,260,108
+230,Loietto Diploide,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2006-10-05,2006-12-28,13,13
+231,Panico,Sementi > Sementi cartellinate,EUR/t,2001-11-29,2006-12-28,260,66
+232,Ravizzone e colza (varietà),Sementi > Semi oleosi (selezionati),EUR/kg,2001-11-29,2006-12-28,260,13
+233,Seme di lino,Sementi > Semi oleosi (selezionati),EUR/t,2001-11-29,2006-12-28,260,0
+234,Seme di soia,Sementi > Semi oleosi (selezionati),EUR/t,2001-11-29,2006-12-28,260,97
+235,Seme di girasole - confezione da 70.000 semi -,Sementi > Semi oleosi (selezionati),EUR/pz,2001-11-29,2006-12-28,260,72
+238,Galline da riforma allevamenti tradizionali (rurali): 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+239,Galline da riforma allevamenti tradizionali (rurali): 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+240,"Galline da riforma allevamenti intensivi leggere (inferiori al Kg. 1,8): 1^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+241,"Galline da riforma allevamenti intensivi leggere (inferiori al Kg. 1,8): 2^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+242,"Galline da riforma allevamenti intensivi medie (da Kg. oltre 1,8 a Kg. 2,7): 1^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+243,"Galline da riforma allevamenti intensivi medie (da Kg. oltre 1,8 a Kg. 2,7): 2^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+244,"Galline da riforma allevamenti intensivi pesanti (oltre Kg. 2,7): 1^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+245,"Galline da riforma allevamenti intensivi pesanti (oltre Kg. 2,7): 2^ scelta",Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+246,Polli di allevamento tradizionale (rurale): 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+247,Polli di allevamento tradizionale (rurale): 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+248,Polli di allevamento intensivo allevati a terra per tutto e parte del ciclo vitale: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+249,Polli di allevamento intensivo allevati a terra per tutto e parte del ciclo vitale: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+250,Polli di allevamento intensivo in batteria. 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,0
+251,Polli di allevamento intensivo in batteria. 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,0
+252,Tacchini da macello: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+253,Tacchini da macello: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+254,Tacchine da macello: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+255,Tacchine da macello: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+256,Anatre da macello: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+257,Anatre da macello: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+258,Oche da macello: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+259,Oche da macello: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+260,Faraone da macello di allevamento tradizionale (rurale): 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,25
+261,Faraone da macello di allevamento tradizionale (rurale): 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+262,Faraone da macello di allevamento intensivo specializzato: 1^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+263,Faraone da macello di allevamento intensivo specializzato: 2^ scelta,Pollame e Conigli > Pollame,EUR/kg,2001-11-29,2002-07-04,32,30
+264,Piccioni,Pollame e Conigli > Pollame,EUR/pz,2001-11-29,2002-07-04,32,26
+265,Conigli vivi da Kg. 2 a 2 1/2,Pollame e Conigli > Conigli,EUR/kg,2001-11-29,2002-07-04,32,30
+266,Conigli vivi da oltre Kg. 2 1/2,Pollame e Conigli > Conigli,EUR/kg,2001-11-29,2002-07-04,32,30
+267,Conigli morti da Kg. 2 a Kg. 2 1/2,Pollame e Conigli > Conigli,EUR/kg,2001-11-29,2002-07-04,32,30
+268,Conigli morti da oltre Kg. 2 1/2,Pollame e Conigli > Conigli,EUR/kg,2001-11-29,2002-07-04,32,30
+272,da pioppeto,Pioppi > Pioppi in piedi,EUR/t,2001-11-29,2023-12-21,1120,1085
+273,da ripa,Pioppi > Pioppi in piedi,EUR/t,2001-11-29,2023-12-21,1120,1085
+274,da trancia diam. minimo 21 cm,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,1081
+275,da sega per imballo,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,946
+276,da sega per tavolame,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,334
+277,da cartiera diam. da 12 a 21 cm,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,1060
+278,da macinatura diam. da 5 a 12 cm (ramaglia),Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,981
+279,da macinatura diam. da 5 a 16 cm (misto),Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2001-11-29,2023-12-21,1120,981
+280,"certificate di 2 anni circonferenza cm 12 - 14,5",Pioppi > Pioppelle da vivaio,EUR/pz,2001-11-29,2023-12-21,1120,625
+281,"certificate di 2 anni circonferenza cm 14,5 - 17",Pioppi > Pioppelle da vivaio,EUR/pz,2001-11-29,2023-12-21,1120,625
+282,certificate di 2 anni circonferenza oltre 17 cm,Pioppi > Pioppelle da vivaio,EUR/pz,2001-11-29,2023-12-21,1120,625
+283,certificate di 1 anno R3 F1,Pioppi > Pioppelle da vivaio,EUR/pz,2001-11-29,2023-12-21,1120,625
+292,Bianco,Vini > DOC (Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2009-12-30,415,411
+293,Chiaretto,Vini > DOC (Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2006-12-28,259,255
+294,Rubino,Vini > DOC (Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2006-12-28,259,255
+295,Cabernet,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2009-12-30,415,411
+296,Merlot,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2009-12-30,415,411
+297,Chardonnay,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2009-12-30,415,411
+298,Pinot Bianco,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-06,2009-12-30,415,411
+299,Pinot Grigio,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-27,2009-12-30,411,407
+300,"Garganega (solo per la d.o.c. ""Garda"")",Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-27,2009-12-30,411,407
+301,Sauvignon,Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2001-12-27,2009-12-30,411,407
+302,Bianco,Vini > IGT Provincia di Mantova,EUR/grado-hL,2001-12-06,2009-12-30,415,407
+303,Riesling,Vini > IGT Alto Mincio,EUR/grado-hL,2001-12-27,2006-12-28,255,121
+304,Pinot Nero,Vini > IGT Alto Mincio,EUR/grado-hL,2001-12-27,2009-12-30,411,121
+305,Bianco da tavola,Vini > Colline Mantovane,EUR/grado-hL,2001-12-06,2009-12-30,415,411
+306,Rosso da tavola,Vini > Colline Mantovane,EUR/grado-hL,2001-12-06,2009-12-30,415,411
+307,Bianco da tavola,Vini > Sinistra Po e Medio Mantovano (escluso Viadanese),EUR/grado-hL,2001-12-06,2006-12-28,259,0
+308,Rosso da tavola,Vini > Sinistra Po e Medio Mantovano (escluso Viadanese),EUR/grado-hL,2001-12-06,2006-12-28,259,0
+309,Bianco da tavola (da uve Trebbiano),Vini > Oltre Po Mantovano,EUR/grado-hL,2001-12-06,2009-12-30,415,411
+310,Bianco da tavola (da uve Lambrusco),Vini > Oltre Po Mantovano,EUR/grado-hL,2001-12-06,2009-12-30,415,0
+311,Rosso da tavola (da uve Lambrusco),Vini > Oltre Po Mantovano,EUR/grado-hL,2001-12-06,2009-12-30,415,411
+312,Rosso da tavola (da uve Lambrusco),Vini > Del Viadanese,EUR/grado-hL,2001-12-06,2009-12-30,415,411
+315,Golden Delicious,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,83
+316,Granny Smith,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,65
+317,Imperatore,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,68
+318,Royal Mondial Gala,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,82
+319,Red Chief,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,78
+320,Altre varietà,Prodotti Frutticoli della piazza di Mantova > Mele,EUR/kg,2001-12-06,2006-12-28,259,12
+321,Abate Fetel,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,115
+322,Kaiser,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,115
+323,Decana del Comizio,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,119
+324,Conference,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,120
+325,William Bianco,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,106
+326,William Rosso,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,106
+327,Nashi,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,0
+328,General Leclerc,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,0
+329,Altre varietà,Prodotti Frutticoli della piazza di Mantova > Pere,EUR/kg,2001-12-06,2006-12-28,259,17
+333,Carcasse E1,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,1
+334,Carcasse E2,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,259
+335,Carcasse E3,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,254
+336,Carcasse U1,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,8
+337,Carcasse U2,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,258
+338,Carcasse U3,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,259
+339,Carcasse R1,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,113
+340,Carcasse R2,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,259
+341,Carcasse R3,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,259
+342,Carcasse O1,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,184
+343,Carcasse O2,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,258
+344,Carcasse O3,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,258
+345,Carcasse P1,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,217
+346,Carcasse P2,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,78
+347,Carcasse P3,Carcasse di Bovino Adulto > Vitelloni maschi,EUR/kg,2001-12-06,2006-12-28,259,25
+348,Carcasse E1,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,0
+350,Carcasse E2,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,230
+351,Carcasse E3,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,208
+352,Carcasse U1,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,0
+353,Carcasse U2,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,259
+354,Carcasse U3,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,259
+355,Carcasse R1,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,25
+356,Carcasse R2,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,229
+357,Carcasse R3,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,258
+358,Carcasse O1,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,37
+359,Carcasse O2,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,97
+360,Carcasse O3,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,254
+361,Carcasse P1,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,257
+362,Carcasse P2,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,235
+363,Carcasse P3,Carcasse di Bovino Adulto > Vitelloni femmine (scottone),EUR/kg,2001-12-06,2006-12-28,259,258
+364,Carcasse R1,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,11
+365,Carcasse R2,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,56
+366,Carcasse R3,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,244
+367,Carcasse O1,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,255
+368,Carcasse O2,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,259
+369,Carcasse O3,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,259
+370,Carcasse P1,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,259
+371,Carcasse P2,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,259
+372,Carcasse P3,Carcasse di Bovino Adulto > Vacche/Manzarde,EUR/kg,2001-12-06,2006-12-28,259,259
+395,Crimsom - Kg. 6 e oltre,Mercato ortofrutticolo di Viadana > Anguria,EUR/kg,2001-12-06,2006-12-28,259,57
+396,Crisby - Kg. 6 e oltre,Mercato ortofrutticolo di Viadana > Anguria,EUR/kg,2001-12-06,2006-12-28,259,36
+397,Lunga - Kg. 8 e oltre,Mercato ortofrutticolo di Viadana > Anguria,EUR/kg,2001-12-06,2006-12-28,259,59
+398,Charentais - 8/9 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,54
+399,Harper - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,24
+400,Liscio - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,81
+401,Mambo - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,59
+402,Retato - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,84
+403,Supermarket - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,46
+404,Verde - 5/8 frutti,Mercato ortofrutticolo di Viadana > Melone,EUR/kg,2001-12-06,2006-12-28,259,2
+405,Giallo,Mercato ortofrutticolo di Viadana > Peperone,EUR/kg,2001-12-06,2006-12-28,259,104
+406,Rosso,Mercato ortofrutticolo di Viadana > Peperone,EUR/kg,2001-12-06,2006-12-28,259,103
+407,Verde,Mercato ortofrutticolo di Viadana > Peperone,EUR/kg,2001-12-06,2006-12-28,259,109
+408,Rosso in casse,Mercato ortofrutticolo di Viadana > Pomodoro,EUR/kg,2001-12-06,2006-12-28,259,20
+409,Tondo insalataro,Mercato ortofrutticolo di Viadana > Pomodoro,EUR/kg,2001-12-06,2006-12-28,259,0
+410,Americana,Mercato ortofrutticolo di Viadana > Zucca,EUR/kg,2001-12-06,2006-12-28,259,83
+411,Delica,Mercato ortofrutticolo di Viadana > Zucca,EUR/kg,2001-12-06,2006-12-28,259,125
+412,Piacentina,Mercato ortofrutticolo di Viadana > Zucca,EUR/kg,2001-12-06,2006-12-28,259,116
+413,Ungherese lunga,Mercato ortofrutticolo di Viadana > Zucca,EUR/kg,2001-12-06,2006-12-28,259,114
+418,Tavolame 25x150x3.000 mm,Prodotti derivati dalla lavorazione del pioppo > Segati di pioppo,EUR/m3,2001-12-06,2005-08-11,188,150
+419,Tavolame 35x150x3.000 mm,Prodotti derivati dalla lavorazione del pioppo > Segati di pioppo,EUR/m3,2001-12-06,2005-08-11,188,150
+420,Tavolame 60x150x3.000 mm,Prodotti derivati dalla lavorazione del pioppo > Segati di pioppo,EUR/m3,2001-12-06,2005-08-11,188,150
+421,Cassette ortofrutta: quadrotte 36x36x2.000 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/m3,2001-12-06,2005-08-11,188,150
+422,Cassette ortofrutta: fondi 2/4x300x400 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/pz,2001-12-06,2005-08-11,188,150
+423,Cassette ortofrutta: fondi 2/4x300x500 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/pz,2001-12-06,2005-08-11,188,150
+424,Cassette ortofrutta: fondi 2/4x300x600 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/pz,2001-12-06,2005-08-11,188,150
+425,Fondi tipo Vignola,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/pz,2001-12-06,2005-08-11,188,150
+426,Pallets: morali 25x50x1.000 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/m3,2001-12-06,2005-08-11,188,150
+427,Pallets: listelli 17x17x1.000 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/m3,2001-12-06,2005-08-11,188,150
+428,Pallets: tavole 17x75x1.200 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/m3,2001-12-06,2005-08-11,188,150
+429,Pallets: travetti 75x75x2.000 mm,Prodotti derivati dalla lavorazione del pioppo > Semilavorati di pioppo per imballaggi di legno,EUR/m3,2001-12-06,2005-08-11,188,150
+430,Europallet (UIC 435/2) 800x1.200 mm,Prodotti derivati dalla lavorazione del pioppo > Pallet di pioppo,EUR/pz,2001-12-06,2005-08-11,188,150
+431,Centromarca (capitolato) 800x1.200 mm,Prodotti derivati dalla lavorazione del pioppo > Pallet di pioppo,EUR/pz,2001-12-06,2005-08-11,188,0
+432,CP1/9 (capit. APME) 1.000x1.200 mm,Prodotti derivati dalla lavorazione del pioppo > Pallet di pioppo,EUR/pz,2001-12-06,2005-08-11,188,150
+433,Pallet personalizzato a due vie,Prodotti derivati dalla lavorazione del pioppo > Pallet di pioppo,EUR/m3,2001-12-06,2005-08-11,188,150
+434,Pallet personalizzato a quattro vie,Prodotti derivati dalla lavorazione del pioppo > Pallet di pioppo,EUR/m3,2001-12-06,2005-08-11,188,150
+435,Segatura,Prodotti derivati dalla lavorazione del pioppo > Residui di lavorazione,EUR/100kg,2001-12-06,2005-08-11,188,150
+436,Cippato,Prodotti derivati dalla lavorazione del pioppo > Residui di lavorazione,EUR/100kg,2001-12-06,2005-08-11,188,150
+437,Scarti di segheria,Prodotti derivati dalla lavorazione del pioppo > Residui di lavorazione,EUR/100kg,2001-12-06,2005-08-11,188,150
+483,Bianco,Uve da vino > DOC (Garda Colli Mantovani),EUR/t,2002-09-05,2005-09-29,18,14
+484,Chiaretto,Uve da vino > DOC (Garda Colli Mantovani),EUR/t,2002-09-05,2005-09-29,18,14
+485,Rubino,Uve da vino > DOC (Garda Colli Mantovani),EUR/t,2002-09-05,2005-09-29,18,14
+486,Cabernet,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+487,Merlot,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+488,Chardonnay,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+489,Pinot Bianco,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+490,Pinot Grigio,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+491,Garganega,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,95
+492,Sauvignon,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,97
+493,Bianco,Uve da vino > IGT Provincia di Mantova,EUR/t,2002-09-05,2026-09-10,102,97
+494,Riesling,Uve da vino > IGT Alto Mincio,EUR/t,2002-09-05,2005-09-29,18,15
+495,Pinot Nero,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,94
+496,Bianco da tavola,Uve da vino > Colline Mantovane - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,95
+497,Rosso da tavola,Uve da vino > Colline Mantovane - Franco Cantina,EUR/t,2002-09-05,2026-09-10,102,95
+498,Bianco da tavola,Uve da vino > Sinistra Po e Medio Mantovano (escluso Viadanese),EUR/t,2002-09-05,2005-09-29,18,0
+499,Rosso da tavola,Uve da vino > Sinistra Po e Medio Mantovano (escluso Viadanese),EUR/t,2002-09-05,2005-09-29,18,0
+500,Bianco da tavola (da uve Trebbiano),Uve da vino > Oltre Po Mantovano,EUR/t,2002-09-05,2026-09-10,102,17
+501,Bianco da tavola (da uve Lambrusco),Uve da vino > Oltre Po Mantovano,EUR/t,2002-09-05,2026-09-10,102,0
+502,Rosso da tavola (da uve Lambrusco),Uve da vino > Oltre Po Mantovano,EUR/t,2002-09-05,2026-09-10,102,17
+503,Rosso da tavola (da uve Lambrusco),Uve da vino > Del Viadanese,EUR/t,2002-09-05,2005-09-29,18,0
+505,Rosso e Rosato,Vini > DOC (Lambrusco Mantovano - Oltre Po e Viadanese),EUR/grado-hL,2001-12-13,2009-12-30,414,411
+507,Rosso e Rosato,Uve da vino > DOC (Lambrusco Mantovano - Oltre Po e Viadanese),EUR/t,2002-09-05,2026-09-10,102,76
+517,Vacche di 3^ qualità *(P1),Bovini (a peso vivo) > Da macello,EUR/kg,2002-02-07,2006-12-28,250,250
+519,Produzione 2001 (1/04 - 30/06),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2002-02-07,2003-02-13,52,52
+520,Produzione 2001 (1/1 - 30/4),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2002-02-21,2003-12-30,94,94
+534,Produzione 2001 (1/1 - 31/12),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2002-03-07,2004-04-15,107,107
+535,Produzione 2001 (1/7 - 30/9),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2002-04-11,2003-05-15,56,56
+536,Produzione 2001 (1/10 - 31/12),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2002-05-16,2003-07-03,58,58
+537,Fieno 1° taglio 2002,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2002-05-30,2003-05-29,51,51
+541,Paglia di frumento 2002,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2002-06-27,2003-07-03,52,50
+542,Erba medica 2° taglio 2002,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2002-07-25,2003-05-29,43,43
+543,Produzione 2002 (1/1-31/3),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2002-10-03,2003-11-20,58,58
+553,Produzione 2002 (1/4 - 30/6),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2003-01-16,2004-03-25,61,61
+554,Produzione 2002 (1/1 - 30/4),Lattiero - Caseari > Formaggio Grana - Parmigiano Reggiano,EUR/kg,2003-01-30,2004-11-25,93,93
+555,Produzione 2002 (1/1 - 31/12),Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2003-02-13,2005-03-31,109,109
+556,Fieno 1° taglio 2003,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2003-05-29,2004-05-20,50,49
+557,Produzione 2002 (1/7 - 30/09),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2003-05-22,2004-04-22,47,47
+558,Erba medica 2° taglio 2003,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2003-06-19,2004-10-05,60,46
+559,Paglia di frumento 2003,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2003-07-10,2004-07-01,50,46
+560,Produzione 2002 (1/10 - 31/12),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2003-07-10,2004-07-15,52,52
+561,Produzione 2003 (1/1 - 31/3),Lattiero - Caseari > Formaggio Grana - Grana Padano,EUR/kg,2003-09-11,2004-09-16,52,52
+562,da 40 a 45 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2004-01-08,2005-06-30,77,77
+563,da 46 a 55 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2004-01-08,2006-12-28,154,154
+564,da 56 a 70 Kg.,Bovini (a peso vivo) > Vitelli maschi incroci con tori pie blue belga,EUR/kg,2004-01-08,2006-12-28,154,154
+565,da 40 a 45 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2004-01-08,2005-06-30,77,77
+566,da 46 a 55 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2004-01-08,2006-12-28,154,154
+567,da 56 a 70 Kg.,"Bovini (a peso vivo) > Vitelli maschi incroci con tori limousine, charolaise e piemontese",EUR/kg,2004-01-08,2006-12-28,154,154
+568,da 40 a 45 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2004-01-08,2006-12-28,154,154
+569,da 46 a 55 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2004-01-08,2006-12-28,154,154
+570,da 56 a 70 Kg.,Bovini (a peso vivo) > Vitelli maschi pezzati neri,EUR/kg,2004-01-08,2006-12-28,154,154
+571,"Prosciutto per crudo da 12 a 14,8 Kg. (produzioni tipiche)",Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,566
+572,Prosciutto per crudo da 10 a 12 Kg. (produzioni tipiche),Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,566
+573,Prosciutto per crudo da 9 a 11 Kg.,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,566
+574,Prosciutto per crudo da 11 a 14 Kg.,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,566
+575,Carrè intero con coppa,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,566
+576,Grasso da fondere,Carni Suine Macellate Fresche > Carni suine,EUR/t,2004-01-08,2014-12-29,566,566
+577,"Strutto grezzo, allo stato sfuso in cisterna",Carni Suine Macellate Fresche > Carni suine,EUR/t,2004-01-08,2014-12-29,566,566
+578,"Strutto raffinato deodorato, sfuso in cisterna",Carni Suine Macellate Fresche > Carni suine,EUR/t,2004-01-08,2014-12-29,566,566
+579,Fegato per uso alimentare,Carni Suine Macellate Fresche > Carni suine,EUR/kg,2004-01-08,2014-12-29,566,227
+580,Produzione 2003 (1/1 - 31/12),Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2004-01-22,2005-03-31,62,62
+581,Produzione 2003 (1/4 - 31/5),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-01-29,2005-01-13,50,50
+582,Kg. 6,Suini (a peso vivo) > Suini da allevamento,EUR/kg,2004-03-04,2012-12-27,457,224
+583,Produzione 2003 (1/6 - 31/7),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-04-01,2005-03-31,52,52
+584,Produzione 2003 (1/8 - 30/9),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-04-29,2005-03-31,48,48
+590,Fieno 1° taglio 2004,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2004-05-27,2005-06-01,53,53
+592,Erba medica 2° taglio 2004,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2004-07-01,2005-06-16,50,48
+593,Paglia di frumento 2004,"Foraggi, Paglia e Mangimi > Foraggi e paglia provenienti da fuori provincia - S. Benedetto Po",EUR/t,2004-07-08,2005-06-23,50,48
+595,Produzione 2003 (1/10 - 31/12),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-07-22,2005-03-31,36,36
+596,Produzione 2004 (1/1 - 29/2),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-11-04,2005-03-31,22,22
+597,Produzione 2004 (1/3 - 30/4),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2004-12-30,2005-03-31,14,14
+598,"Granoturco di produzione mantovana, a frattura farinosa, ibridi e similari (umidità massima 14%)",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2005-01-05,2005-03-31,13,13
+599,"Granoturco estero,f.arrivo(camion ribaltabile)-comunitario (val.min.rif. ad aflat.B1 max.5 ppb-val.max.rif. ad aflat.B1 max.3 ppb)",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2005-01-05,2026-12-23,1112,969
+600,Incroci nazionali,Bovini (a peso vivo) > Vitelli da carne bianca da 230 a 260 Kg.,EUR/kg,2005-01-05,2006-12-28,103,101
+601,Produzione 2004 (1/5 - 30/6)*,Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2005-03-03,2005-03-31,5,5
+602,Vialone Nano,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2005-03-31,2006-12-28,91,49
+603,Carnaroli,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2005-03-31,2006-12-28,91,49
+605,Stagionatura di 10 mesi,Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2005-04-07,2026-12-23,1098,1098
+606,Stagionatura di 14 mesi,Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2005-04-07,2026-12-23,1098,1097
+607,Stagionatura di 20 mesi (Riserva),Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2005-04-07,2026-12-23,1098,1097
+608,Stagionatura di 12 mesi,Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2005-04-07,2026-12-23,1098,1096
+609,Stagionatura di 18 mesi,Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2005-04-07,2026-12-23,1098,1096
+610,Stagionatura di 24 mesi,Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2005-04-07,2026-12-23,1098,1096
+611,Carnaroli,"Risone, Riso e Sottoprodotti > Riso",EUR/t,2005-04-21,2026-12-23,1097,1078
+612,Fieno 1° taglio 2006,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2005-06-09,2007-06-14,105,90
+613,Svezzati - maschi incroci Pie blue belga da 180 a 200 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/pz,2005-07-07,2006-12-28,77,77
+614,Da ristallo - francesi maschi - Limousine da 300 a 360 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+615,Da ristallo - francesi maschi - incroci - Charolaise extra da 330 a 370 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+616,Da ristallo - francesi maschi - incroci - Charolaise extra da 370 a 420 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+617,Da ristallo - francesi maschi - incroci - Charolaise 1^ cat. da 330 a 370 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+618,Da ristallo - francesi maschi - incroci - Charolaise 1^ cat. da 370 a 420 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+619,Da ristallo - francesi femmine - Limousine di circa 300 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+620,Da ristallo - francesi femmine - incroci Charolaise 1^ cat. di circa 300 Kg.,Bovini (a peso vivo) > Vitelli svezzati e da ristallo,EUR/kg,2005-07-07,2006-12-28,77,76
+622,da 55 a 70 Kg.,Bovini (a peso vivo) > Vitelli maschi Polacchi pezzati neri - 1^ qualità,EUR/pz,2005-07-07,2006-12-28,77,76
+623,Erba medica 2° taglio 2006,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2005-06-23,2007-06-14,103,101
+624,Paglia di frumento 2006,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2005-06-30,2007-06-14,102,101
+625,Strutto raffinato in pacchetti e/o vaschette fino a 1 Kg.,Carni Suine Macellate Fresche > Prodotti trasformati,EUR/kg,2006-01-05,2006-12-28,52,49
+626,Cippato per produzione di energia,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2006-01-05,2023-12-21,912,865
+627,"Granoturco naz.le, a f. farinosa, ibridi e similari, da fuori provincia, f. arrivo (u. max. 14%)",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2006-01-05,2026-12-23,1061,1056
+628,Rondinella,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+629,Pinot nero,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+630,Trebbiano,Uve da vino > DOC (Garda e Garda Colli Mantovani) - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+631,Rosso,Uve da vino > IGT Provincia di Mantova,EUR/t,2006-09-07,2026-09-10,84,82
+632,Cabernet,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+633,Merlot,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+634,Rondinella,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+635,Chardonnay,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+636,Pinot bianco,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+637,Pinot grigio,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+638,Garganega,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+639,Sauvignon,Uve da vino > IGT Alto Mincio - Franco Cantina,EUR/t,2006-09-07,2026-09-10,84,82
+641,Bianco,Uve da vino > IGT Quistello e Sabbioneta,EUR/t,2006-09-07,2026-09-10,84,47
+642,Rosso,Uve da vino > IGT Quistello e Sabbioneta,EUR/t,2006-09-07,2026-09-10,84,47
+647,6 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+648,15 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+649,25 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+650,30 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+651,40 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+652,50 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+653,65 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+654,80 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+655,100 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da allevamento,EUR/kg,2006-11-09,2006-12-28,8,8
+657,oltre 130 a 145 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+658,oltre 145 a 160 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+659,oltre 160 a 180 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+660,oltre 180 Kg.,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Suini da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+662,1^ qualità,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Scrofe da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+663,2^ qualità,Suini (a peso vivo) - prezzi rilevati dalla Camera di Commercio > Scrofe da macello,EUR/kg,2006-11-09,2006-12-28,8,8
+668,Razze da carne (R2 - R3 - U2 - U3) oltre 340 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+669,Pezzate nere o altre razze (O2 - O3) da 300 a 350 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+670,Pezzate nere o altre razze (O2 - O3) da 351 Kg. e oltre,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+671,Pezzate nere o altre razze (P3) da 270 a 300 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+672,Pezzate nere o altre razze (P3) da 301 Kg. e oltre,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+673,Pezzate nere o altre razze (P2) da 240 a 270 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+674,Pezzate nere o altre razze (P2) da 271 Kg. e oltre,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+675,Pezzate nere o altre razze (P1) fino a 210 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+676,Pezzate nere o altre razze (P1) da 211 a 240 Kg.,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+677,Pezzate nere o altre razze (P1) da 241 Kg. e oltre,Bovini > VACCHE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+678,Limousine (U2 - U3 - E2 - E3) da 350 a 380 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+679,Limousine (U2 - U3 - E2 - E3) da 381 a 400 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+680,Limousine (U2 - U3 - E2 - E3) da 401 Kg. e oltre,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+681,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 380 a 420 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+682,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 421 a 450 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+683,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 451 Kg. e oltre,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+684,Incr. Fr. o Irland. o Saler (R2 - R3 - U2 - U3) da 360 a 420 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2023-12-21,860,860
+685,Incr. Fr. o Irland. o Saler (R2 - R3 - U2 - U3) da 421 a 450 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+686,Incr. Fr. o Irland. o Saler (R2 - R3 - U2 - U3) da 451 Kg. e oltre,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+687,Incr. Naz. (R2 - R3) da 280 a 320 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1007
+688,Incr. Naz. (R2 - R3) da 321 a 350 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1007
+689,Incr. Naz. (R2 - R3) da 351 Kg. e oltre,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1007
+690,B.N. Nazionali (O2 - O3) da 270 a 340 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+691,B.N. Nazionali (P2 - P3) da 250 a 300 Kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1006
+692,Limousine (U2 - U3 - E2 - E3) da 230 a 270 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+693,Limousine (U2 - U3 - E2 - E3) da 271 a 300 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+694,Limousine (U2 - U3 - E2 - E3) da 301 Kg. e oltre,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+695,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 260 a 300 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+696,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 301 a 340 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+697,Charolaise o incr. francesi (U2 - U3 - E2 - E3) da 341 Kg. e oltre,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+698,Incr. Naz. o Irland. o Pezz. Rossa (R2 - R3 - U2 - U3) da 240 a 280 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+699,Incr. Naz. o Irland. o Pezz. Rossa (R2 - R3 - U2 - U3) da 281 a 320 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+700,Incr. Naz. o Irland. o Pezz. Rossa (R2 - R3 - U2 - U3) da 321 Kg. e oltre,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+701,B.N. Naz. o Incr. Naz. (O2 - O3) da 260 a 300 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+702,B.N. Naz. o Incr. Naz. (P2 - P3) da 240 a 270 Kg.,Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2007-01-11,2026-12-23,1008,1008
+703,Maggengo di 1° taglio 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-04-26,17,0
+704,Maggengo di 1° taglio 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,23
+705,Fieno di 2° taglio 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,0
+706,Fieno di 2° taglio 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,23
+707,Fieno di 3° taglio 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,0
+708,Fieno di 3° taglio 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,23
+709,Fieno di 4° taglio 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,0
+710,Fieno di 4° taglio 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,23
+711,Erba medica fienata di 1° taglio 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2006-11-30,2007-04-26,22,0
+712,Erba medica fienata di 1° taglio 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2006-11-30,2007-06-14,29,23
+713,Erba medica fienata di 2° taglio e successivi 2006 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,0
+714,Erba medica fienata di 2° taglio e successivi 2006 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-01-04,2007-06-14,24,23
+715,Erba medica 3° taglio 2006,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2007-01-04,2007-06-14,24,24
+716,Erba medica 4° taglio 2006,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2007-01-04,2007-06-14,24,24
+749,Rosato,Vini > DOC (Garda Colli Mantovani),EUR/grado-hL,2007-01-04,2009-12-30,156,0
+750,"Pinot nero (solo per la d.o.c. ""Garda"")",Vini > DOC (Garda e Garda Colli Mantovani),EUR/grado-hL,2007-01-04,2009-12-30,156,0
+751,Rosso,Vini > DOC (Garda Colli Mantovani),EUR/grado-hL,2006-11-30,2009-12-30,161,0
+752,Rosso,Vini > IGT Provincia di Mantova,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+753,Bianco,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+754,Rosato,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+755,Rosso,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+756,Cabernet,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+757,Merlot,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+758,Chardonnay,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+759,Pinot Bianco,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+760,Pinot Grigio,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+761,Garganega,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+762,Sauvignon,Vini > IGT Alto Mincio,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+764,Bianco,Vini > IGT Quistello e Sabbioneta,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+765,Rosso,Vini > IGT Quistello e Sabbioneta,EUR/grado-hL,2007-01-04,2009-12-30,156,0
+1089,Vacche di 1^ qualità (O2 - O3 - R2 - R3),Bovini > VACCHE da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1004
+1090,Vacche di 2^ qualità (P2 - P3),Bovini > VACCHE da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1004
+1091,Vitelloni incroci naz. con tori pie blue belga (U2 - U3 - R2 - R3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2020-12-23,712,710
+1092,"Vitelloni incroci naz. con tori da carne (limousine, charolaise e piemontese)(O2 - O3 - R2 - R3)",Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1006
+1093,Vitelloni limousine (U2 - U3 - E2 - E3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2020-12-23,712,710
+1094,Vitelloni charolaise (U2 - U3 - E2 - E3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2020-12-23,712,710
+1095,Vitelloni incroci francesi (R2 - R3 - U2 - U3 - E2),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1006
+1096,Vitelloni simmenthal bavaresi (R2 - R3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2019-12-19,663,538
+1097,Vitelloni polacchi (O2 - O3 - R2 - R3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2019-12-19,663,538
+1098,Vitelloni pezzati neri nazionali (P2 - P3 - O2 - O3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1005
+1099,Tori pezzati neri da monta (P2 - P3 - O2 - O3),Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2007-01-11,2023-12-21,860,857
+1100,Scottone pezzate nere nazionali (P1 - P2 - P3 - O2 - O3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1006
+1101,Scottone incroci naz. con tori pie blue belga (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2017-01-05,2020-12-23,199,195
+1102,"Scottone incroci naz. con tori da carne (limousine, charolaise e piemontese) (O2 - O3 - R2 - R3)",Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1006
+1103,Scottone limousine (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2007-01-11,2020-12-23,712,710
+1104,Scottone charolaise (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2007-01-11,2020-12-23,712,710
+1105,Pezzati neri/rossi esteri,Bovini > VITELLI da carne bianca da 260 a 300 Kg.,EUR/kg,2007-01-11,2019-09-26,651,651
+1106,Pezzati neri nazionali,Bovini > VITELLI da carne bianca da 260 a 300 Kg.,EUR/kg,2007-01-11,2019-09-26,651,651
+1107,Manzette pezzate nere da ingravidare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2007-01-11,2026-12-23,1008,999
+1108,Manze pezzate nere gravide da 3 a 7 mesi,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2007-01-11,2026-12-23,1008,999
+1109,Manze pezzate nere gravide oltre i 7 mesi,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2007-01-11,2026-12-23,1008,999
+1110,Vacche da latte pezzate nere primipare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2012-01-05,2026-12-23,749,743
+1111,Vacche da latte pezzate nere secondipare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2012-01-05,2026-12-23,749,743
+1112,Manzette pezzate nere da ingravidare,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2007-01-11,2018-12-27,614,601
+1113,Manze pezzate nere gravide da 3 a 7 mesi,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2007-01-11,2018-12-27,614,601
+1114,Manze pezzate nere gravide oltre i 7 mesi,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2007-01-11,2018-12-27,614,601
+1115,Vacche da latte pezzate nere primipare,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2012-01-05,2018-12-27,355,345
+1116,Vacche da latte pezzate nere secondipare,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2012-01-05,2018-12-27,355,345
+1517,Vacche di 3^ qualità (P1),Bovini > VACCHE da macello (a peso vivo),EUR/kg,2007-01-11,2026-12-23,1008,1004
+1563,Vitelli di 3^ qualità maschi da 65 a 70 kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2020-11-26,2026-12-23,301,299
+1564,Vitelli di 2^ qualità maschi da 71 a 80 kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2020-11-26,2026-12-23,301,299
+1566,da 46 a 55 Kg.,"Bovini > Vitelli maschi incroci con tori limousine, charolaise e inrà",EUR/kg,2007-01-11,2020-11-19,707,706
+1567,da 56 a 70 Kg.,"Bovini > Vitelli maschi incroci con tori limousine, charolaise e inrà",EUR/kg,2007-01-11,2020-11-19,707,706
+1568,da 40 a 45 Kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2007-01-11,2023-01-19,813,362
+1569,da 46 a 53 Kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2007-01-11,2023-01-19,813,812
+1570,da 54 a 60 Kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2007-01-11,2023-01-19,813,812
+1600,Incroci nazionali,Bovini > VITELLI da carne bianca da 260 a 300 Kg.,EUR/kg,2007-01-11,2019-09-26,651,651
+1720,Incroci Francesi da carne da 160 a 180 Kg. - maschi,Bovini > Vitelli svezzati,EUR/pz,2007-01-11,2020-12-23,712,186
+1721,Simmenthal - Austriaci da 180 a 200 Kg. - maschi,Bovini > Vitelli svezzati,EUR/pz,2007-01-11,2020-12-23,712,186
+1722,Incroci Pie Blue Belga da 180 a 200 Kg. - maschi,Bovini > Vitelli svezzati,EUR/pz,2007-01-11,2020-12-23,712,186
+1723,Incroci bianchi/rossi dei paesi dell'Est da 270 a 330 Kg. - maschi,Bovini > Vitelli svezzati,EUR/pz,2007-01-11,2020-12-23,712,186
+1724,Limousine - da 240 a 280 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,956
+1725,Limousine - da 281 a 320 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,956
+1726,Limousine - da 321 a 360 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,972
+1727,Limousine - da 361 a 400 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,972
+1728,Charolaise - Incroci Charolaise x Aubrac - da 290 a 330 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,956
+1729,Charolaise - Incroci Charolaise x Aubrac - da 331 a 380 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,972
+1730,Charolaise - Incroci Charolaise x Aubrac - da 381 a 430 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,972
+1731,Charolaise - Incroci Charolaise x Aubrac - da 431 a 470 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,972
+1732,Charolaise - Incroci Charolaise x Aubrac - da 471 a 500 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,963
+1733,Incroci Charolaise x Saler o Aubrac - da 330 a 380 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,970
+1734,Incroci Charolaise x Saler o Aubrac - da 381 a 420 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,970
+1735,Incroci Charolaise x Saler o Aubrac - da 421 a 460 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,970
+1736,Incroci Charolaise x Saler o Aubrac - da 461 a 500 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,961
+1737,Saler e Irlandesi - da 330 a 380 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,985
+1738,Saler e Irlandesi - da 381 a 420 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,985
+1739,Saler e Irlandesi - da 421 a 460 Kg. - maschi,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,985
+1740,Limousine - da 270 a 330 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,957
+1741,Limousine - da 331 a 360 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,973
+1742,Charolaise - Incroci Charolaise x Aubrac - da 290 a 330 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,957
+1743,Charolaise - Incroci Charolaise x Aubrac - da 331 a 360 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,973
+1744,Incroci Charolaise x Saler - da 290 a 330 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,955
+1745,Incroci Charolaise x Saler - da 331 a 360 Kg. - femmine,Bovini > Vitelli da ristallo - (franco arrivo),EUR/kg,2007-01-11,2026-12-23,1008,971
+1746,Polacchi Pezzati Neri - 1^ qualità - da 55 a 70 Kg.,Bovini > Vitelli maschi - esteri,EUR/pz,2007-01-11,2020-12-23,712,210
+1747,Simmenthal Austriaci/Tedeschi - da 76 a 90 Kg.,Bovini > Vitelli maschi - esteri,EUR/pz,2007-01-11,2020-12-23,712,210
+1748,Bianchi e Rossi dei paesi dell'Est - da 70 a 85 Kg.,Bovini > Vitelli maschi - esteri,EUR/pz,2007-01-11,2020-12-23,712,210
+1749,Siero di latte raffreddato per uso industriale,Lattiero - Caseari > Burro,EUR/t,2007-03-15,2011-04-07,212,212
+1750,Siero di latte per uso zootecnico,Lattiero - Caseari > Burro,EUR/t,2007-03-15,2011-04-07,212,212
+1751,Semi di soia esteri geneticamente modificati (franco partenza porto),Cereali e Prodotti Affini e Derivati > Semi oleosi,EUR/t,2007-04-05,2026-12-23,996,742
+1752,di produzione nazionale - convenzionale - 44% di prot.,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2007-04-05,2026-12-23,996,978
+1753,di produzione nazionale derivante da o.g.m. 44% di prot.,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2007-04-05,2026-12-23,996,990
+1754,di produzione estera derivante da o.g.m. 44% di prot.,Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2007-04-05,2026-12-23,996,990
+1755,Maggengo di 1° taglio 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-05-03,2008-05-15,55,6
+1756,Erba medica fienata di 1° taglio 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-05-03,2008-05-15,55,6
+1757,Fieno 1° taglio 2007,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2007-05-03,2008-05-15,55,55
+1760,Fieno di 2° taglio 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-06-19,53,5
+1761,Fieno di 2° taglio 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-09-11,65,39
+1762,Fieno di 3° taglio 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-07-24,58,7
+1763,Fieno di 3° taglio 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-09-11,65,32
+1764,Fieno di 4° taglio 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-09-18,66,5
+1765,Fieno di 4° taglio 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-09-18,66,29
+1766,Erba medica fienata di 1° taglio 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-06-12,52,39
+1767,Erba medica fienata di 2° taglio e successivi 2007 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-06-19,53,5
+1768,Erba medica fienata di 2° taglio e successivi 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-09-11,65,39
+1769,Orzo nostrano in natura: p.s. min. 52 sino a 55 (u. max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2007-06-21,2025-06-12,909,237
+1770,Maggengo di 1° taglio 2007 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2007-06-21,2008-06-12,52,39
+1771,Erba medica 2° taglio 2007,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2007-06-21,2008-06-19,53,52
+1772,Paglia di frumento 2007,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2007-06-21,2008-06-26,54,52
+1773,Mercantile (p.s. non inf. a Kg. 70/hl; u. max. 14%),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2008-06-26,2026-12-23,932,220
+1774,Erba medica 3° taglio e successivi 2007,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia,EUR/t,2008-01-03,2008-08-28,35,24
+1776,Erba medica fienata di 1° taglio 2008 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2008-05-22,2009-05-14,51,4
+1777,Fieno 1° taglio 2008,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2008-05-22,2009-05-14,51,50
+1778,Maggengo di 1° taglio 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-06-19,2009-05-14,47,37
+1779,Erba medica fienata di 1° taglio 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-06-19,2009-05-14,47,37
+1780,Fieno di 2° taglio 2008 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2008-06-26,2009-05-14,46,5
+1781,Erba medica fienata di 2° taglio e successivi 2008 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2008-06-26,2009-05-14,46,5
+1782,Erba medica 2° taglio 2008,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2008-06-26,2009-05-14,46,45
+1784,"Fino (c.e.1% max.;p.s. min.80;u. max.13%;prot.13,5% min.;b. max.20%;v. max.6%)",Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2008-07-03,2019-07-11,564,528
+1785,Buono merc.(c.e.1% max.;p.s.min.78;u.max.13%;prot.12% min.;b.max.30%;v.max.6%),Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2008-07-03,2019-07-11,564,480
+1786,Mercantile (c.e.1% max.;p.s. min.75;u. max.13%;prot.11% min.;b. max.40%;v. max.6%),Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2008-07-03,2019-07-11,564,147
+1787,Paglia di frumento 2008 (Rotoballe e balloni),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2008-07-03,2009-06-18,50,49
+1788,Altri usi (u. max. 13%),Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2008-07-17,2026-03-26,891,133
+1789,Fieno di 3° taglio 2008 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2008-07-31,2009-05-14,41,7
+1790,Erba medica 3° taglio e successivi 2008,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2008-09-04,2009-05-14,36,35
+1791,Fieno di 2° taglio 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-09-18,2009-05-14,34,31
+1792,Fieno di 3° taglio 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-09-18,2009-05-14,34,31
+1793,Erba medica fienata di 2° taglio e successivi 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-09-18,2009-05-14,34,31
+1794,Fieno di 4° taglio 2008 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2008-09-25,2009-05-14,33,0
+1795,Fieno di 4° taglio 2008 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2008-09-25,2009-05-14,33,30
+1796,Incroci Nazionali pie blue belga (U2 - U3) da 320 Kg. e oltre,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2009-01-08,2026-12-23,905,904
+1797,Maggengo di 1° taglio 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-05-20,53,2
+1798,Maggengo di 1° taglio 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-06-03,55,37
+1799,Fieno di 2° taglio 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-06-24,58,2
+1800,Fieno di 2° taglio 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-09-23,71,37
+1801,Fieno di 3° taglio 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-07-29,63,4
+1802,Fieno di 3° taglio 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-09-23,71,30
+1803,Fieno di 4° taglio 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-09-02,68,19
+1804,Fieno di 4° taglio 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-09-23,71,12
+1805,Erba medica fienata di 1° taglio 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-05-20,53,2
+1806,Erba medica fienata di 1° taglio 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-06-03,55,37
+1807,Erba medica fienata di 2° taglio e successivi 2009 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-06-24,58,2
+1808,Erba medica fienata di 2° taglio e successivi 2009 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2009-05-21,2010-09-30,72,37
+1809,Fieno 1° taglio 2009,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2009-05-21,2010-05-20,53,47
+1810,Erba medica 2° taglio 2009,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2009-05-21,2010-06-24,58,47
+1811,Erba medica 3° taglio e successivi 2009,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2009-05-21,2010-07-29,63,41
+1812,Paglia di frumento 2009 (Rotoballe e balloni),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2009-07-02,2010-06-24,52,43
+1813,Orzo estero p.s. 63/64 (franco destino del compratore),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2010-01-07,2026-12-23,853,834
+1814,Maggengo di 1° taglio 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-05-27,2011-05-05,50,2
+1815,Erba medica fienata di 1° taglio 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-05-27,2011-05-05,50,2
+1816,Fieno 1° taglio 2010,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2010-05-27,2011-05-05,50,37
+1817,Maggengo di 1° taglio 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-06-10,2011-06-16,54,30
+1818,Erba medica fienata di 1° taglio 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-06-10,2011-06-16,54,30
+1819,Fieno di 2° taglio 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-07-01,2011-06-16,51,3
+1820,Erba medica fienata di 2° taglio e successivi 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-07-01,2011-06-16,51,3
+1821,Erba medica 2° taglio 2010,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2010-07-01,2011-06-16,51,50
+1822,Paglia di frumento 2010 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2010-07-01,2011-06-16,51,51
+1823,Fieno di 3° taglio 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-08-05,2011-06-16,46,2
+1824,Erba medica 3° taglio e successivi 2010,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2010-08-05,2011-06-16,46,45
+1825,Fieno di 4° taglio 2010 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2010-09-09,2011-06-16,41,2
+1826,Fieno di 2° taglio 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-09-30,2011-06-16,38,30
+1827,Fieno di 3° taglio 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-10-07,2011-06-16,37,29
+1828,Fieno di 4° taglio 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-10-07,2011-06-16,37,29
+1829,Erba medica fienata di 2° taglio e successivi 2010 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2010-10-21,2011-06-16,35,27
+1831,Siero di latte raffreddato per uso industriale,Lattiero - Caseari > Siero,EUR/t,2011-04-14,2026-12-23,786,786
+1832,Siero di latte per uso zootecnico,Lattiero - Caseari > Siero,EUR/t,2011-04-14,2026-12-23,786,757
+1833,Maggengo di 1° taglio 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-05-12,2012-05-10,53,4
+1834,Erba medica fienata di 1° taglio 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-05-12,2012-05-10,53,4
+1835,Fieno 1° taglio 2011,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2011-05-12,2012-05-17,54,53
+1836,Erba medica 2° taglio 2011,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2011-06-23,2012-05-17,48,47
+1837,Paglia di frumento 2011 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2011-06-23,2012-07-12,56,51
+1838,Maggengo di 1° taglio 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1839,Erba medica fienata di 2° taglio e successivi 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,6
+1840,Erba medica fienata di 2° taglio e successivi 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1841,Fieno di 2° taglio 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1842,Fieno di 3° taglio 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,3
+1843,Fieno di 3° taglio 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1844,Fieno di 4° taglio 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1845,Fieno di 4° taglio 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,0
+1846,Erba medica fienata di 1° taglio 2011 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,32
+1847,Erba medica 3° taglio e successivi 2011,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 90 gg.),EUR/t,2011-06-23,2012-05-17,48,42
+1848,Fieno di 2° taglio 2011 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2011-06-23,2012-05-10,47,3
+1849,certificate di 1 anno R1 F1,Pioppi > Pioppelle da vivaio,EUR/pz,2011-09-01,2023-12-21,619,353
+1850,Vacche da latte pezzate nere di terzo parto e oltre,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2012-01-05,2026-12-23,749,743
+1851,Vacche da latte pezzate nere di terzo parto e oltre,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2012-01-05,2018-12-27,355,345
+1852,Maggengo di 1° taglio 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,2
+1853,Maggengo di 1° taglio 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1854,Fieno di 2° taglio 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,2
+1855,Fieno di 2° taglio 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1856,Fieno di 3° taglio 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,4
+1857,Fieno di 3° taglio 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1858,Fieno di 4° taglio 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,2
+1859,Fieno di 4° taglio 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1860,Erba medica fienata di 1° taglio 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,2
+1861,Erba medica fienata di 1° taglio 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1862,Erba medica fienata di 2° taglio e successivi 2012 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,7
+1863,Erba medica fienata di 2° taglio e successivi 2012 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2012-05-17,2013-05-09,51,30
+1864,Erba medica 2° taglio 2012,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2012-05-24,2013-05-30,53,37
+1865,Erba medica 3° taglio e successivi 2012,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2012-05-24,2013-05-30,53,41
+1866,Paglia di frumento 2012 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2012-05-24,2013-06-20,56,51
+1867,Fieno 1° taglio 2012,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2012-05-24,2013-05-30,53,37
+1869,GRANA (con bollo provvisorio di origine del Grana Padano) - Stagionatura tra i 60 e i 90 giorni fuori sale,Lattiero - Caseari > Formaggio Grana Padano,EUR/kg,2012-05-31,2026-12-23,727,727
+1870,Kg. 7,Suini (a peso vivo) > Suini da allevamento (quotazioni al kg.),EUR/pz,2013-01-17,2018-05-24,272,267
+1871,Maggengo di 1° taglio 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,3
+1872,Maggengo di 1° taglio 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,19
+1873,Fieno di 2° taglio 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,4
+1874,Fieno di 2° taglio 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,19
+1875,Fieno di 3° taglio 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,2
+1876,Fieno di 3° taglio 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,19
+1877,Fieno di 4° taglio 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,4
+1878,Fieno di 4° taglio 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,19
+1879,Erba medica fienata di 1° taglio 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,3
+1880,Erba medica fienata di 1° taglio 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,19
+1881,Erba medica fienata di 2° taglio e successivi 2013 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,12
+1882,Erba medica fienata di 2° taglio e successivi 2013 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2013-05-16,2014-05-08,50,22
+1884,Erba medica 2° taglio 2013,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2013-06-06,2014-05-22,49,23
+1885,Erba medica 3° taglio e successivi 2013,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2013-06-06,2014-05-22,49,29
+1886,Fieno 1° taglio 2013,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2013-06-06,2014-05-15,48,22
+1887,Paglia di frumento 2013 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2013-06-27,2014-06-05,48,47
+1889,"Granoturco estero, f. arrivo (camion ribaltabile)-non comunitario (val.min.rif. ad aflat.B1 max.20 ppb-val.max.rif. ad aflat.B1 max.3 ppb)",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2014-01-02,2026-12-23,648,633
+1891,"Decorticata - di produzione nazionale derivante da OGM, 47% di prot.",Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2014-01-02,2026-12-23,648,641
+1892,"Decorticata - di produzione estera derivante da OGM, 47% di prot.",Cereali e Prodotti Affini e Derivati > Farina di estrazione di soia tostata (rinfusa-franco arrivo-autotreno completo),EUR/t,2014-01-02,2026-12-23,648,646
+1893,Maggengo di 1° taglio 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,3
+1894,Maggengo di 1° taglio 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1895,Fieno di 2° taglio 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,3
+1896,Fieno di 2° taglio 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1897,Fieno di 3° taglio 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,2
+1898,Fieno di 3° taglio 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1899,Fieno di 4° taglio 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,3
+1900,Fieno di 4° taglio 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1901,Erba medica fienata di 1° taglio 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,3
+1902,Erba medica fienata di 1° taglio 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1903,Erba medica fienata di 2° taglio e successivi 2014 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,9
+1904,Erba medica fienata di 2° taglio e successivi 2014 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2014-05-15,2015-05-07,50,23
+1905,Fieno 1° taglio 2014,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2014-05-22,2015-05-14,50,48
+1906,Erba medica 2° taglio 2014,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2014-05-29,2015-05-14,49,46
+1907,Erba medica 3° taglio e successivi 2014,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2014-05-29,2015-05-14,49,41
+1908,Paglia di frumento 2014 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2014-06-12,2015-05-28,49,46
+1909,Maggengo di 1° taglio 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,2
+1910,Maggengo di 1° taglio 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1911,Fieno di 2° taglio 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,3
+1912,Fieno di 2° taglio 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1913,Fieno di 3° taglio 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,2
+1914,Fieno di 3° taglio 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1915,Fieno di 4° taglio 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,0
+1916,Fieno di 4° taglio 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1917,Erba medica fienata di 1° taglio 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,2
+1918,Erba medica fienata di 1° taglio 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1919,Erba medica fienata di 2° taglio e successivi 2015 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,12
+1920,Erba medica fienata di 2° taglio e successivi 2015 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2015-05-14,2016-04-28,50,32
+1921,Fieno 1° taglio 2015,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2015-05-21,2016-05-19,52,42
+1922,Erba medica 2° taglio 2015,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2015-05-21,2016-06-23,57,40
+1923,Erba medica 3° taglio e successivi 2015,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2015-05-21,2016-07-14,60,37
+1924,Paglia di frumento 2015 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2015-06-04,2016-06-23,55,51
+1926,"Granoturco naz.zoot.aflat.B1 inf. a 0,005ppm(5ppb)DON inf. a 4ppm(4.000 ppb)u.max14%",Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2015-09-10,2026-12-23,563,51
+1927,Granoturco nazionale-alimentare-u.max 14%-conforme ai Reg.UE 1881/2006;1126/2007;165/2010,Cereali e Prodotti Affini e Derivati > Granoturco,EUR/t,2015-09-10,2026-12-23,563,6
+1929,Kg. 7,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1930,Kg. 15,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1931,Kg. 25,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1932,Kg. 30,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1933,Kg. 40,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1934,Kg. 50,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1935,Kg. 65,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1936,Kg. 80,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1937,Kg. 100,Suini (a peso vivo) > Suini da allevamento (quotazioni al capo),EUR/pz,2016-01-07,2018-05-24,122,122
+1938,Paglia di frumento 2016 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2016-01-07,2017-06-01,73,71
+1939,Maggengo di 1° taglio 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,4
+1940,Maggengo di 1° taglio 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,30
+1941,Fieno di 2° taglio 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,3
+1942,Fieno di 2° taglio 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,33
+1943,Fieno di 3° taglio 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,3
+1944,Fieno di 3° taglio 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,33
+1945,Fieno di 4° taglio 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,2
+1946,Fieno di 4° taglio 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,33
+1947,Erba medica fienata di 1° taglio 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,4
+1948,Erba medica fienata di 1° taglio 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,33
+1949,Erba medica fienata di 2° taglio e successivi 2016 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,13
+1950,Erba medica fienata di 2° taglio e successivi 2016 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2016-05-05,2017-05-18,54,33
+1951,Fieno 1° taglio 2016,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2016-05-26,2017-05-18,51,51
+1952,Erba medica 2° taglio 2016,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2016-06-30,2017-05-18,46,46
+1953,Paglia di frumento 2016 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2016-06-30,2017-05-18,46,45
+1954,Erba medica 3° taglio e successivi 2016,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2016-07-21,2017-05-18,43,43
+1955,Di forza (c.e.1%max.;p.s. non inf. a Kg.80/hl;u.max.14%;prot.14% min.;w min.350),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2017-01-05,2026-12-23,495,464
+1956,Incr. Naz. con tori pie blue belga (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2017-01-05,2026-12-23,495,491
+1957,Maggengo di 1° taglio 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,4
+1958,Maggengo di 1° taglio 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1959,Fieno di 2° taglio 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,4
+1960,Fieno di 2° taglio 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1961,Fieno di 3° taglio 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,3
+1962,Fieno di 3° taglio 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1963,Fieno di 4° taglio 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,0
+1964,Fieno di 4° taglio 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1965,Erba medica fienata di 1° taglio 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,3
+1966,Erba medica fienata di 1° taglio 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1967,Erba medica fienata di 2° taglio e successivi 2017 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,13
+1968,Erba medica fienata di 2° taglio e successivi 2017 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2017-05-25,2018-05-17,50,29
+1969,Fieno 1°taglio 2017,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2017-05-25,2018-05-24,51,43
+1970,Erba medica 2° taglio 2017,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2017-05-25,2018-06-07,53,48
+1971,Paglia di frumento 2017 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2017-05-25,2018-06-07,53,47
+1972,Erba medica 3° taglio e successivi 2017,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2017-05-25,2018-06-07,53,40
+1973,Paglia di frumento 2017 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2017-06-08,2018-06-07,51,47
+1974,Lambrusco,Uve da vino > IGT Provincia di Mantova,EUR/t,2017-09-14,2026-09-10,39,25
+1975,Stagionatura di 30 mesi,Lattiero - Caseari > Formaggio Parmigiano Reggiano,EUR/kg,2018-01-11,2026-12-23,443,443
+1976,Incr. Naz. con tori pie blue belga IT./IT. (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso morto),EUR/kg,2018-01-11,2026-12-23,444,438
+1978,Scottone Incr. Naz. con tori pie blue belga IT./IT. (U2 - U3 - E2 - E3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2018-01-11,2020-12-23,148,142
+1979,Maggengo di 1° taglio 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,3
+1980,Maggengo di 1° taglio 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,48
+1981,Fieno di 2° taglio 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,4
+1982,Fieno di 2° taglio 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-07-04,57,45
+1983,Fieno di 3° taglio 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,3
+1984,Fieno di 3° taglio 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-07-04,57,43
+1985,Fieno di 4° taglio 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,3
+1986,Fieno di 4° taglio 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-07-04,57,37
+1987,Erba medica fienata di 1° taglio 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,3
+1988,Erba medica fienata di 1° taglio 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,48
+1989,Erba medica fienata di 2° taglio e successivi 2018 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-06-06,53,4
+1990,Erba medica fienata di 2° taglio e successivi 2018 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2018-05-24,2019-07-04,57,47
+1991,Fieno 1° taglio 2018,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2018-05-31,2019-06-06,52,51
+1992,Erba medica 2° taglio 2018,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2018-06-14,2019-07-18,56,52
+1993,Paglia di frumento 2018 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2018-06-14,2019-07-04,54,49
+1994,Erba medica 3° taglio e successivi 2018,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2018-06-14,2019-07-18,56,48
+1995,Paglia di frumento 2018 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2018-06-14,2019-07-04,54,49
+1997,Manzette pezzate nere da ingravidare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/pz,2019-01-10,2026-12-23,394,389
+1998,Manze pezzate nere gravide da 3 a 7 mesi,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/pz,2019-01-10,2026-12-23,394,389
+1999,Manze pezzate nere gravide oltre i 7 mesi,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/pz,2019-01-10,2026-12-23,394,389
+2000,Vacche da latte pezzate nere primipare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/pz,2019-01-10,2026-12-23,394,389
+2001,Vacche da latte pezzate nere secondipare,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/pz,2019-01-10,2026-12-23,394,389
+2002,Vacche da latte pezzate nere di terzo parto e oltre,Bovini > Da allevamento da latte: capi iscritti al libro genealogico (Parmigiano Reggiano),EUR/t,2019-01-10,2026-12-23,394,389
+2003,Maggengo di 1° taglio 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,5
+2004,Maggengo di 1° taglio 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,34
+2005,Fieno di 2° taglio 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,4
+2006,Fieno di 2° taglio 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,34
+2007,Fieno di 3° taglio 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,3
+2008,Fieno di 3° taglio 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,34
+2009,Fieno di 4° taglio 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,0
+2010,Fieno di 4° taglio 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,33
+2011,Erba medica fienata di 1° taglio 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,5
+2012,Erba medica fienata di 1° taglio 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,34
+2013,Erba medica fienata di 2° taglio e successivi 2019 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,9
+2014,Erba medica fienata di 2° taglio e successivi 2019 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2019-06-13,2020-05-21,46,34
+2015,Fieno di 1° taglio 2019,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2019-06-13,2020-05-21,46,38
+2016,Erba medica 2° taglio 2019,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2019-06-13,2020-05-21,46,36
+2017,Erba medica 3° taglio e successivi 2019,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2019-06-13,2020-05-21,46,40
+2018,Paglia di frumento 2019 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2019-06-13,2020-06-25,51,48
+2019,Paglia di frumento 2019 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2019-06-13,2020-06-25,51,48
+2020,"Fino (c.e.1% max;p.s. min.80; u.max13%;prot.13,5%min.;b.max20%;v.max 15%)",Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2019-07-18,2026-03-26,329,310
+2021,Buono merc. (c.e.1%max.;p.s.min.78;u.max.13%;prot.12%min.;b.max.30%;v.max.20%),Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2019-07-18,2026-03-26,329,309
+2022,Mercantile (c.e.1%max;p.s. min.74;u.max.13%;prot.11%min.;b.max40%;v.max 25/30%),Cereali e Prodotti Affini e Derivati > Frumento duro,EUR/t,2019-07-18,2026-03-26,329,181
+2023,Pezzati neri nazionali,Bovini > VITELLI da carne bianca da 260 a 300 Kg. (a peso morto),EUR/kg,2019-10-03,2026-12-23,357,357
+2024,Incroci nazionali 1^,Bovini > VITELLI da carne bianca da 260 a 300 Kg. (a peso morto),EUR/kg,2019-10-03,2026-12-23,357,357
+2025,Incroci nazionali 2^,Bovini > VITELLI da carne bianca da 260 a 300 Kg. (a peso morto),EUR/kg,2019-10-03,2026-12-23,357,357
+2026,Maggengo di 1° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-14,2021-06-03,54,4
+2027,Maggengo di 1° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-14,2021-06-03,54,50
+2028,Erba medica 1° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-14,2021-06-17,56,4
+2030,Erba medica 1° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-14,2021-06-17,56,52
+2031,Fieno 1° taglio 2020,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2020-05-14,2021-06-03,54,54
+2032,Fieno 2° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,1
+2033,Fieno 2° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,50
+2034,Fieno 3° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,4
+2035,Fieno 3° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,43
+2036,Fieno 4° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,2
+2037,Fieno 4° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-07-01,56,39
+2038,Erba medica 2° taglio 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-06-17,54,5
+2039,Erba medica 2° taglio 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2020-05-28,2021-06-17,54,46
+2040,Erba medica 2° taglio 2020,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2020-05-28,2021-06-17,54,51
+2041,Erba medica 3° taglio e successivi 2020,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2020-05-28,2021-07-01,56,45
+2042,Paglia di frumento 2020 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2020-07-02,2021-07-01,51,50
+2043,Paglia di frumento 2020 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2020-07-02,2021-07-01,51,50
+2046,da 43 a 54 Kg.,Bovini > Vitelli maschi e femmine incroci e inrà,EUR/kg,2020-11-26,2022-02-10,60,60
+2047,da 55 a 65 Kg.,Bovini > Vitelli maschi e femmine incroci e inrà,EUR/kg,2020-11-26,2026-12-23,301,299
+2048,Vitelloni Limousine (U2 -U3 - E2 - E3) da Kg 550 a Kg. 600,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2049,Vitelloni Limousine (U2 -U3 - E2 - E3) da Kg 600 a Kg. 650,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2050,Vitelloni Limousine (U2 -U3 - E2 - E3) oltre kg. 650,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2051,Vitelloni charolaise (U2 - U3 - E2 - E3) da kg. 650 a kg. 700,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2052,Vitelloni charolaise (U2 - U3 - E2 - E3) da kg. 700 a kg. 750,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2053,Vitelloni charolaise (U2 - U3 - E2 - E3) oltre kg. 750,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2054,Vitelloni incroci naz. con tori pie blue belga 1^ da kg. 550 a kg. 650,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2055,Vitelloni incroci naz. con tori pie blue belga 1^ da kg. 600 a kg. 700,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2056,Scottone limousine (U2 - U3 - E2 - E3) da kg. 430 a kg. 470,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2057,Scottone limousine (U2 - U3 - E2 - E3) da kg. 470 a kg. 530,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2058,Scottone limousine (U2 - U3 - E2 - E3) oltre kg. 530,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2059,Scottone charolaise (U2 - U3 - E2 - E3) da kg. 500 a kg. 550,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2060,Scottone charolaise (U2 - U3 - E2 - E3) da kg. 550 a kg. 600,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2061,Scottone charolaise (U2 - U3 - E2 - E3) oltre kg. 600,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2062,Scottone incroci naz. con tori pie blue belga (U2 - U3 - E2 - E3) da kg. 460 a kg. 510,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2063,Scottone incroci naz. con tori pie blue belga (U2 - U3 - E2 - E3) oltre kg. 510,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2064,Scottone Incr. Naz. con tori pie blue belga IT./IT. (U2 - U3 - E2 - E3) da gk. 460 a kg. 510,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2065,Scottone Incr. Naz. con tori pie blue belga IT./IT. (U2 - U3 - E2 - E3) oltre kg. 510,Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2021-01-07,2026-12-23,296,296
+2066,Vitelli Pie Blue Belga maschi da kg. 220 a kg. 300,Bovini > Vitelli svezzati,EUR/kg,2021-01-07,2026-12-23,296,296
+2067,Vitelli Pie Blue Belga femmine da kg. 200 a kg. 280,Bovini > Vitelli svezzati,EUR/kg,2021-01-07,2026-12-23,296,296
+2068,Erba medica 3° taglio 2020 e successivi 2020 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-01-07,2021-07-01,26,0
+2069,Erba medica 3° taglio 2020 e successivi 2020 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-01-07,2021-07-01,26,25
+2070,Maggengo di 1° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-10,2022-05-19,47,1
+2071,Maggengo di 1° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-10,2022-05-19,47,46
+2072,Erba medica 1° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-10,2022-05-19,47,1
+2073,Erba medica 1° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-10,2022-05-19,47,46
+2074,Fieno 1° taglio 2021,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2021-06-10,2022-05-19,47,47
+2075,Erba medica 2° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-24,2022-06-16,49,0
+2076,Erba medica 2° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-06-24,2022-06-16,49,49
+2077,Erba medica 2° taglio 2021,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2021-06-24,2022-06-16,49,49
+2078,Fieno 2° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-01,2022-06-16,48,2
+2079,Fieno 2° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-01,2022-06-16,48,46
+2080,Paglia di frumento 2021 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2021-07-01,2022-06-16,48,47
+2081,Paglia di frumento 2021 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2021-07-01,2022-06-16,48,47
+2082,Fieno 3° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,1
+2083,Fieno 3° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,44
+2084,Fieno 4° taglio 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,1
+2085,Fieno 4° taglio 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,39
+2086,Erba medica 3° taglio 2021 e successivi 2021 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,1
+2087,Erba medica 3° taglio 2021 e successivi 2021 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2021-07-08,2022-06-30,49,45
+2088,Erba medica 3° taglio 2021 e successivi 2021,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2021-07-08,2022-07-07,50,48
+2089,Orzo estero p.s. 63/64 (partenza magazzini interni),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2022-01-13,2026-12-23,246,130
+2090,Orzo estero p.s. oltre 66 (partenza magazzini interni),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2022-01-13,2026-12-23,246,21
+2091,da pioppeto certificato FSC,Pioppi > Pioppi in piedi,EUR/t,2022-01-13,2023-12-21,98,98
+2092,da pioppeto certificato PEFC,Pioppi > Pioppi in piedi,EUR/t,2022-01-13,2023-12-21,98,98
+2093,da trancia diam. min. 21 cm certificata FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-01-13,2023-12-21,98,98
+2094,da trancia diam. min. 21 cm certificata PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-01-13,2023-12-21,98,98
+2095,da sega per imballo certificata FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-01-13,2023-12-21,98,98
+2096,da sega per imballo certificata PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-01-13,2023-12-21,98,98
+2097,da cartiera diam. da 12 a 20 cm certificata FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-02-03,2023-12-21,95,95
+2098,da cartiera diam. da 12 a 20 cm certificata PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/t,2022-02-03,2023-12-21,95,95
+2099,da 48 a 54 kg.,Bovini > Vitelli maschi e femmine incroci e inrà,EUR/kg,2022-02-17,2026-12-23,241,239
+2100,Maggengo di 1° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-05-26,2023-06-01,51,1
+2101,Maggengo di 1° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-05-26,2023-06-01,51,50
+2102,Erba medica 1° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-05-26,2023-06-01,51,1
+2103,Erba medica 1° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-05-26,2023-06-01,51,50
+2104,Fieno 1° taglio 2022,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2022-05-26,2023-06-01,51,51
+2105,Fieno 2° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-06-23,2023-06-22,50,1
+2106,Fieno 2° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-06-23,2023-06-22,50,49
+2107,Erba medica 2° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-06-23,2023-06-15,49,1
+2108,Erba medica 2° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-06-23,2023-06-15,49,48
+2109,Erba medica 2° taglio 2022,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2022-06-23,2023-06-15,49,49
+2110,Paglia di frumento 2022 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2022-06-23,2023-06-15,49,49
+2111,Paglia di frumento 2022 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2022-06-23,2023-06-15,49,49
+2112,Fieno 3° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,1
+2113,Fieno 3° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,46
+2114,Fieno 4° taglio 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,2
+2115,Fieno 4° taglio 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,39
+2116,Erba medica 3° taglio 2022 e successivi 2022 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,2
+2117,Erba medica 3° taglio 2022 e successivi 2022 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2022-07-07,2023-06-29,49,46
+2118,Erba medica 3° taglio 2022 e successivi 2022,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2022-07-07,2023-06-29,49,48
+2119,Grano foraggero ed erbai misti (in campo),Foraggi e paglia > Foraggio secco,EUR/t,2023-01-12,2026-12-23,197,10
+2120,Grano foraggero ed erbai misti (in cascina),Foraggi e paglia > Foraggio secco,EUR/t,2023-01-12,2026-12-23,197,183
+2121,Trinciato di mais 1° raccolto,Foraggi e paglia > Foraggio secco,EUR/t,2023-01-12,2023-09-07,34,6
+2122,Similari del Carnaroli (resa 55 - 61),"Risone, Riso e Sottoprodotti > Risone",EUR/t,2023-01-12,2026-12-23,197,170
+2123,Maggengo 1° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-08,2024-05-30,49,2
+2124,Maggengo 1° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-08,2024-05-30,49,43
+2125,Erba medica 1° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-08,2024-05-30,49,2
+2126,Erba medica 1° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-08,2024-05-30,49,43
+2127,Fieno 1° taglio 2023,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2023-06-08,2024-05-30,49,45
+2128,Erba medica 2° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-22,2024-06-20,50,2
+2129,Erba medica 2° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-22,2024-06-20,50,47
+2130,Erba medica 2° taglio 2023,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2023-06-22,2024-06-20,50,49
+2131,Paglia di frumento 2023 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2023-06-22,2024-06-20,50,49
+2132,Paglia di frumento 2023 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2023-06-22,2024-06-20,50,49
+2133,Fieno 2° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-29,2024-06-20,49,2
+2134,Fieno 2° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-06-29,2024-06-20,49,46
+2135,Fieno 3° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,2
+2136,Fieno 3° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,43
+2137,Fieno 4° taglio 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,5
+2138,Fieno 4° taglio 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,35
+2139,Erba medica 3° taglio 2023 e successivi 2023 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,2
+2140,Erba medica 3° taglio 2023 e successivi 2023 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2023-07-06,2024-07-04,50,45
+2141,Erba medica 3° taglio 2023 e successivi 2023,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2023-07-06,2024-07-04,50,45
+2142,Orzo nostrano in natura: p.s. oltre 64 (u.max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2023-07-06,2025-06-12,96,89
+2143,Trinciato di mais 2° raccolto,Foraggi e paglia > Foraggio secco,EUR/t,2023-09-14,2024-07-25,44,5
+2144,pioppi da pioppeto diametro in punta fino a 10 cm,Pioppi > Pioppi in piedi,EUR/100kg,2024-01-11,2026-12-23,148,148
+2145,pioppi da pioppeto diametro in punta fino a 10 cm; certificato FSC,Pioppi > Pioppi in piedi,EUR/100kg,2024-01-11,2026-12-23,148,148
+2146,pioppi da pioppeto diametro in punta fino a 10 cm; certificato PEFC,Pioppi > Pioppi in piedi,EUR/100kg,2024-01-11,2026-12-23,148,148
+2147,pioppi di ripa diametro in punta fino a 10 cm,Pioppi > Pioppi in piedi,EUR/100kg,2024-01-11,2026-12-23,148,148
+2148,pioppo per trancia diametro da 21 cm,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2149,pioppo per trancia diametro da 21 cm; certificato FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2150,pioppo per trancia diametro da 21 cm; certificato PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2151,pioppo per cartiera diametro da 10 cm,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2152,pioppo per cartiera diametro da 10 cm; certificato FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2153,pioppo per cartiera diametro da 10 cm; certificato PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2154,pioppo per segheria,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2155,pioppo per segheria; certificato FSC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2156,pioppo per segheria; certificato PEFC,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2157,pioppo per cimali (cippato),Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,148
+2158,pioppo per altri utilizzi,Pioppi > Tronchi di pioppo (su autocarro in partenza),EUR/100kg,2024-01-11,2026-12-23,148,0
+2159,pioppelle certificate di 1 anno - R1 - F1,Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,77
+2160,pioppelle certificate di 1 anno - R2 - F1,Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,90
+2161,pioppelle certificate di 1 anno - R3 - F1,Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,90
+2162,"pioppelle certificate di 2 anni circonferenza 12-14,5 cm",Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,90
+2163,"pioppelle certificate di 2 anni circonferenza 14,5-17 cm",Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,90
+2164,pioppelle certificate di 2 anni circonferenza oltre 17 cm,Pioppi > Pioppelle da vivaio,EUR/pz,2024-01-11,2026-12-23,148,90
+2165,Vitelli di 2^ qualità femmine da 71 a 80 kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2023-12-14,2026-12-23,150,148
+2166,Vitelli di 3^ qualità femmine da 65 a 70 kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2023-12-14,2026-12-23,150,148
+2169,Incroci Aubrac (E2-E3) 1^ qualità,Bovini > VITELLONI da macello (a peso vivo),EUR/kg,2024-01-11,2026-12-23,148,148
+2170,Incroci Aubrac (E2-E3) da 400 Kg. a 450 kg.,Bovini > VITELLONI da macello (a peso morto),EUR/kg,2024-01-11,2026-12-23,148,148
+2171,da 45 a 48 kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2024-01-25,2026-12-23,146,143
+2172,da 49 a 55 kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2024-01-25,2026-12-23,146,144
+2173,da 56 a 65 kg.,Bovini > Vitelli maschi pezzati neri,EUR/kg,2024-01-25,2026-12-23,146,144
+2174,Maggengo 1° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-06,2025-06-12,51,2
+2175,Maggengo 1° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-06,2025-06-12,51,44
+2176,Erba medica 1° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-06,2025-05-15,47,2
+2177,Erba medica 1° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-06,2025-05-15,47,43
+2178,Fieno 1° taglio 2024,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2024-06-06,2025-04-30,45,44
+2179,Fieno 2° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-27,2025-06-19,49,2
+2180,Fieno 2° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-27,2025-06-19,49,45
+2181,Erba medica 2° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-27,2025-06-12,48,2
+2182,Erba medica 2° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-06-27,2025-06-12,48,45
+2183,Erba medica 2° taglio 2024,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2024-06-27,2025-06-12,48,47
+2184,Paglia di frumento 2024 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2024-06-27,2025-06-19,49,47
+2185,Paglia di frumento 2024 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2024-06-27,2025-06-19,49,47
+2186,Fieno 3° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-07-17,52,3
+2187,Fieno 3° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-07-17,52,44
+2188,Fieno 4° taglio 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-06-26,49,0
+2189,Fieno 4° taglio 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-06-26,49,0
+2190,Erba medica 3° taglio 2024 e successivi 2024 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-07-03,50,1
+2191,Erba medica 3° taglio 2024 e successivi 2024 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2024-07-04,2025-07-03,50,45
+2192,Erba medica 3° taglio 2024 e successivi 2024,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2024-07-04,2025-07-03,50,46
+2193,Mercantile (p.s. inf. a 70 Kg./hl; u. max. 14%),Cereali e Prodotti Affini e Derivati > Frumento tenero,EUR/t,2024-07-18,2026-12-23,121,36
+2194,Trinciato di mais 1° raccolto 2024,Foraggi e paglia > Foraggio secco,EUR/t,2024-08-01,2024-08-29,4,3
+2195,Trinciato di mais 2° raccolto 2024,Foraggi e paglia > Foraggio secco,EUR/t,2024-09-05,2025-07-17,44,5
+2196,Pastone integrale di mais,Foraggi e paglia > Foraggio secco,EUR/t,2025-01-09,2026-12-23,99,6
+2198,Erba medica 1° taglio 2024,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-05-08,2025-05-15,2,1
+2199,Erba medica 1° taglio 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-05-15,2026-06-04,53,3
+2200,Erba medica 1° taglio 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-05-15,2026-06-04,53,47
+2201,Erba medica 1° taglio 2025,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-05-15,2026-06-11,54,50
+2202,Maggengo 1° taglio 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-05-22,2026-06-04,52,2
+2203,Maggengo 1° taglio 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-05-22,2026-06-04,52,47
+2204,Erba medica 2° taglio 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-06-12,2026-06-11,50,2
+2205,Erba medica 2° taglio 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-06-12,2026-06-11,50,47
+2206,Erba medica 2° taglio 2025,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-06-12,2026-06-11,50,49
+2207,Fieno 2° taglio 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-06-19,2026-06-25,51,2
+2208,Fieno 2° taglio 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-06-19,2026-06-25,51,48
+2209,Orzo nostrano in natura p.s. oltre 65 sino a 67 (u.max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2025-06-19,2026-12-23,76,73
+2210,Orzo nostrano in natura: p.s. oltre 67 (u.max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2025-06-19,2026-12-23,76,73
+2211,Paglia di frumento 2025 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-06-26,2026-06-18,49,48
+2212,Paglia di frumento 2025 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-06-26,2026-06-18,49,48
+2213,Erba medica 3° taglio 2025 e successivi 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-07-10,2026-06-25,48,2
+2214,Erba medica 3° taglio 2025 e successivi 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-07-10,2026-06-25,48,45
+2215,Erba medica 3° taglio 2025 e successivi 2025,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2025-07-10,2026-07-16,51,49
+2216,Fieno 3° taglio 2025 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2025-07-10,2026-07-16,51,2
+2217,Fieno 3° taglio 2025 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2025-07-10,2026-07-16,51,43
+2218,Trinciato di mais 1° raccolto 2025,Foraggi e paglia > Foraggio secco,EUR/t,2025-07-24,2025-08-28,5,4
+2219,Trinciato di mais 2° raccolto 2025,Foraggi e paglia > Foraggio secco,EUR/t,2025-09-04,2026-07-16,44,5
+2220,Similari del Vialone nano (resa 51 - 56),"Risone, Riso e Sottoprodotti > Risone",EUR/t,2026-01-08,2026-12-23,50,44
+2221,Erba medica 1° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-05-21,2026-12-23,31,3
+2222,Maggengo 1° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-05-21,2026-12-23,31,3
+2223,Erba medica 1° taglio 2026,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2026-05-21,2026-12-23,31,31
+2224,Erba medica 1° taglio 2026 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-05-28,2026-12-23,30,28
+2225,Maggengo 1° taglio 2026 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-05-28,2026-12-23,30,28
+2226,Erba medica 2° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-06-11,2026-12-23,28,1
+2227,Erba medica 2° taglio 2026 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-06-11,2026-12-23,28,27
+2228,Erba medica 2° taglio 2026,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2026-06-11,2026-12-23,28,28
+2229,Orzo nostrano in natura p.s. oltre 58 sino a 62 (u.max. 14%),Cereali e Prodotti Affini e Derivati > Cereali minori,EUR/t,2026-06-11,2026-12-23,28,13
+2230,Paglia di frumento 2026 (Rotoballe),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2026-06-18,2026-12-23,27,27
+2231,Paglia di frumento 2026 (Balloni quadrati),Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2026-06-18,2026-12-23,27,27
+2232,Fieno 2° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-06-25,2026-12-23,26,5
+2233,Fieno 2° taglio 2026- in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-06-25,2026-12-23,26,21
+2234,Erba medica 3° taglio 2026 e successivi 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-07-02,2026-12-23,25,1
+2235,Erba medica 3° taglio 2026 e successivi 2026 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-07-02,2026-12-23,25,23
+2238,Fieno 3° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-07-02,2026-12-23,25,2
+2239,Fieno 3° taglio 2026 - in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-07-02,2026-12-23,25,19
+2240,Erba medica 3° taglio 2026 e successivi 2026,Foraggi e paglia > Foraggi e paglia provenienti da fuori provincia (pagamento a 60 gg.),EUR/t,2026-07-02,2026-12-23,25,24
+2241,Trinciato di mais 1° raccolto 2026,Foraggi e paglia > Foraggio secco,EUR/t,2026-07-23,2026-12-23,22,3
+2242,Trinciato di mais 2° raccolto 2026,Foraggi e paglia > Foraggio secco,EUR/t,2026-08-20,2026-12-23,19,4
+2243,Fieno 4° taglio 2026 - in campo,Foraggi e paglia > Foraggio secco,EUR/t,2026-09-17,2026-12-23,15,1
+2244,Fieno 4° taglio 2026- in cascina,Foraggi e paglia > Foraggio secco,EUR/t,2026-09-17,2026-12-23,15,14
+1101-1,Scottone incroci naz. con tori pie blue belga *(R2 - R3 - U2 - U3),Bovini > SCOTTONE da macello (a peso vivo),EUR/kg,2007-01-11,2016-12-29,513,505
+1110-1,Vacche da latte pezzate nere sotto 5 anni,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2007-01-11,2011-12-29,259,255
+1111-1,Vacche da latte pezzate nere oltre i 5 anni,Bovini > Da allevamento da latte: capi iscritti al libro genealogico,EUR/pz,2007-01-11,2011-12-29,259,255
+1115-1,Vacche da latte pezzate nere sotto 5 anni,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2007-01-11,2011-12-29,259,255
+1116-1,Vacche da latte pezzate nere oltre i 5 anni,Bovini > Da allevamento da latte: capi non iscritti al libro genealogico,EUR/pz,2007-01-11,2011-12-29,259,255
+1563-1,da 46 a 55 Kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2007-01-11,2020-11-19,707,635
+1564-1,da 56 a 70 Kg.,Bovini > Vitelli maschi e femmine incroci con tori pie blue belga,EUR/kg,2007-01-11,2020-11-19,707,706
+230-1,Loietto,Sementi > Sementi selezionate certificate E.N.S.E.,EUR/t,2001-11-29,2006-09-28,247,149

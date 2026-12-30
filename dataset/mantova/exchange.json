@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Mantova",
+  "place": "Mantova",
+  "lat": 45.1564,
+  "lon": 10.7914,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di Commercio di Cremona - Mantova - Pavia",
+  "source_url": "http://www.borsamerci.mn.it/",
+  "license": "Listini pubblici della Borsa Merci di Mantova, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati dalla Borsa Merci di Mantova: cereali e semi oleosi, foraggi, bovini da allevamento, da ristallo e da macello, Grana Padano, Parmigiano Reggiano, burro e siero, risoni e risi, pioppi, uve. Dal novembre 2001.",
+  "notes": [
+    "Alcuni comparti sono chiusi: suini dal 2018, carni suine dal 2014, vini dal 2009, ortofrutta, sementi e mangimi dal 2006, pollame dal 2002.",
+    "Nel gennaio 2007 la borsa ha rifatto il listino dei bovini: le voci vecchie e nuove sono serie separate.",
+    "I foraggi hanno una voce per ogni raccolto: l'anno e il taglio fanno parte del nome.",
+    "Ricostruzione automatica delle pagine della borsa: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

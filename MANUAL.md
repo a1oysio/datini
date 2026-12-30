@@ -552,6 +552,25 @@ python -m pipeline.rebuild --exchange treviso
 python -m tests.test_treviso
 ```
 
+### Mantova
+
+Stessa strada di Treviso (`pipeline/mantova.py`), con pagine HTML al posto degli XML: un
+listino ha un numero e una pagina per categoria, che `exchanges/mantova/` riunisce in un
+file solo. Il numero in vigore si legge dalla home: quelli dopo non vanno scaricati,
+perché possono già rispondere con prezzi non definitivi.
+
+Il server regge **una richiesta alla volta**: con venti insieme si blocca per tutti.
+
+I codici sono della fonte, che qualche volta li riusa per un prodotto diverso: quelli
+divisi sono in `_SPLIT`. Se `validate` segnala un salto, si confrontano le diciture prima
+e dopo; se è cambiato il prodotto si aggiunge il codice, con la data.
+
+```bash
+python -m exchanges.mantova --dest data/mantova     # ~1300 listini, diverse ore, riprendibile
+python -m pipeline.rebuild --exchange mantova
+python -m tests.test_mantova
+```
+
 ### Milano
 
 Milano passa per `pipeline/bologna.py`, via `pipeline/milano.py`. L'elenco dei listini

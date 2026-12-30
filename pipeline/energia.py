@@ -15,7 +15,7 @@ fonte finiscono in ``revisions.csv``.
 
 Treviso ha una fonte fatta allo stesso modo -- XML numerati, elencati in una pagina, con
 i codici prodotto -- e passa di qui con il suo lettore: vedi ``Source`` e
-``pipeline/treviso.py``.
+``pipeline/treviso.py``.  Lo stesso fa Mantova, con pagine HTML: ``pipeline/mantova.py``.
 """
 from __future__ import annotations
 
@@ -63,6 +63,7 @@ class Source:
     reader: ModuleType
     price_header: list[str]
     revision_header: list[str]
+    suffix: str = ".xml"
 
 
 ENERGIA = Source(sys.modules[__name__], reader, PRICE_HEADER, REVISION_HEADER)
@@ -110,7 +111,7 @@ def _write(dataset: Path, prices: Prices, products, last_issue: Optional[int],
 
 
 def rebuild(src: Path, dataset: Path, source: Source = ENERGIA) -> dict:
-    files = [(int(p.stem), p) for p in src.glob("*.xml") if p.stem.isdigit()]
+    files = [(int(p.stem), p) for p in src.glob(f"*{source.suffix}") if p.stem.isdigit()]
     prices: Prices = {}
     products: dict[str, csvstore.Product] = {}
     stats = merge(files, prices, products, source=source)
@@ -201,8 +202,8 @@ def main_update(args, source: Source = ENERGIA) -> int:
 
 
 def main_rebuild(args, source: Source = ENERGIA) -> int:
-    if not args.src.is_dir() or not any(args.src.glob("*.xml")):
-        print(f"Nessun XML in {args.src}. Per scaricarli:\n"
+    if not args.src.is_dir() or not any(args.src.glob(f"*{source.suffix}")):
+        print(f"Nessun file {source.suffix} in {args.src}. Per scaricarli:\n"
               f"    python -m {source.reader.__name__} --dest {args.src}", file=sys.stderr)
         return 1
     print(f"Ricostruzione di {args.dataset} da {args.src} …")

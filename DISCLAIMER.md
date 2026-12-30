@@ -14,7 +14,8 @@ grano duro in [`dataset/cun-grano-duro/README.md`](dataset/cun-grano-duro/README
 quelli di Treviso in [`dataset/treviso/README.md`](dataset/treviso/README.md), quelli di
 Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavia in
 [`dataset/pavia/README.md`](dataset/pavia/README.md), quelli di Cuneo in
-[`dataset/cuneo/README.md`](dataset/cuneo/README.md).
+[`dataset/cuneo/README.md`](dataset/cuneo/README.md), quelli di Mantova in
+[`dataset/mantova/README.md`](dataset/mantova/README.md).
 
 ## Cosa il progetto modifica rispetto alla fonte
 
