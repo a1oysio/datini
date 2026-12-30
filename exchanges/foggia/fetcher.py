@@ -29,7 +29,7 @@ from urllib.parse import urljoin
 
 import requests
 
-from exchanges.bologna.fetcher import _HEADERS, MONTHS, Bulletin, fetch
+from exchanges.bologna.fetcher import _HEADERS, MONTHS, Bulletin, fetch, log_if_empty
 
 INDEX_URL = "https://www.fg.camcom.gov.it/servizi/storico-dei-listini-settimanali"
 
@@ -60,7 +60,7 @@ def parse_index(page: str, base: str = INDEX_URL, folder: str = CEREALI) -> list
 def list_bulletins(timeout: float = 30.0, folder: str = CEREALI) -> list[Bulletin]:
     resp = requests.get(INDEX_URL, headers=_HEADERS, timeout=timeout)
     resp.raise_for_status()
-    return parse_index(resp.text, folder=folder)
+    return log_if_empty(parse_index(resp.text, folder=folder), resp)
 
 
 def main(folder: str = CEREALI) -> int:

@@ -15,6 +15,7 @@ import argparse
 import difflib
 import html
 import re
+import sys
 import time
 from dataclasses import dataclass
 from datetime import date
@@ -114,10 +115,21 @@ def parse_index(page: str, base: str = INDEX_URL) -> list[Bulletin]:
     return [found[d] for d in sorted(found)]
 
 
+def log_if_empty(found: list[Bulletin], resp: requests.Response) -> list[Bulletin]:
+    """Se l'indice non elenca listini, scrive nel log che pagina e' arrivata: ai
+    server di GitHub il sito puo' rispondere 200 con una pagina diversa."""
+    if not found:
+        body = " ".join(resp.text.split())      # una riga sola, senza a capo
+        print(f"  ! indice senza listini: stato {resp.status_code}, {resp.url}, "
+              f"{len(resp.content)} byte, server {resp.headers.get('Server', '?')}: {body[:800]}",
+              file=sys.stderr)
+    return found
+
+
 def list_bulletins(timeout: float = 30.0) -> list[Bulletin]:
     resp = requests.get(INDEX_URL, headers=_HEADERS, timeout=timeout)
     resp.raise_for_status()
-    return parse_index(resp.text)
+    return log_if_empty(parse_index(resp.text), resp)
 
 
 def fetch(b: Bulletin, dest: Path, overwrite: bool = False,
