@@ -44,6 +44,8 @@ li mantiene aggiornati.
 | Borsa Merci di Parma | Camera di commercio dell'Emilia, listini CSV | 2023 | Parmigiano Reggiano, prosciutto di Parma e salumi, derivati del pomodoro, cereali e farine, foraggi, zangolato, siero, uve | [`dataset/parma/`](dataset/parma/README.md) |
 | Borsa Merci di Piacenza | Camera di commercio dell'Emilia, listini CSV | 2024 | cereali e cascami, Grana Padano, burro, foraggi, bestiame, aglio e cipolle, farine, pioppi, vini e uve dei Colli Piacentini | [`dataset/piacenza/`](dataset/piacenza/README.md) |
 | Borsa Merci di Reggio Emilia | Camera di commercio dell'Emilia, listini CSV | 2024 | Parmigiano Reggiano e zangolato, bovini, foraggi, cereali, riso, farine e cruscami, Lambrusco e mosti, latte | [`dataset/reggio-emilia/`](dataset/reggio-emilia/README.md) |
+| Borsa Merci di Bari | Camera di Commercio di Bari, listini PDF | 2020 | grano duro e tenero, cereali minori, farine, semole e cruscami, risi, legumi, biologico, oli d'oliva, di sansa e di semi, olive, vini, uve e mosti, mandorle, ortofrutta | [`dataset/bari/`](dataset/bari/README.md) |
+| Borsa Merci di Perugia | Camera di commercio dell'Umbria, listini PDF | 2025 | frumento tenero, farine e semole, cruscami, cereali minori, tartufi e zafferano, biologico, legumi, oli d'oliva e di semi, vini, bovini da allevamento e da macello, ovini, equini, avicoli, fieno e paglia | [`dataset/perugia/`](dataset/perugia/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -108,7 +110,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `parma`, `piacenza`, `reggio-emilia`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -130,7 +132,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Bari, Perugia e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -183,13 +185,16 @@ dai listini pubblici e di libera consultazione della borsa: chiunque può usarli
 citando la fonte, vedi [`dataset/bologna/README.md`](dataset/bologna/README.md). Lo
 stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
 [`dataset/foggia/README.md`](dataset/foggia/README.md), e di quelle di Cremona - Mantova -
-Pavia, di Cuneo e dell'Emilia, che non dichiarano una licenza, vedi
+Pavia, di Cuneo, dell'Emilia e dell'Umbria, che non dichiarano una licenza, vedi
 [`dataset/pavia/README.md`](dataset/pavia/README.md),
 [`dataset/mantova/README.md`](dataset/mantova/README.md),
 [`dataset/cuneo/README.md`](dataset/cuneo/README.md),
 [`dataset/parma/README.md`](dataset/parma/README.md),
-[`dataset/piacenza/README.md`](dataset/piacenza/README.md) e
-[`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md). I dati di Torino e Treviso
+[`dataset/piacenza/README.md`](dataset/piacenza/README.md),
+[`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md) e
+[`dataset/perugia/README.md`](dataset/perugia/README.md). Bari nelle sue note
+legali chiede un'autorizzazione scritta per la riproduzione, vedi
+[`dataset/bari/README.md`](dataset/bari/README.md). I dati di Torino e Treviso
 hanno una licenza più restrittiva, CC BY-NC-ND 3.0 IT: vedi
 [`dataset/torino/README.md`](dataset/torino/README.md) e
 [`dataset/treviso/README.md`](dataset/treviso/README.md). I dati di Milano sono di

@@ -585,6 +585,32 @@ python -m pipeline.rebuild --exchange milano
 python -m tests.test_milano
 ```
 
+### Bari
+
+Bari passa per `pipeline/bologna.py`, via `pipeline/bari.py`. Quattro listini a settimana,
+uno per commissione, con una pagina per anno e per listino:
+`https://www.ba.camcom.it/info/listino-<listino>-<anno>`. Le diciture sono riportate alla
+stessa forma in `exchanges/bari/aliases.py`; una varietà nuova di ortofrutta va aggiunta a
+`GROUPS`, nello stesso file, o resta senza gruppo.
+
+```bash
+python -m exchanges.bari.fetcher --dest data/bari     # ~1300 PDF, un'ora e mezza, riprendibile
+python -m pipeline.rebuild --exchange bari
+python -m tests.test_bari
+```
+
+### Perugia
+
+Perugia passa per `pipeline/bologna.py`, via `pipeline/perugia.py`. **Online restano solo due
+anni di listini**: i PDF scaricati in `data/perugia` vanno tenuti. Un titolo di gruppo nuovo
+ferma la lettura: si aggiunge a `TITLES`, in `exchanges/perugia/aliases.py`, con il suo livello.
+
+```bash
+python -m exchanges.perugia.fetcher --dest data/perugia     # ~90 PDF, due minuti
+python -m pipeline.rebuild --exchange perugia
+python -m tests.test_perugia
+```
+
 ### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
 Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un

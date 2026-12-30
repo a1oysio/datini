@@ -1,0 +1,16 @@
+{
+  "name": "Borsa Merci di Perugia",
+  "place": "Perugia",
+  "lat": 43.1107,
+  "lon": 12.3908,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio dell'Umbria",
+  "source_url": "https://www.umbria.camcom.it/tutelare-limpresa-e-il-consumatore/borsa-merci/listini-borsa-merci",
+  "license": "Listini pubblici, citare la fonte",
+  "description": "Prezzi all'ingrosso del mercato di Perugia, ogni settimana: frumento tenero, farine, cruscami, cereali minori, tartufi, oli, vini, bestiame da allevamento e da macello, avicoli, fieno e paglia. Dal gennaio 2025.",
+  "notes": [
+    "Il grano duro è quotato fino al 24 marzo 2026: poi la Borsa rimanda alla Commissione Unica Nazionale.",
+    "Molte voci sono nel listino ma mai quotate, come suini e uova.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino della Camera di commercio dell'Umbria."
+  ]
+}

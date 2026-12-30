@@ -1,0 +1,295 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,"Speciali di forza (W min. 300, P/L max 0,50, p.s. 80, c.e. 1% - prot. s.s. 13,5% min)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-01-14,3,0
+2,"Speciali (W min. 250, P/L max 0,60, p.s. 80, c.e. 1% - prot. s.s. 12,5%)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-01-14,3,0
+3,"Fino (p.s. 78 e oltre kg/hl - glutine di buona qualità, c.e. 1% umidità 13 %)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-06-24,26,23
+4,"Buono mercantile (p.s. 76/77 kg/hl, c.e. 2%, umidità 13%)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-06-24,26,23
+5,"Mercantile (p.s. 74/75 kg/hl, c.e. 2%, umidità 13 %)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-06-24,26,23
+6,Sotto-mercantile (p.s. inf.a 74),"Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2024-12-17,2025-06-24,26,0
+7,P.s. oltre 80 kg/hl (bianconati fino a 25% - c.e. 1% - umidità 13% - volpatura max 6%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2024-12-17,2025-06-24,26,23
+8,P.s. 77/79 kg/hl (bianconati fino a 30% - c.e. 1% - umidità 13% - volpatura max 10%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2024-12-17,2025-06-24,26,23
+9,P.s. 75/76 kg/hl (bianconati fino a 40% - c.e. 1% - umidità 13% - volpatura max 12%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2024-12-17,2025-06-24,26,23
+10,Sotto-mercantile (p.s. inf. a 75),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2024-12-17,2025-06-24,26,0
+11,Comunitario – uso alimentare,Frumento tenero di produzione estera,EUR/t,2024-12-17,2026-12-22,95,0
+12,farina tipo 00,Farine di frumento > Di grano tenero,EUR/t,2024-12-17,2026-12-22,95,95
+13,Farina tipo 0,Farine di frumento > Di grano tenero,EUR/t,2024-12-17,2026-12-22,95,95
+14,Farina tipo integrale,Farine di frumento > Di grano tenero,EUR/t,2024-12-17,2026-12-22,95,95
+15,Farina tipo 0 (rinforzato W 300 min.),Farine di frumento > Di grano tenero,EUR/t,2024-12-17,2026-12-22,95,95
+16,Farina tipo 0 (W 400 min.),Farine di frumento > Di grano tenero ad alto tenore di glutine,EUR/t,2024-12-17,2026-12-22,95,95
+17,Semola (con caratteristiche di legge),Farine di frumento > Di grano duro,EUR/t,2024-12-17,2026-12-22,95,95
+18,Semola (con caratteristiche superiori ai minimi di legge),Farine di frumento > Di grano duro,EUR/t,2024-12-17,2026-12-22,95,95
+19,farinaccio,Cascami di frumento > Tenero,EUR/t,2024-12-17,2026-12-22,95,95
+20,tritello,Cascami di frumento > Tenero,EUR/t,2024-12-17,2026-12-22,95,95
+21,crusca e cruschello,Cascami di frumento > Tenero,EUR/t,2024-12-17,2026-12-22,95,95
+22,crusca e cruschello cubettato,Cascami di frumento > Tenero,EUR/t,2024-12-17,2026-12-22,95,95
+23,farinetta,Cascami di frumento > Duro,EUR/t,2024-12-17,2026-12-22,95,95
+24,farinaccio,Cascami di frumento > Duro,EUR/t,2024-12-17,2026-12-22,95,95
+25,crusca e cruschello,Cascami di frumento > Duro,EUR/t,2024-12-17,2026-12-22,95,95
+26,crusca e cruschello cubettato,Cascami di frumento > Duro,EUR/t,2024-12-17,2026-12-22,95,95
+27,"locale, umidità 14%",Granturco,EUR/t,2024-12-17,2026-12-22,95,93
+28,comunitario ed altri farinosi,Granturco,EUR/t,2024-12-17,2025-01-14,3,0
+29,orzo vestito nazionale p.hl. oltre 64,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,89
+30,orzo vestito nazionale p.hl. 61-63,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,87
+31,orzo vestito nazionale p.hl. 58-60,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,22
+32,orzo vestito estero pesante,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,0
+33,avena nazionale tipo maremma,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,68
+34,avena nazionale bianca,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,0
+35,avena estera (comunitaria),Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,0
+36,farro – produzione locale,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,13
+37,favino palombino per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,76
+38,fave/favino bianco per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,76
+39,favino estero per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,0
+40,pisello per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,80
+41,sorgo bianco per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,71
+42,sorgo rosato per uso zootecnico,Cereali minori e leguminose,EUR/t,2024-12-17,2026-12-22,95,71
+43,Colza,Semi oleaginosi,EUR/t,2024-12-17,2026-12-22,95,11
+44,girasole linoleico,Semi oleaginosi,EUR/t,2024-12-17,2026-12-22,95,12
+45,Girasole altoleico,Semi oleaginosi,EUR/t,2024-12-17,2026-12-22,95,13
+46,zafferano purissimo dell’Umbria,Prodotti tipici umbri,EUR/kg,2024-12-17,2026-12-22,95,95
+47,tartufo bianco – Provincia di Perugia,Prodotti tipici umbri,EUR/kg,2024-12-17,2026-12-22,95,81
+48,tartufo nero – Provincia di Perugia,Prodotti tipici umbri,EUR/kg,2024-12-17,2026-12-22,95,71
+49,tartufo nero estivo – Provincia di Perugia,Prodotti tipici umbri,EUR/kg,2024-12-17,2025-09-30,38,16
+50,grano tenero,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,82
+51,grano duro,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,76
+52,Mais,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,11
+53,Orzo,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,84
+54,Favino,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,81
+55,seme di girasole,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,0
+56,farro,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,59
+57,ceci,"Agricoltura biologica, produzione locale",EUR/t,2024-12-17,2026-12-22,95,0
+58,farina estrazione di girasole – proteine 28%,Farine per uso zootecnico,EUR/t,2024-12-17,2026-12-22,95,95
+59,farina estrazione di soia nazionale – proteine 44% stq,Farine per uso zootecnico,EUR/t,2024-12-17,2026-12-22,95,95
+60,farina estrazione di soia estera – proteine 44% stq,Farine per uso zootecnico,EUR/t,2024-12-17,2026-12-22,95,64
+61,farina integrale di granturco,Farine per uso zootecnico,EUR/t,2024-12-17,2026-12-22,95,95
+62,fagioli cannellini,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+63,fagioli borlotti esteri,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+64,fagioli borlotti “lamon” nazionali,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+65,ceci giganti (criv. 44) – prov. Messico,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+66,lenticchie (numeri 5-6) – prov. Canada,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+67,fagiolina – produzione locale,Legumi,EUR/kg,2024-12-17,2026-12-22,95,0
+68,ceci – produzione locale,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,20
+69,cicerchie – produzione locale,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+70,lenticchie – produzione locale – NO IGP,Legumi,EUR/100kg,2024-12-17,2026-12-22,95,0
+71,"Olio extra vergine di oliva, prod. prov. Perugia (con non più del 0,8% in peso di acidità) grandi partite",Olio di oliva,EUR/kg,2024-12-17,2026-12-22,95,95
+72,"Olio extra vergine di oliva, prod. prov. Perugia (con non più del 0,8% in peso di acidità) piccole partite",Olio di oliva,EUR/kg,2024-12-17,2026-12-22,95,95
+73,"Olio extra vergine di oliva, produzione nazionale (con non più del 0,8% in peso di acidità)",Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,95
+74,"Olio extra vergine di oliva, produzione comunitaria (con non più del 0,8% in peso di acidità)",Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,95
+75,"Olio extra vergine di oliva, produzione extra-comunitaria (con non più del 0,8% in peso di acidità)",Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,95
+76,Olio di oliva vergine (con non più del 2% in peso di acidità),Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,0
+77,"Olio di oliva raffinato (con non più del 0,5% in peso di acidità)",Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,95
+78,Olio di sansa raffinato (con non più del 2% in peso di acidità),Olio di oliva > Sfuso in cisterna o in autobotte,EUR/kg,2024-12-17,2026-12-22,95,95
+79,Olio extra vergine di oliva,"Olio di oliva > Confezionato, da 1 a 5 litri",EUR/L,2024-12-17,2026-12-22,95,95
+80,Olio extra vergine di oliva – DOP Umbria,"Olio di oliva > Confezionato, da 1 a 5 litri",EUR/L,2024-12-17,2026-12-22,95,95
+81,Olio di oliva,"Olio di oliva > Confezionato, da 1 a 5 litri",EUR/L,2024-12-17,2026-12-22,95,95
+82,Olio di sansa di oliva,"Olio di oliva > Confezionato, da 1 a 5 litri",EUR/L,2024-12-17,2026-12-22,95,95
+83,Olio di semi vari,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,0
+84,Olio di arachidi,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,95
+85,Olio di girasole,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,95
+86,Olio di soja,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,95
+87,Olio di mais,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,95
+88,Olio di colza,"Olio di semi, sfuso",EUR/kg,2024-12-17,2026-12-22,95,0
+89,Oliva locale DOP,Olive,EUR/100kg,2024-12-17,2026-12-22,95,13
+90,erba medica con calo 15% destinata all’esportazione,Sementi > In natura,EUR/t,2024-12-17,2026-12-22,95,26
+91,erba medica varietale con calo 10%,Sementi > In natura,EUR/t,2024-12-17,2026-12-22,95,0
+92,orzo di 2° moltiplicazione,Sementi > Selezionate,EUR/t,2024-12-17,2026-12-22,95,17
+93,frumenti teneri di 2° riproduzione,Sementi > Selezionate,EUR/t,2024-12-17,2026-12-22,95,17
+94,frumenti duri di 2° riproduzione,Sementi > Selezionate,EUR/t,2024-12-17,2026-12-22,95,17
+95,favino di 2° moltiplicazione,Sementi > Selezionate,EUR/t,2024-12-17,2026-12-22,95,17
+96,"uva bianca sana, base 18°","Uve, mosti e vini, produzione provincia di Perugia",EUR/100kg,2024-12-17,2026-12-22,95,13
+97,uva nera sana base 18°,"Uve, mosti e vini, produzione provincia di Perugia",EUR/100kg,2024-12-17,2026-12-22,95,13
+98,sangiovese,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,13
+99,cabernet sauvignon,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,13
+100,merlot,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,17
+101,gamay,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,13
+102,trebbiano,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,13
+103,grechetto,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,17
+104,pinot grigio,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,19
+105,chardonnay,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,19
+106,vermentino,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,15
+107,trebbiano spoletino,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,13
+108,Sagrantino,"Uve, mosti e vini, produzione provincia di Perugia > Uva per vini D.O.C.G.",EUR/100kg,2024-12-17,2026-12-22,95,10
+109,Assisi rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+110,Assisi bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+111,Colli Altotiberini rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+112,Colli Altotiberini bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+113,Colli del Trasimeno rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+114,Colli del Trasimeno bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+115,Colli Martani rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+116,Colli Martani bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+117,Colli Perugini rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+118,Colli Perugini Bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+119,Torgiano rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+120,Torgiano bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+121,Montefalco rosso,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+122,Montefalco bianco,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.",EUR/100kg,2024-12-17,2026-12-22,95,10
+123,Torgiano rosso riserva,"Uve, mosti e vini, produzione provincia di Perugia > Uvaggi per vini D.O.C.G.",EUR/100kg,2024-12-17,2026-12-22,95,10
+124,"mosto bianco, base 16° - resa 75%","Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/t,2024-12-17,2026-12-22,95,0
+125,"mosto rosso, base 16° - resa 75%","Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/t,2024-12-17,2026-12-22,95,0
+126,vino da tavola bianco,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+127,vino da tavola rosso,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+128,vino IGT bianco,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+129,vino IGT rosso,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+130,vino DOC bianco,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+131,vino DOC rosso,"Uve, mosti e vini, produzione provincia di Perugia > Mosti e vini",EUR/100kg,2024-12-17,2026-12-22,95,87
+132,materia prima-seconda solida,Materie per biogas,EUR/t,2024-12-17,2026-12-22,95,0
+133,materia prima-seconda liquida,Materie per biogas,EUR/t,2024-12-17,2026-12-22,95,0
+134,materia prima-seconda per la produzione di biocarburante,Materie per biocarburanti,EUR/t,2024-12-17,2026-12-22,95,0
+135,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi, razza Chianina",EUR/kg,2024-12-17,2026-12-22,94,94
+136,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi, razza Chianina",EUR/kg,2024-12-17,2026-12-22,94,94
+137,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi, razza Limousine",EUR/kg,2024-12-17,2026-12-22,94,94
+138,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi, razza Limousine",EUR/kg,2024-12-17,2026-12-22,94,94
+139,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi, razza Charolais",EUR/kg,2024-12-17,2026-12-22,94,94
+140,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi, razza Charolais",EUR/kg,2024-12-17,2026-12-22,94,94
+141,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi da incrocio, razza Chianina",EUR/kg,2024-12-17,2026-12-22,94,94
+142,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi da incrocio, razza Chianina",EUR/kg,2024-12-17,2026-12-22,94,94
+143,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi da incrocio, razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+144,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi da incrocio, razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+145,Peso base da kg. 180 a kg. 240,"Bestiame da allevamento > Vitelli maschi da incrocio, razze diverse, importati",EUR/kg,2024-12-17,2026-12-22,94,94
+146,Peso base da kg. 240 a kg. 300,"Bestiame da allevamento > Vitelli maschi da incrocio, razze diverse, importati",EUR/kg,2024-12-17,2026-12-22,94,94
+147,Razze di carne,Bestiame da allevamento > Baliotti,EUR/kg,2024-12-17,2026-12-22,94,94
+148,Incroci razze di carne,Bestiame da allevamento > Baliotti,EUR/kg,2024-12-17,2026-12-22,94,94
+149,Razze da latte,Bestiame da allevamento > Baliotti,EUR/kg,2024-12-17,2026-12-22,94,94
+150,Razza Chianina da 12 a 14 mesi,Bestiame da allevamento > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+151,Razza Chianina fino a 20 mesi,Bestiame da allevamento > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+152,Simmenthal – Brunalpina – Pezzata rossa 1° qualità,Bestiame da allevamento > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+153,Frisona – Pezzata nera 1° qualità,Bestiame da allevamento > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+154,Razza Chianina,Bestiame da allevamento > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+155,Simmenthal – Brunalpina – Pezzata rossa 1° qualità,Bestiame da allevamento > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+156,Simmenthal – Brunalpina – Pezzata rossa 2° qualità,Bestiame da allevamento > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+157,Frisona – Pezzata nera 1° qualità,Bestiame da allevamento > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+158,Frisona – Pezzata nera 2° qualità,Bestiame da allevamento > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+159,Chianina 1° qualità,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+160,Chianina 2° qualità,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+161,Incrocio – razza Chianina 1° qualità,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+162,Incrocio – razza Chianina 2° qualità,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+163,Vitellone bianco dell’Appennino centrale IGP – Chianino,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+164,Vitellone bianco dell’Appennino centrale IGP – Marchigiano,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+165,Vitellone bianco dell’Appennino centrale IGP – Romagnolo,Bestiame da macello > Vitelloni,EUR/kg,2024-12-17,2026-12-22,94,94
+166,Limousine 1° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+167,Limousine 2° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+168,Charolais 1° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+169,Charolais 2° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+170,Incrocio 1° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+171,Incrocio 2° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+172,Simmental e similari 1° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2025-01-14,3,3
+173,Simmental e similari 2° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2025-01-14,3,3
+174,Pezzati neri 1° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+175,Pezzati neri 2° qualità,"Bestiame da macello > Vitelloni di razze diverse, nati e allevati in Italia",EUR/kg,2024-12-17,2026-12-22,94,94
+176,Chianina 1° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+177,Chianina 2° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+178,Chianina IGP,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+179,Incrocio – razza Chianina 1° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+180,Incrocio – razza Chianina 2° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+181,Razze diverse da carne 1° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+182,Razze diverse da carne 2° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2024-12-17,2026-12-22,94,94
+183,Chianina 1° qualità,Bestiame da macello > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+184,Chianina 2° qualità,Bestiame da macello > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+185,Chianina IGP,Bestiame da macello > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+186,Simmental – Brunalpina – Pezzata rossa 1° qualità,Bestiame da macello > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+187,Frisona – Pezzata nera 1° qualità,Bestiame da macello > Manze,EUR/kg,2024-12-17,2026-12-22,94,94
+188,Chianina 1° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+189,Chianina 2° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+190,Simmental – Brunalpina – Pezzata rossa 1° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+191,Simmental – Brunalpina – Pezzata rossa 2° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+192,Frisona – Pezzata nera 1° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+193,Frisona – Pezzata nera 2° qualità,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+194,Animali da industria,Bestiame da macello > Vacche,EUR/kg,2024-12-17,2026-12-22,94,94
+195,Scrofe,Bestiame da allevamento > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+196,Scrofette,Bestiame da allevamento > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+197,Lattonzoli da kg. 7,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+198,Lattonzoli da kg. 15,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+199,Lattonzoli da kg. 25,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+200,Lattonzoli da kg. 30,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+201,Lattonzoli da kg. 40,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+202,Magroncelli da kg. 50,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+203,Magroncelli da kg. 65,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+204,Magroni da kg. 80,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+205,Magroni da kg. 100,Bestiame da allevamento > Suini,EUR/pz,2024-12-17,2026-12-22,94,0
+206,Pecore di razze da latte,Bestiame da allevamento > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+207,Pecore di razze da carne,Bestiame da allevamento > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+208,Agnelli di razze da latte,Bestiame da allevamento > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+209,Agnelli di razze da carne,Bestiame da allevamento > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+210,Cavalli adulti 1° qualità,Bestiame da allevamento > Equini,EUR/kg,2024-12-17,2026-12-22,94,0
+211,Puledri cavallini 1° qualità,Bestiame da allevamento > Equini,EUR/kg,2024-12-17,2026-12-22,94,0
+212,Asini adulti 1° qualità,Bestiame da allevamento > Equini,EUR/kg,2024-12-17,2026-12-22,94,0
+213,Puledri asinini 1° qualità,Bestiame da allevamento > Equini,EUR/kg,2024-12-17,2026-12-22,94,0
+214,Magri da macelleria da kg.90 a kg. 115,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+215,Suini da macello da kg.115 a kg. 130,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+216,Suini da macello da kg.130 a kg. 144,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+217,Suini da macello da kg.144 a kg. 156,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+218,Suini da macello da kg.156 a kg. 176,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+219,Suini da macello da kg.176 a kg. 180,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+220,Suini da macello da kg.180 a kg. 185,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+221,Suini da macello oltre 185 kg,Bestiame da macello > Suini,EUR/kg,2024-12-17,2026-12-22,94,0
+222,Agnelli fino a kg. 11,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+223,Agnelli da kg. 12 a kg.15,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+224,Agnelli da kg. 16 a kg.20,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+225,Agnelli razze da carne da kg. 20 a kg.30 – 1° qualità,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+226,Agnelloni da kg. 21 a kg.30 – 1° qualità,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+227,Agnelloni oltre kg.30 – 1° qualità,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+228,Castrato,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+229,Montoni,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+230,Pecore di razze da carne 1° qualità,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+231,Pecore di razze da latte 1° qualità,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+232,Pecore da industria,Bestiame da macello > Ovini,EUR/kg,2024-12-17,2026-12-22,94,94
+233,Cavalli adulti 1° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+234,Cavalli adulti 2° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+235,Puledri cavallini – da latte,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+236,Puledri cavallini – svezzati,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+237,Asini adulti 1° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+238,Asini adulti 2° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+239,Puledri asinini 1° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+240,Puledri asinini 2° qualità,Bestiame da macello > Equini,EUR/kg,2024-12-17,2026-12-22,94,94
+241,Galline di allevamento,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+242,Galline di allevamento pesante (a terra),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+243,Polli di allevamento intensivo (allevati a terra per tutto o parte del ciclo),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+244,Galletti leggeri allevati a terra,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+245,Capponi di allevamento,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,0
+246,Tacchini pesante di allevamento (maschi),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+247,Tacchini pesante di allevamento (femmine),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+248,Anatre (maschi),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+249,Anatre (femmine),"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+250,Oche,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,0
+251,Faraone,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+252,Piccioni,"Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,94
+253,"Conigli fino a Kg. 2,500","Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,0
+254,"Conigli oltre a Kg. 2,500","Animali da cortile, peso vivo",EUR/kg,2024-12-17,2026-12-22,94,0
+255,Sel. S – meno di 53 g. (Reg. CEE 1511/96),Uova di gallina,EUR/100pz,2024-12-17,2026-12-22,94,0
+256,Sel. M – da 53 g. a 63 g. (Reg. CEE 1511/96),Uova di gallina,EUR/100pz,2024-12-17,2026-12-22,94,0
+257,Sel. L – da 63 g. a 73 g. (Reg. CEE 1511/96),Uova di gallina,EUR/100pz,2024-12-17,2026-12-22,94,0
+258,Sel. XL – più di 73 g. (Reg. CEE 1511/96),Uova di gallina,EUR/100pz,2024-12-17,2026-12-22,94,0
+259,Fieno di medica pressato rotoballa – 1° taglio 1° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,84
+260,Fieno di medica pressato rotoballa – 2° taglio 1° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,89
+261,Fieno di lupinella pressato rotoballa – 1° taglio 1° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,84
+262,Fieno di erbaio pressato rotoballa – 1° taglio 1° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,84
+263,Fieno di prato naturale pressato rotoballa – 1° taglio 1° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,84
+264,Fieno di medica pressato rotoballa – 1° taglio 2° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,58
+265,Fieno di medica pressato rotoballa – 2° taglio 2° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,0
+266,Fieno di lupinella pressato rotoballa – 1° taglio 2° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,58
+267,Fieno di erbaio pressato rotoballa – 1° taglio 2° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,16
+268,Fieno di prato naturale pressato rotoballa – 1° taglio 2° qualità,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,16
+269,Foraggio di medica in piedi in erba ridotto a peso di fieno,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,65
+270,Foraggio in piedi in erba ridotto a peso di fieno,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,57
+271,Mais ceroso in piedi,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,33
+272,Erbaio per insilato in piedi,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,3
+273,Insilato di mais già fermentato,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,0
+274,Paglia di cereali pressata ballone,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,90
+275,Paglia di cereali pressata rotoballa,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,90
+276,Paglia di cereali sciolta,"Fieno, paglia e scorte morte",EUR/t,2024-12-17,2026-12-22,94,43
+277,Letame bovino ed equino 1° qualità,"Fieno, paglia e scorte morte",EUR/m3,2024-12-17,2026-12-22,94,94
+278,Letame bovino ed equino 2° qualità,"Fieno, paglia e scorte morte",EUR/m3,2024-12-17,2026-12-22,94,94
+279,Letame bovino ed equino 3° qualità,"Fieno, paglia e scorte morte",EUR/m3,2024-12-17,2026-12-22,94,94
+280,Letame ovino,"Fieno, paglia e scorte morte",EUR/m3,2024-12-17,2026-12-22,94,94
+281,"Speciali di forza (W min. 400, P/L max 0,70, p.s. 80, c.e. 1% - prot. s.s. 14 % min.)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-01-21,2026-12-22,92,0
+282,"Speciali (W min. 300, P/L max 0,70, p.s. 80, c.e. 1% - prot. s.s. 13 % min.)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-01-21,2026-12-22,92,23
+283,"locale, umidità 14% con caratteristiche(aflatossinaB1,max5ppb-DON max4000ppb)",Granturco,EUR/t,2025-01-21,2026-12-22,92,15
+284,Limousine 1° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2025-01-21,2026-12-22,91,91
+285,Limousine 2° qualità,Bestiame da macello > Giovenche (scottone) nate in Italia,EUR/kg,2025-01-21,2026-12-22,91,91
+286,"Fino (p.s. 79 e oltre kg/hl - glutine di buona qualità, c.e. 1% umidità 13 %)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-07-01,2026-12-22,69,67
+287,"Buono mercantile (p.s. 77/78 kg/hl, c.e. 2%, umidità 13%)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-07-01,2026-12-22,69,65
+288,"Mercantile (p.s. 75/76 kg/hl, c.e. 2%, umidità 13 %)","Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-07-01,2026-12-22,69,21
+289,Sotto-mercantile (p.s. inf.a 75),"Frumenti, produzione provincia di Perugia > Teneri",EUR/t,2025-07-01,2026-12-22,69,0
+290,P.s. oltre 80 kg/hl (prot.13 % bianconati fino a 25%-c.e. 1%-umidità 13%-volpatura max 6%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2025-07-01,2026-12-22,69,34
+291,P.s. 79/80 kg/hl (prot.12% bianconati fino a 30%-c.e. 1%-umidità 13%-volpatura max 10%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2025-07-01,2026-12-22,69,34
+292,P.s. 78/79 kg/hl (prot. 10/11% bianconati fino a 40%-c.e. 1%-umidità 13%-volpatura max 12%),"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2025-07-01,2026-12-22,69,34
+293,Sotto-mercantile,"Frumenti, produzione provincia di Perugia > Duri",EUR/t,2025-07-01,2026-12-22,69,0
+294,tartufo nero estivo uncinato – Provincia di Perugia,Prodotti tipici umbri,EUR/kg,2025-10-07,2026-12-22,57,42

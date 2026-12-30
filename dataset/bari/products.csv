@@ -1,0 +1,306 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,"Fino peso spec. Kg 79, proteine min 13%, umidità max 12%, bianconato max 25%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2020-01-07,2022-06-21,117,108
+2,"Buono Mercantile peso spec. Kg 78, proteine min 12%, umidità max 12%, bianconato max 35%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2020-01-07,2022-06-21,117,108
+3,"Mercantile peso spec. Kg 77, proteine min 11%, umidità max 12%, bianconato oltre 35%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2020-01-07,2022-06-21,117,109
+4,Comunitario spagnolo proteine 13%,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-01-07,2020-09-01,31,29
+5,Extracomunitario Canadese 1 proteine 15%,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-01-07,2025-04-29,248,197
+6,"Speciale n. 1 peso spec. Kg 80, c.e. max 1%, umidità max 14%, proteine min 14% s.s.",Cereali > GRANO TENERO PRODUZIONE NAZIONALE RINFUSA FRANCO ARRIVO PUGLIA,EUR/t,2020-01-07,2026-12-15,323,304
+7,"Fino peso spec. Kg 78, c.e. max 1%, umidità max 14%, proteine min 11% s.s.",Cereali > GRANO TENERO PRODUZIONE NAZIONALE RINFUSA FRANCO ARRIVO PUGLIA,EUR/t,2020-01-07,2026-12-15,323,303
+8,Comunitario francese proteine 11%,Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-01-07,2025-04-29,248,229
+9,"Extracomunitario russo proteine 11,5%",Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-01-07,2023-07-18,166,56
+10,GRANTURCO PRODUZIONE NAZIONALE RINFUSA FRANCO ARRIVO BARI,Cereali,EUR/t,2020-01-07,2026-12-15,323,0
+11,Comunitario,Cereali > GRANTURCO D'IMPORTAZIONE RINFUSA NAZIONALIZZATO BARI,EUR/t,2020-01-07,2025-04-29,248,248
+12,Extracomunitario,Cereali > GRANTURCO D'IMPORTAZIONE RINFUSA NAZIONALIZZATO BARI,EUR/t,2020-01-07,2025-04-29,248,248
+13,"ORZO PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, qualità media",Cereali,EUR/t,2020-01-07,2023-06-27,163,152
+14,Comunitario,Cereali > ORZO D'IMPORTAZIONE RINFUSA NAZIONALIZZATO BARI,EUR/t,2020-01-07,2025-04-29,248,0
+15,Extracomunitario,Cereali > ORZO D'IMPORTAZIONE RINFUSA NAZIONALIZZATO BARI,EUR/t,2020-01-07,2025-04-29,248,0
+16,"AVENA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, qualità media",Cereali,EUR/t,2020-01-07,2020-12-29,47,45
+17,Comunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA BARI,EUR/t,2020-01-07,2020-12-29,47,0
+18,Extracomunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA BARI,EUR/t,2020-01-07,2020-12-29,47,0
+19,Farina tipo 00 (W min. 300) telato franco partenza Puglia,Cereali > FARINE IN SACCO,EUR/t,2020-01-07,2026-12-15,323,320
+20,Tipo 00 telato franco partenza Puglia,Cereali > FARINE IN SACCO,EUR/t,2020-01-07,2026-12-15,323,320
+21,Tipo 0 telato franco partenza Puglia,Cereali > FARINE IN SACCO,EUR/t,2020-01-07,2022-06-21,117,69
+22,Tipo 00 telato franco arrivo Bari prod. Italia centro-settentrionale,Cereali > FARINE IN SACCO,EUR/t,2020-01-07,2026-12-15,323,320
+23,Crusca larga di tenero/cruschello di tenero in sacco di carta,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+24,Cruscame di tenero cubettato rinfusa,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+25,Tritello di duro rinfusa,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+26,Cruscame di duro cubettato rinfusa,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+27,Farinaccio di duro rinfusa,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+28,Farinaccio di duro in sacco di carta,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+29,Farinaccio di tenero in sacco di carta,Cereali > CRUSCAMI DI GRANO DURO E TENERO - (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2026-12-15,323,323
+30,Semola telata rimacinata per panificazione 82/84 in sacco,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2021-07-20,74,72
+31,Semola rinfusa ceneri 82/84,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2024-02-13,191,184
+32,Semola rinfusa ceneri 88/90,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2024-02-13,191,184
+33,Semolato rinfusa,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2020-01-07,2020-02-11,6,0
+34,Fino Ribe,Cereali > RISI PRODUZIONE NAZIONALE FRANCO ARRIVO BARI E PROVINCIA IN SACCO,EUR/t,2020-01-07,2026-12-15,323,313
+35,Superfino Arborio,Cereali > RISI PRODUZIONE NAZIONALE FRANCO ARRIVO BARI E PROVINCIA IN SACCO,EUR/t,2020-01-07,2026-12-15,323,313
+36,Fino Parboiled Ribe,Cereali > RISI PRODUZIONE NAZIONALE FRANCO ARRIVO BARI E PROVINCIA IN SACCO,EUR/t,2020-01-07,2026-12-15,323,313
+37,Fino Parboiled Roma,Cereali > RISI PRODUZIONE NAZIONALE FRANCO ARRIVO BARI E PROVINCIA IN SACCO,EUR/t,2020-01-07,2026-12-15,323,313
+38,LENTICCHIE PRODUZIONE NAZIONALE RINFUSA franco partenza,Leguminose,EUR/t,2020-01-07,2025-06-24,256,80
+39,Eston (piccole),Leguminose > LENTICCHIE PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+40,Large,Leguminose > LENTICCHIE PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+41,Cannellini,Leguminose > FAGIOLI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+42,Tondini,Leguminose > FAGIOLI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+43,Borlotti,Leguminose > FAGIOLI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,321
+44,Piattelli,Leguminose > FAGIOLI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+45,Massa neri,"Leguminose > CECI PRODUZIONE NAZIONALE RINFUSA franco partenza, impurità max 3%",EUR/t,2020-01-07,2026-12-15,323,0
+46,Massa bianchi,"Leguminose > CECI PRODUZIONE NAZIONALE RINFUSA franco partenza, impurità max 3%",EUR/t,2020-01-07,2026-12-15,323,255
+47,Provenienza Messico (cap. 40-42/oncia),Leguminose > CECI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,321
+48,Calibro 9 mm (31-32),Leguminose > CECI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+49,Calibro 8 mm (29-30),Leguminose > CECI PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2026-12-15,323,323
+50,"PISELLI PRODUZIONE NAZIONALE RINFUSA franco partenza, impurità max 3%",Leguminose,EUR/t,2020-01-07,2020-09-01,31,8
+51,PISELLI PRODUZIONE ESTERA IN SACCO franco partenza,Leguminose,EUR/t,2020-01-07,2020-04-07,14,0
+52,Intere (Cottoie) in sacco,Leguminose > FAVE PRODUZIONE NAZIONALE franco partenza,EUR/t,2020-01-07,2021-01-12,48,43
+53,Favino bianco rinfusa,Leguminose > FAVE PRODUZIONE NAZIONALE franco partenza,EUR/t,2020-01-07,2021-01-12,48,46
+54,Favino nero rinfusa,Leguminose > FAVE PRODUZIONE NAZIONALE franco partenza,EUR/t,2020-01-07,2021-01-12,48,0
+55,Sgusciate,Leguminose > FAVE PRODUZIONE ESTERA IN SACCO franco partenza,EUR/t,2020-01-07,2021-01-12,48,33
+56,LUPINI PRODUZIONE ESTERA IN SACCO franco partenza,Leguminose,EUR/t,2020-01-07,2021-01-12,48,47
+57,"Buono Mercantile, peso spec. min kg/hl 78",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2020-01-07,2026-12-15,185,172
+58,"Mercantile, peso spec. min kg/hl 75",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2020-01-07,2026-12-15,278,150
+59,ORZO PRODUZIONE NAZIONALE RINFUSA franco partenza,Agricoltura biologica,EUR/t,2020-01-07,2023-06-27,163,143
+60,LENTICCHIE PRODUZIONE NAZIONALE RINFUSA franco partenza,Agricoltura biologica,EUR/t,2020-01-07,2025-07-08,258,77
+61,bianco rugoso,Agricoltura biologica > CECI PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2020-01-07,2026-12-15,323,129
+62,bianco,Agricoltura biologica > FAVINO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2020-01-07,2026-12-15,323,207
+63,"Extra Vergine acidità max 0,4%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,319,310
+64,"Extra Vergine acidità max 0,8%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,319,114
+65,"Extra Vergine tracciato ISO 22005 acidità max 0,4%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,8
+66,Extra Vergine Biologico,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,321,298
+67,Extra Vergine Dop Terra di Bari,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,321,226
+68,Vergine acidità max 2%,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,2
+69,Lampante acidità base 3% max 5%,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,306
+70,"Raffinato acidità max 0,3%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,319
+71,"raffinato acidità fino a 0,3%",Oli e olive > OLIO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,322
+72,acidità base 3% max 5%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+73,acidità base 5% max 10%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+74,acidità base 10% max 15%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,2
+75,acidità base 15% max 20%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+76,acidità base 20% max 25%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+77,acidità base 25% max 30%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+78,acidità base 30% max 35%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+79,acidità base 35% max 40%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+80,acidità base 40% max 45%,Oli e olive > OLIO GREZZO DI SANSA DI OLIVA,EUR/kg,2020-01-07,2026-12-15,322,0
+81,da lampante,Oli e olive > OLI ACIDI DI RAFFINAZIONE (OLEINE),EUR/kg,2020-01-07,2026-12-15,322,0
+82,da esanolio,Oli e olive > OLI ACIDI DI RAFFINAZIONE (OLEINE),EUR/kg,2020-01-07,2026-12-15,322,0
+83,da semi,Oli e olive > OLI ACIDI DI RAFFINAZIONE (OLEINE),EUR/kg,2020-01-07,2026-12-15,322,0
+84,da impianti continui,Oli e olive > SANSE VERGINI,EUR/kg,2020-01-07,2026-12-15,322,0
+85,di Arachide,Oli e olive > OLIO DI SEMI ALIM. RAFFINATI prezzi da raffineria a grossista franco arrivo a Bari,EUR/kg,2020-01-07,2026-12-15,322,314
+86,di Soia,Oli e olive > OLIO DI SEMI ALIM. RAFFINATI prezzi da raffineria a grossista franco arrivo a Bari,EUR/kg,2020-01-07,2026-12-15,322,314
+87,di Girasole,Oli e olive > OLIO DI SEMI ALIM. RAFFINATI prezzi da raffineria a grossista franco arrivo a Bari,EUR/kg,2020-01-07,2026-12-15,322,315
+88,di Mais,Oli e olive > OLIO DI SEMI ALIM. RAFFINATI prezzi da raffineria a grossista franco arrivo a Bari,EUR/kg,2020-01-07,2026-12-15,322,315
+89,di Semi vari,Oli e olive > OLIO DI SEMI ALIM. RAFFINATI prezzi da raffineria a grossista franco arrivo a Bari,EUR/kg,2020-01-07,2026-12-15,322,0
+90,prezzo base resa,Mandorle > SGUSCIATE,EUR/t,2020-01-07,2026-12-15,320,311
+91,massa dolce originaria franco magazzino Bari,Mandorle > SGUSCIATE,EUR/t,2020-01-07,2026-12-15,320,317
+92,massa amara franco magazzino Bari,Mandorle > SGUSCIATE,EUR/t,2020-01-07,2026-12-15,320,311
+93,"Indivia Scarola, gabbia (da kg 5 circa)",Ortofrutta > Insalata,EUR/pz,2020-01-07,2026-12-15,320,147
+94,"Trocadero, gabbia (da kg 5 circa)",Ortofrutta > Insalata,EUR/pz,2020-01-07,2026-12-15,320,141
+95,"Lollo, gabbia (da kg 5 circa)",Ortofrutta > Insalata,EUR/pz,2020-01-07,2026-12-15,320,151
+96,"Lollo rosso, gabbia (da kg 5 circa)",Ortofrutta > Insalata,EUR/pz,2020-01-07,2026-12-15,320,151
+97,"Romana, gabbia (da kg 5 circa)",Ortofrutta > Insalata,EUR/pz,2020-01-07,2026-12-15,320,152
+98,"Finocchi Taglio corto tipo esportazione, gabbia (da kg 5 circa)",Ortofrutta,EUR/pz,2020-01-07,2026-12-15,320,208
+99,"Cavolfiore, gabbia (da kg 10 circa)",Ortofrutta,EUR/pz,2020-01-07,2026-12-15,320,157
+100,"Cavolo Cappuccio, gabbia (da kg 10 circa)",Ortofrutta,EUR/pz,2020-01-07,2026-12-15,320,126
+101,"Aneto, gabbia (da kg 3 circa)",Ortofrutta,EUR/pz,2020-01-07,2026-12-15,320,141
+102,Carciofi,Ortofrutta,EUR/pz,2020-01-07,2026-12-15,320,149
+103,Broccoletti,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,205
+104,Sedano,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,285
+105,Prezzemolo,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,252
+106,Cipolla Rossa,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,36
+107,Patate zona Polignano,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,139
+108,Zucchine,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,223
+109,Cetrioli Lisci,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,186
+110,Fave novelle,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,66
+111,Piselli Verdi,Ortofrutta,EUR/kg,2020-01-07,2026-12-15,320,72
+112,Cardoncelli,Ortofrutta > Funghi,EUR/kg,2020-01-07,2026-12-15,320,320
+113,Prataioli,Ortofrutta > Funghi,EUR/kg,2020-01-07,2026-12-15,320,320
+114,Pleurotus,Ortofrutta > Funghi,EUR/kg,2020-01-07,2026-12-15,320,320
+115,con semi,Ortofrutta > Anguria,EUR/kg,2020-01-07,2026-12-15,320,92
+116,senza semi,Ortofrutta > Anguria,EUR/kg,2020-01-07,2026-12-15,320,86
+117,Cantalupo,Ortofrutta > Melone,EUR/kg,2020-01-07,2026-12-15,320,86
+118,Giallo,Ortofrutta > Melone,EUR/kg,2020-01-07,2026-12-15,320,100
+119,da industria,Ortofrutta > Ciliegie,EUR/kg,2020-01-07,2026-12-15,320,0
+120,da tavola Bigareau,Ortofrutta > Ciliegie,EUR/kg,2020-01-07,2026-12-15,320,21
+121,Giorgia,Ortofrutta > Ciliegie,EUR/kg,2020-01-07,2023-05-23,156,10
+122,Ferrovia,Ortofrutta > Ciliegie,EUR/kg,2020-01-07,2026-12-15,320,37
+123,Apirene Sugarone,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2022-08-23,123,45
+124,Apirene Crimson,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2022-08-23,123,34
+125,Black Magic,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2025-07-01,254,17
+126,Regina della Puglia-Pizzutella,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2026-12-15,320,25
+127,Victoria,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2026-12-15,320,41
+128,Italia,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2026-12-15,320,103
+129,Red Globe,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2026-12-15,320,99
+130,Palieri,Ortofrutta > Uva da tavola,EUR/kg,2020-01-07,2026-12-15,320,60
+131,bianchi,Ortofrutta > Fioroni,EUR/kg,2020-01-07,2026-12-15,320,17
+132,neri,Ortofrutta > Fioroni,EUR/kg,2020-01-07,2026-12-15,320,22
+133,Castel del monte bianchi,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,285
+134,Castel del monte rosati,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,287
+135,Castel del monte rossi,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,288
+136,Gioia del Colle bianchi,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,37
+137,Gioia del Colle rosati,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,37
+138,Gioia del Colle rosso primitivo,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,286
+139,Gravina bianco,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,45
+140,Locorotondo bianco,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,207
+141,Barletta rosso,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,258
+142,Moscato di Trani dolce naturale,"Vini, uve e mosti > VINI A DENOMINAZIONE DI ORIGINE CONTROLLATA/PROTETTA (DOC/DOP)",EUR/hL,2020-01-09,2026-12-17,307,240
+143,"Puglia (bianco, rosato, rosso e indicazione di vitigni)","Vini, uve e mosti > VINI A INDICAZIONE GEOGRAFICA TIPICA/PROTETTA (IGT/IGP)",EUR/hL,2020-01-09,2026-12-17,307,301
+144,"Murgia (bianco, rosato, rosso e indicazione di vitigni)","Vini, uve e mosti > VINI A INDICAZIONE GEOGRAFICA TIPICA/PROTETTA (IGT/IGP)",EUR/hL,2020-01-09,2026-12-17,307,288
+145,"Valle D'Itria (bianco, rosato, rosso e indicazione di vitigni)","Vini, uve e mosti > VINI A INDICAZIONE GEOGRAFICA TIPICA/PROTETTA (IGT/IGP)",EUR/hL,2020-01-09,2026-12-17,307,288
+146,Primitivo Puglia rosso,"Vini, uve e mosti > VINI A INDICAZIONE GEOGRAFICA TIPICA/PROTETTA (IGT/IGP)",EUR/hL,2020-01-09,2026-12-17,307,298
+147,"Moscato (Puglia, Murgia, Valle D'Itria)","Vini, uve e mosti > VINI A INDICAZIONE GEOGRAFICA TIPICA/PROTETTA (IGT/IGP)",EUR/hL,2020-01-09,2026-12-17,307,85
+148,Rossi 10°/11°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,25
+149,Rossi 11°/12°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,249
+150,Rossi 12°/13°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,285
+151,Rossi 13°/14°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,268
+152,Rossi da uve Merlot 12°/13°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2022-11-03,127,32
+153,Rosati 11°/12°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,254
+154,Rosati 12°/13°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,146
+155,Rosati termocondizionati,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,168
+156,Bianchi 9°/10°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,32
+157,Bianchi 10°/11°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,280
+158,Bianchi 12°/14°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,136
+159,Bianchi termocondizionati,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2020-01-09,2026-12-17,307,270
+160,Mosto IGT/IGP Moscato,"Vini, uve e mosti > MOSTI",EUR/100kg,2020-01-09,2026-12-17,307,10
+161,Mosti IGT/IGP,"Vini, uve e mosti > MOSTI",EUR/100kg,2020-01-09,2026-12-17,307,0
+162,Mosti muti bianchi,"Vini, uve e mosti > MOSTI",EUR/grado-100kg,2020-01-09,2026-12-17,307,157
+163,Mosti muti rossi,"Vini, uve e mosti > MOSTI",EUR/grado-100kg,2020-01-09,2026-12-17,307,159
+164,Extracomunitario Canadese 3,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-02-18,2023-10-17,171,119
+165,PISELLI PRODUZIONE ESTERA IN SACCO franco partenza Marrowfats,Leguminose,EUR/t,2020-04-21,2020-09-01,17,0
+166,DOC/DOP Moscato,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-10-22,62,10
+167,DOC/DOP Bianche,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-10-22,58,16
+168,DOC/DOP Nere,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-10-22,51,21
+169,IGT/IGP Moscato,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-10-22,62,20
+170,IGT/IGP Primitivo,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-10-22,56,29
+171,IGT/IGP Bianche (Chardonnay),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-09-03,27,20
+172,IGT/IGP Nere (Merlot e altri),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-09-17,28,23
+173,Comuni Bianche (Trebbiano e Malvasia),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2026-09-17,41,36
+174,Comuni Nere (prevalentemente Sangiovese),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-08-27,2023-09-14,20,20
+175,"Comunitario spagnolo proteine 12%, volpati 14%",Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2020-09-08,2021-06-29,40,32
+176,"PISELLI PRODUZIONE NAZIONALE RUGOSO SELEZIONATO in sacco da 25 kg, franco partenza",Leguminose,EUR/t,2020-09-08,2024-06-18,177,0
+177,"PISELLI PRODUZIONE NAZIONALE PROTEICO RINFUSA franco partenza, impurità max 3%",Leguminose,EUR/t,2020-09-08,2025-07-08,227,2
+178,IGT/IGP Nere (Lambrusco e altri),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-09-24,2020-10-08,3,3
+179,IGT/IGP Bianche,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-10-01,2026-10-22,31,14
+180,Extra Vergine c.d. Novello,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-10-13,2020-10-20,2,2
+181,IGT/IGP Nere (Nero di Troia e altri),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-10-15,2020-10-22,2,2
+182,Comuni Bianche,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-10-15,2026-10-22,13,12
+183,Comuni Nere,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2020-10-15,2026-10-22,16,15
+184,"Extra Vergine nuova produzione acidità max 0,4%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-10-27,2022-11-08,8,8
+185,"Extra Vergine nuova produzione acidità max 0,8%",Oli e olive > OLIO DI OLIVA,EUR/kg,2020-11-10,2020-11-24,3,3
+186,Extra Vergine scorsa produzione,Oli e olive > OLIO DI OLIVA,EUR/kg,2020-11-10,2020-11-24,3,3
+187,"AVENA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, qualità media, uso zootecnico",Cereali,EUR/t,2021-01-12,2024-06-18,161,145
+188,Comunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA BARI uso zootecnico,EUR/t,2021-01-12,2025-04-29,201,0
+189,Extracomunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA BARI uso zootecnico,EUR/t,2021-01-12,2025-04-29,201,0
+190,"Intere (cottoie), selezionate, in sacco da 25 kg, 50-60 grani x 100gr",Leguminose > FAVE USO ALIMENTARE PRODUZIONE NAZIONALE franco partenza,EUR/t,2021-01-19,2026-12-15,275,104
+191,"Sgusciate, selezionate, in sacco da 25 kg, calibro 12mm (min)",Leguminose > FAVE USO ALIMENTARE PRODUZIONE ESTERA (EGITTO) franco partenza,EUR/t,2021-01-19,2026-12-15,275,265
+192,Bianco rinfusa,Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza,EUR/t,2021-01-19,2024-06-18,160,149
+193,Nero rinfusa,Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza,EUR/t,2021-01-19,2024-06-18,160,0
+194,"LUPINI USO ALIMENTARE PRODUZIONE ESTERA (CILE) in sacco, franco partenza, cal. 13-15mm",Leguminose,EUR/t,2021-01-19,2026-12-15,275,184
+195,Comunitario spagnolo proteine 12%,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2021-07-06,2023-10-31,108,45
+196,Semola telata rimacinata per panificazione 87/89 in sacco,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2021-07-27,2026-12-15,249,248
+197,DOC/DOP Nere (Primitivo),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-09-02,2022-09-29,7,6
+198,IGT/IGP Nere,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-09-23,2026-10-22,19,12
+199,DOC/DOP Bianche Bombino,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-10-07,2021-10-28,4,4
+200,DOC/DOP Nere Bombino,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-10-07,2021-10-28,4,4
+201,DOC/DOP Nero di Troia,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-10-07,2021-10-28,4,4
+202,IGT/IGP Bianche e Nere,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-10-07,2021-10-28,4,4
+203,IGT/IGP Nero di Troia,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2021-10-07,2021-10-28,4,4
+204,Extra Vergine Igp,Oli e olive > OLIO DI OLIVA,EUR/kg,2022-02-22,2026-12-15,221,173
+205,"Fino peso spec. Kg 78, proteine min 12,5%, umidità max 12%, bianconato max 30% spezzati/striminziti max 4%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2022-06-28,2023-06-27,46,42
+206,"Buono Mercantile peso spec. Kg 77, proteine min 11,5%, umidità max 12%, bianconato max 40% spezzati/striminziti max 6%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2022-06-28,2023-06-27,46,42
+207,"Mercantile peso spec. Kg 76, proteine min 11%, umidità max 12%, bianconato oltre 45% spezzati/striminziti max 8%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2022-06-28,2023-06-27,46,42
+208,"Buono Mercantile, peso spec. min kg/hl 77",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2022-06-28,2025-06-17,93,43
+209,Apirene Bianche/Sugarone,Ortofrutta > Uva da tavola,EUR/kg,2022-08-30,2025-07-01,131,60
+210,Apirene Rosse/Crimson,Ortofrutta > Uva da tavola,EUR/kg,2022-08-30,2026-12-15,197,83
+211,Rossi da uve Merlot 13°/14°,"Vini, uve e mosti > VINI COMUNI",EUR/grado-hL,2022-11-10,2026-12-17,180,53
+212,"Extracomunitario ucraino proteine 11,5%",Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2022-11-15,2025-04-29,113,106
+213,Giorgia e altre varietà,Ortofrutta > Ciliegie,EUR/kg,2023-05-30,2026-12-15,164,12
+214,"Fino peso spec. Kg 78/hl min, proteine min 12,5%, umidità max 11%, bianconato max 35%, spezzati+striminziti max 6%, volpati max 5%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-04,2023-07-04,1,1
+215,"Buono Mercantile peso spec. Kg 76/hl min, proteine min 11,5%, umidità max 11%, bianconato max 45%, spezzati+striminziti max 8%, volpati max 8%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-04,2023-07-04,1,1
+216,"Mercantile peso spec. Kg 73/hl min, proteine min 10,5%, umidità max 11%, bianconato max 65%, spezzati+striminziti max 12%, volpati max 11%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-04,2023-07-04,1,1
+217,peso spec. Kg/hl 60 min,Cereali > ORZO PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza,EUR/t,2023-07-04,2024-06-11,44,42
+218,peso spec. Kg/hl 55 min,Cereali > ORZO PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza,EUR/t,2023-07-04,2024-06-11,44,42
+219,"Fino, peso spec. min kg/hl 78",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2023-07-04,2024-06-18,45,42
+220,"Buono Mercantile, peso spec. min kg/hl 76",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2023-07-04,2024-06-18,45,42
+221,"Mercantile, peso spec. min kg/hl 74",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2023-07-04,2024-06-18,45,42
+222,peso spec. Kg/hl 60 min,Agricoltura biologica > ORZO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2023-07-04,2025-06-24,93,36
+223,peso spec. Kg/hl 50 min,Agricoltura biologica > ORZO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2023-07-04,2025-07-08,95,14
+224,"Fino peso spec. Kg 78/hl min, proteine min 12,5%, umidità max 11%, bianconato max 35%, spezzati+striminziti max 6%, volpati max 7%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-11,2024-06-18,44,41
+225,"Buono Mercantile peso spec. Kg 76/hl min, proteine min 11,5%, umidità max 11%, bianconato max 45%, spezzati+striminziti max 8%, volpati max 10%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-11,2024-06-18,44,41
+226,"Mercantile peso spec. Kg 73/hl min, proteine min 10,5%, umidità max 11%, bianconato max 65%, spezzati+striminziti max 12%, volpati max 13%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2023-07-11,2024-06-18,44,41
+227,Apirene Nere,Ortofrutta > Uva da tavola,EUR/kg,2023-07-11,2026-12-15,158,84
+228,Comuni Bianche (Trebbiano),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-07,2023-09-14,2,2
+229,IGT/IGP Primitivo (Gioia del Colle),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-21,2023-10-19,5,5
+230,IGT/IGP Bianche (Verdeca),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-21,2023-10-12,4,2
+231,"Comuni Bianche (Trebbiano, Malvasia)","Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-21,2023-10-12,4,4
+232,"Comuni Nere (Lambrusco, Montepulciano)","Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-21,2023-10-12,4,4
+233,Comuni Nere (Sangiovese),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-09-21,2023-10-12,4,4
+234,"IGT/IGP Nere (Bombino, Troia e altri)","Vini, uve e mosti > UVE DA VINO",EUR/100kg,2023-10-05,2023-10-19,3,3
+235,Extracomunitario Canadese 2,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2023-10-24,2025-04-29,71,71
+236,"Semola rinfusa ceneri 82/84 proteine minimo 13,5%",Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2024-02-20,2026-12-15,132,132
+237,Semola rinfusa ceneri 88/90 proteine minimo 11%,Cereali > SEMOLE (FRANCO CAMION PARTENZA PUGLIA),EUR/t,2024-02-20,2026-12-15,132,132
+238,peso spec. Kg/hl 61 min,Cereali > ORZO PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza,EUR/t,2024-06-18,2025-06-10,47,44
+239,"Fino peso spec. Kg 79/hl min, proteine min 12,5%, umidità max 11%, bianconato max 20%, spezzati+striminziti max 7%, volpati max 7%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-06-25,2024-07-02,2,2
+240,"Buono Mercantile peso spec. Kg 78/hl min, proteine min 11,5%, umidità max 11%, bianconato max 35%, spezzati+striminziti max 9%, volpati max 10%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-06-25,2024-07-02,2,1
+241,"Mercantile peso spec. Kg 76/hl min, proteine min 10,5%, umidità max 11%, bianconato max 45%, spezzati+striminziti max 11%, volpati max 13%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-06-25,2024-07-02,2,1
+242,"AVENA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, peso spec. Kg/hl 42 min",Cereali,EUR/t,2024-06-25,2025-06-17,47,44
+243,Bianco rinfusa,"Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza, impurità max 3%",EUR/t,2024-06-25,2025-06-10,46,43
+244,Nero rinfusa,"Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza, impurità max 3%",EUR/t,2024-06-25,2025-06-10,46,0
+245,"Fino, peso spec. min kg/hl 79",Agricoltura biologica > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2024-06-25,2026-12-15,115,109
+246,"Comunitario spagnolo peso spec. da Kg. 80, proteine 12%",Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO RINFUSA FRANCO PORTO BARI,EUR/t,2024-07-02,2025-04-29,39,30
+247,"Fino peso spec. Kg 79/hl min, proteine min 12,5%, umidità max 11%, bianconato max 20%, spezzati 3%, striminziti max 2%, volpati max 3%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-07-09,2025-06-17,45,43
+248,"Buono Mercantile peso spec. Kg 78/hl min, proteine min 11,5%, umidità max 11%, bianconato max 35%, spezzati 3%, striminziti max 3%, volpati max 4%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-07-09,2025-06-17,45,0
+249,"Mercantile peso spec. Kg 76/hl min, proteine min 10,5%, umidità max 11%, bianconato max 45%, spezzati 4%, striminziti max 3%, volpati max 5%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2024-07-09,2026-03-24,80,0
+250,Comuni Nere (Sangiovese e altre),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2024-08-08,2026-09-17,20,20
+251,Comuni Bianche (prevalentemente Trebbiano),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2024-10-10,2024-10-10,1,1
+252,"Comuni Nere (Montepulciano, Lambrusco e altre)","Vini, uve e mosti > UVE DA VINO",EUR/100kg,2024-10-10,2024-10-10,1,1
+253,"Extra Vergine (nuova produzione) acidità max 0,4%",Oli e olive > OLIO DI OLIVA,EUR/kg,2024-10-29,2024-10-29,1,1
+254,Extra Vergine Biologico (nuova produzione),Oli e olive > OLIO DI OLIVA,EUR/kg,2024-10-29,2024-10-29,1,1
+255,Extra Vergine Dop Terra di Bari (nuova produzione),Oli e olive > OLIO DI OLIVA,EUR/kg,2024-10-29,2024-10-29,1,1
+256,varietà OGLIAROLA,Oli e olive > OLIVE DA OLIO,EUR/100kg,2024-10-29,2024-12-03,6,5
+257,varietà CORATINA,Oli e olive > OLIVE DA OLIO,EUR/100kg,2024-10-29,2024-12-03,6,5
+258,Altre varietà,Oli e olive > OLIVE DA OLIO,EUR/100kg,2024-10-29,2026-12-15,99,4
+259,Varietà OGLIAROLA,Oli e olive > OLIVE DA OLIO,EUR/100kg,2024-12-10,2026-12-15,93,9
+260,Varietà CORATINA,Oli e olive > OLIVE DA OLIO,EUR/100kg,2024-12-10,2026-12-15,93,10
+261,Extracomunitario Canadese 1 proteine 15%,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,0
+262,Extracomunitario Canadese 2,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,40
+263,"Comunitario spagnolo peso spec. da Kg. 80, proteine 12%",Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,1
+264,Comunitario francese proteine 11%,Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,32
+265,"Extracomunitario ucraino proteine 11,5%",Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,2
+266,Comunitario,Cereali > GRANTURCO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,23
+267,Extracomunitario,Cereali > GRANTURCO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,50
+268,Comunitario,Cereali > ORZO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,0
+269,Extracomunitario,Cereali > ORZO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA PORTO BARI,EUR/t,2025-05-06,2026-12-15,75,0
+270,Comunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA FRANCO CAMION PARTENZA PORTO BARI uso zootecnico,EUR/t,2025-05-06,2026-12-15,75,0
+271,Extracomunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA FRANCO CAMION PARTENZA PORTO BARI uso zootecnico,EUR/t,2025-05-06,2026-12-15,75,0
+272,peso spec. Kg/hl 62 min,Cereali > ORZO PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza,EUR/t,2025-06-17,2026-12-15,69,67
+273,Bianco rinfusa,"Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza, impurità max 5%",EUR/t,2025-06-17,2026-12-15,69,67
+274,Nero rinfusa,"Leguminose > FAVINO USO ZOOTECNICO PRODUZIONE NAZIONALE franco partenza, impurità max 5%",EUR/t,2025-06-17,2026-12-15,69,0
+275,"Fino peso spec. Kg 80/hl min, proteine min 12,5%, umidità max 11%, bianconato max 20%, spezzati 3%, striminziti max 2%, volpati max 3%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2025-06-24,2026-03-24,35,35
+276,"Buono Mercantile peso spec. Kg 79/hl min, proteine min 11,5%, umidità max 11%, bianconato max 35%, spezzati 3%, striminziti max 3%, volpati max 4%","Cereali > GRANO DURO PRODUZIONE NAZIONALE RINFUSA franco partenza (ZONA BARI, BAT, LUCANIA)",EUR/t,2025-06-24,2026-03-24,35,35
+277,"AVENA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, peso spec. Kg/hl 44 min",Cereali,EUR/t,2025-06-24,2025-07-08,3,3
+278,Verde Piccola,"Leguminose > LENTICCHIE PRODUZIONE NAZIONALE RINFUSA franco partenza, impurità max 3%",EUR/t,2025-07-01,2026-12-15,67,59
+279,peso spec. Kg/hl 61 min,Agricoltura biologica > ORZO PRODUZIONE NAZIONALE RINFUSA franco partenza,EUR/t,2025-07-01,2025-07-08,2,1
+280,Extracomunitario Canadese 1 proteine 15%,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+281,Extracomunitario Canadese 2,Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,65
+282,"Comunitario spagnolo peso spec. da Kg. 80, proteine 12%",Cereali > GRANO DURO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+283,Comunitario francese proteine 11%,Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+284,"Extracomunitario ucraino proteine 11,5%",Cereali > GRANO TENERO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+285,Comunitario,Cereali > GRANTURCO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,22
+286,Extracomunitario,Cereali > GRANTURCO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,66
+287,Comunitario,Cereali > ORZO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+288,Extracomunitario,Cereali > ORZO D'IMPORTAZIONE NAZIONALIZZATO FRANCO CAMION PARTENZA MAGAZZINO,EUR/t,2025-07-08,2026-12-15,66,0
+289,Comunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA FRANCO CAMION PARTENZA MAGAZZINO uso zootecnico,EUR/t,2025-07-08,2026-12-15,66,0
+290,Extracomunitaria,Cereali > AVENA D'IMPORTAZIONE RINFUSA NAZIONALIZZATA FRANCO CAMION PARTENZA MAGAZZINO uso zootecnico,EUR/t,2025-07-08,2026-12-15,66,0
+291,Sugarone,Ortofrutta > Uva da tavola,EUR/kg,2025-07-08,2026-12-15,66,10
+292,Apirene Bianche,Ortofrutta > Uva da tavola,EUR/kg,2025-07-08,2026-12-15,66,40
+293,Blackout Magic,Ortofrutta > Uva da tavola,EUR/kg,2025-07-08,2026-12-15,66,0
+294,"AVENA ROSSA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, peso spec. Kg/hl 44 min",Cereali,EUR/t,2025-07-15,2026-12-15,65,63
+295,"PISELLI PRODUZIONE NAZIONALE PROTEICO USO ZOOTECNICO RINFUSA franco partenza, impurità max 3%",Leguminose,EUR/t,2025-07-15,2026-12-15,65,30
+296,peso spec. Kg/hl 61 min,Agricoltura biologica > ORZO PRODUZIONE NAZIONALE USO ZOOTECNICO RINFUSA franco partenza,EUR/t,2025-07-15,2026-12-15,65,63
+297,peso spec. Kg/hl 50 min,Agricoltura biologica > ORZO PRODUZIONE NAZIONALE USO ZOOTECNICO RINFUSA franco partenza,EUR/t,2025-07-15,2026-12-15,65,0
+298,LENTICCHIE ROSSE PRODUZIONE NAZIONALE RINFUSA franco partenza,Agricoltura biologica,EUR/t,2025-07-15,2026-12-15,65,33
+299,LENTICCHIE VERDI PRODUZIONE NAZIONALE RINFUSA franco partenza,Agricoltura biologica,EUR/t,2025-07-15,2026-12-15,65,33
+300,Comuni Nere (tipo Montepulciano e tipo Lambrusco),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2025-10-02,2025-10-23,4,4
+301,DOC/DOP Bianche Castel del Monte,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2025-10-09,2025-10-23,3,3
+302,DOC/DOP Nere Castel del Monte,"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2025-10-09,2025-10-23,3,3
+303,IGT/IGP Nere (Troia e Sangiovese Puglia),"Vini, uve e mosti > UVE DA VINO",EUR/100kg,2025-10-09,2025-10-23,3,3
+304,"PISELLI PRODUZIONE NAZIONALE USO ALIMENTARE RINFUSA franco partenza, impurità max 3%",Leguminose,EUR/t,2026-02-10,2026-12-15,40,30
+305,"AVENA BIANCA PRODUZIONE NAZIONALE RINFUSA BARI E PROV. franco partenza, peso spec. Kg/hl 44 min",Cereali,EUR/t,2026-06-23,2026-12-15,23,23

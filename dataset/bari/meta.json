@@ -1,0 +1,24 @@
+{
+  "exchange_code": "BA",
+  "exchange_name": "Borsa Merci di Bari",
+  "source_url": "https://www.ba.camcom.it/bari/borsa-merci",
+  "license": "Copyright Camera di Commercio di Bari, riproduzione riservata",
+  "generated_at": "2026-12-30T21:12:24+00:00",
+  "last_issue_number": 51,
+  "first_date": "2020-01-07",
+  "last_date": "2026-12-17",
+  "n_products": 305,
+  "n_observations": 54126,
+  "n_quoted": 30412,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2020": 7495,
+    "2021": 7756,
+    "2022": 7617,
+    "2023": 7232,
+    "2024": 7851,
+    "2025": 8135,
+    "2026": 8040
+  }
+}

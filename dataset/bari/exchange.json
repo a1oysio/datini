@@ -1,0 +1,16 @@
+{
+  "name": "Borsa Merci di Bari",
+  "place": "Bari",
+  "lat": 41.1171,
+  "lon": 16.8719,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di Commercio di Bari",
+  "source_url": "https://www.ba.camcom.it/bari/borsa-merci",
+  "license": "Copyright Camera di Commercio di Bari, riproduzione riservata",
+  "description": "Prezzi all'ingrosso rilevati ogni settimana dalle commissioni della Borsa Merci di Bari: cereali, farine, semole, risi e legumi, anche biologici, oli d'oliva e di semi, vini, uve e mosti, mandorle e ortofrutta. Dal gennaio 2020.",
+  "notes": [
+    "Le voci sono quelle del listino: quando cambia una caratteristica (peso specifico, proteine, resa) nasce una voce nuova e la vecchia si ferma.",
+    "Dove il listino dà un prezzo solo, minimo e massimo coincidono.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino della Camera di Commercio di Bari."
+  ]
+}

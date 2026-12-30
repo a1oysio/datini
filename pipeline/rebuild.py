@@ -89,7 +89,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "torino", "cun-grano-duro",
                                            "treviso", "milano", "mantova", "pavia", "cuneo",
-                                           "parma", "piacenza", "reggio-emilia", "verona-energia"],
+                                           "parma", "piacenza", "reggio-emilia", "bari", "perugia", "verona-energia"],
                     default="verona")
     ap.add_argument("--src", type=Path, default=None)
     ap.add_argument("--dataset", type=Path, default=None)
@@ -134,6 +134,12 @@ def main() -> int:
     if args.exchange == "reggio-emilia":
         from pipeline import reggio_emilia
         return reggio_emilia.main_rebuild(args)
+    if args.exchange == "bari":
+        from pipeline import bari
+        return bari.main_rebuild(args)
+    if args.exchange == "perugia":
+        from pipeline import perugia
+        return perugia.main_rebuild(args)
     if args.exchange == "verona-energia":
         from pipeline import energia
         return energia.main_rebuild(args)
