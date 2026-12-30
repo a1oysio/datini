@@ -125,6 +125,21 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange cuneo
 
+      - name: Scarica i listini nuovi di Parma
+        id: parma
+        continue-on-error: true
+        run: python -m pipeline.update --exchange parma
+
+      - name: Scarica i listini nuovi di Piacenza
+        id: piacenza
+        continue-on-error: true
+        run: python -m pipeline.update --exchange piacenza
+
+      - name: Scarica i listini nuovi di Reggio Emilia
+        id: reggio
+        continue-on-error: true
+        run: python -m pipeline.update --exchange reggio-emilia
+
       # Prodotti petroliferi di Verona: stessa regola di Bologna, un guasto qui
       # non ferma le borse ma fa fallire il workflow dopo il commit.
       - name: Scarica le rilevazioni nuove dei petroliferi
@@ -137,7 +152,7 @@ jobs:
       # ritentano solo le fonti fallite, prima di chiamarlo guasto.
       - name: Riprova le fonti fallite
         id: riprova
-        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.energia.outcome == 'failure')
+        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.parma.outcome == 'failure' || steps.piacenza.outcome == 'failure' || steps.reggio.outcome == 'failure' || steps.energia.outcome == 'failure')
         continue-on-error: true
         env:
           FALLITE: >-
@@ -152,6 +167,9 @@ jobs:
             ${{ steps.mantova.outcome == 'failure' && 'mantova' || '' }}
             ${{ steps.pavia.outcome == 'failure' && 'pavia' || '' }}
             ${{ steps.cuneo.outcome == 'failure' && 'cuneo' || '' }}
+            ${{ steps.parma.outcome == 'failure' && 'parma' || '' }}
+            ${{ steps.piacenza.outcome == 'failure' && 'piacenza' || '' }}
+            ${{ steps.reggio.outcome == 'failure' && 'reggio-emilia' || '' }}
             ${{ steps.energia.outcome == 'failure' && 'verona-energia' || '' }}
         run: |
           for minuti in 2 5 10; do
@@ -195,7 +213,7 @@ jobs:
       - name: Fa valere i guasti delle fonti
         if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, Parma: ${{ steps.parma.outcome }}, Piacenza: ${{ steps.piacenza.outcome }}, Reggio Emilia: ${{ steps.reggio.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

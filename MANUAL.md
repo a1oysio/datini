@@ -585,11 +585,11 @@ python -m pipeline.rebuild --exchange milano
 python -m tests.test_milano
 ```
 
-### Pavia e Cuneo
+### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
-Passano per `pipeline/bologna.py`, via `pipeline/pavia.py` e `pipeline/cuneo.py`. I listini sono CSV di un
+Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un
 portale comune a più Camere di Commercio: indice, download e parser stanno in
-`exchanges/portale/`, in `exchanges/pavia/` e `exchanges/cuneo/` ci sono le categorie, l'inizio
+`exchanges/portale/`, in `exchanges/<borsa>/` ci sono le categorie, l'inizio
 del percorso di ognuna (`ROOTS`) e le diciture unite (`aliases.py`). Una categoria nuova va aggiunta a mano
 a `CATEGORIES`: il numero è nell'indirizzo della pagina (`?category=…`).
 
@@ -601,6 +601,12 @@ python -m exchanges.pavia.fetcher --dest data/pavia     # ~3100 CSV, meno di un'
 python -m pipeline.rebuild --exchange pavia
 python -m exchanges.cuneo.fetcher --dest data/cuneo     # ~6400 CSV, un'ora e mezza
 python -m pipeline.rebuild --exchange cuneo
+python -m exchanges.parma.fetcher --dest data/parma     # ~1100 CSV, mezz'ora
+python -m pipeline.rebuild --exchange parma
+python -m exchanges.piacenza.fetcher --dest data/piacenza     # ~400 CSV
+python -m pipeline.rebuild --exchange piacenza
+python -m exchanges.reggio_emilia.fetcher --dest data/reggio-emilia     # ~430 CSV
+python -m pipeline.rebuild --exchange reggio-emilia
 python -m tests.test_portale
 ```
 
@@ -617,6 +623,7 @@ Perché un'altra borsa arrivi fino ai CSV serve:
 3. un passo nel workflow `update-data.yml`;
 4. scrivere `dataset/<nome>/exchange.json` sul modello di quello di Verona: il
    sito e `pipeline.publish` sono già multi-borsa, il pallino compare da solo
-   sulla mappa. Se il nome finisce su un pallino vicino, `"label": "above"` o `"below"` lo
-   sposta sopra o sotto. Servono `place`, `lat`, `lon` e `section`: li controlla
+   sulla mappa. Se il nome finisce su un pallino vicino, `"label": "above"`, `"below"` o
+   `"left"` lo sposta sopra, sotto o a sinistra; `"up"` e `"down"`, anche insieme a `"left"`,
+   di mezza riga. Servono `place`, `lat`, `lon` e `section`: li controlla
    `python -m tests.test_publish`.

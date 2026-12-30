@@ -1,0 +1,177 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Fieno di Erba Medica o Prato Stabile 1° taglio pressato 2023,Foraggi > Fieno,EUR/t,2023-10-06,2025-04-30,77,36
+2,Fieno di Erba Medica di 2° e 3° taglio pressato 2023,Foraggi > Fieno,EUR/t,2023-10-06,2025-04-30,77,44
+3,Fieno di Prato Stabile di 2° e 3° taglio pressato 2023,Foraggi > Fieno,EUR/t,2023-10-06,2025-04-30,77,44
+4,"Fieno di Prati Vallivi, Argini 2023",Foraggi > Fieno,EUR/t,2023-10-06,2025-04-30,77,36
+5,Fieno di Erba Medica o Prato Stabile 1° taglio pressato 2022,Foraggi > Fieno,EUR/t,2023-10-06,2024-06-14,36,0
+6,Fieno di Erba Medica di 2° e 3° taglio pressato 2022,Foraggi > Fieno,EUR/t,2023-10-06,2024-06-14,36,0
+7,Fieno di Prato Stabile di 2° e 3° taglio pressato 2022,Foraggi > Fieno,EUR/t,2023-10-06,2024-06-14,36,0
+8,"Fieno di Prati Vallivi, Argini 2022",Foraggi > Fieno,EUR/t,2023-10-06,2024-06-14,36,0
+9,Paglia di frumento pressata 2023,Foraggi > Paglia di frumento,EUR/t,2023-10-06,2025-04-30,77,38
+10,Paglia di frumento pressata 2022,Foraggi > Paglia di frumento,EUR/t,2023-10-06,2024-06-14,36,0
+11,Fieno di erba medica o prato stabile 1° taglio pressato da agricoltura biologica 2023,Foraggi > Fieno da agricoltura biologica,EUR/t,2023-10-06,2025-04-30,77,36
+12,Fieno di erba medica o prato stabile 2° e 3° taglio pressato da agricoltura biologica 2023,Foraggi > Fieno da agricoltura biologica,EUR/t,2023-10-06,2025-04-30,77,44
+13,Fieno di erba medica o prato stabile 1° taglio pressato da agricoltura biologica 2022,Foraggi > Fieno da agricoltura biologica,EUR/t,2023-10-06,2024-06-14,36,0
+14,Fieno di erba medica o prato stabile 2° e 3° taglio pressato da agricoltura biologica 2022,Foraggi > Fieno da agricoltura biologica,EUR/t,2023-10-06,2024-06-14,36,0
+15,Paglia di frumento pressata da agricoltura biologica 2023,Foraggi > Paglia di frumento da agricoltura biologica,EUR/t,2023-10-06,2025-04-30,77,36
+16,Paglia di frumento pressata da agricoltura biologica 2022,Foraggi > Paglia di frumento da agricoltura biologica,EUR/t,2023-10-06,2024-06-14,36,0
+17,Biologico,"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2023-10-06,2024-07-05,39,35
+18,Fino (peso per hl non inferiore a 80 kg),"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2023-10-06,2026-03-27,121,72
+19,Buono mercantile (peso per hl non inferiore a 78 kg),"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2023-10-06,2026-03-27,121,109
+20,Mercantile (peso per hl non inferiore a 76 kg),"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2023-10-06,2026-03-27,121,77
+21,Altri usi,"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2023-10-06,2026-03-27,121,35
+22,Biologico,"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2024-07-05,39,35
+23,"Speciale di forza (peso per hl 80; corpi estranei 1%; proteine minimo 13,5%; hag 220)","Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,107
+24,"Speciale (peso per hl 79; corpi estranei 1%; proteine minimo 12,5%)","Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,149
+25,"Fino (peso per hl 78/79; corpi estranei 1%; proteine minimo 11,5%)","Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,141
+26,Buono mercantile (peso per hl 75/76; corpi estranei 2%),"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,145
+27,Mercantile (peso per hl 73/74; corpi estranei 2%),"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,73
+28,Altri usi,"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2023-10-06,2026-12-23,158,65
+29,Nazionale,"Granaglie, farine e sottoprodotti > Granoturco",EUR/t,2023-10-06,2026-12-23,158,158
+30,Estero nazionalizzato,"Granaglie, farine e sottoprodotti > Granoturco",EUR/t,2023-10-06,2026-12-23,158,0
+31,Nazionale - peso hl da 55 kg a 57 kg,"Granaglie, farine e sottoprodotti > Orzo",EUR/t,2023-10-06,2026-12-23,158,76
+32,Nazionale - peso hl da 60 kg a 62 kg,"Granaglie, farine e sottoprodotti > Orzo",EUR/t,2023-10-06,2026-12-23,158,102
+33,Nazionale - peso hl da 63 kg a 64 kg,"Granaglie, farine e sottoprodotti > Orzo",EUR/t,2023-10-06,2026-12-23,158,103
+34,Nazionale - peso hl 67 kg ed oltre,"Granaglie, farine e sottoprodotti > Orzo",EUR/t,2023-10-06,2026-12-23,158,100
+35,Estero pesante,"Granaglie, farine e sottoprodotti > Orzo",EUR/t,2023-10-06,2026-12-23,158,0
+36,Nazionale,"Granaglie, farine e sottoprodotti > Avena",EUR/t,2023-10-06,2026-12-23,158,0
+37,Estera pesante,"Granaglie, farine e sottoprodotti > Avena",EUR/t,2023-10-06,2026-12-23,158,0
+38,Tipo 00,"Granaglie, farine e sottoprodotti > Farina di frumento tenero con caratteristiche di legge",EUR/t,2023-10-06,2026-12-23,158,158
+39,Tipo 0,"Granaglie, farine e sottoprodotti > Farina di frumento tenero con caratteristiche di legge",EUR/t,2023-10-06,2026-12-23,158,158
+40,Tipo 00,"Granaglie, farine e sottoprodotti > Farina di frumento tenero con caratteristiche superiori al minimo di legge",EUR/t,2023-10-06,2026-12-23,158,158
+41,Tipo 0,"Granaglie, farine e sottoprodotti > Farina di frumento tenero con caratteristiche superiori al minimo di legge",EUR/t,2023-10-06,2026-12-23,158,158
+42,Crusca di frumento tenero - In sacchi,"Granaglie, farine e sottoprodotti > Crusca",EUR/t,2023-10-06,2026-12-23,158,158
+43,Crusca di frumento tenero - rinfusa,"Granaglie, farine e sottoprodotti > Crusca",EUR/t,2023-10-06,2026-12-23,158,158
+44,"Della provincia di Parma, destinato ad ulteriore lavorazione, raffreddato e conservato a temperatura inferiore a 4° C, materia grassa minima 82%, residuo secco magro max 2%, acidità max 1%.",Zangolato,EUR/kg,2023-10-06,2026-12-23,158,158
+45,Produzione minimo 36 mesi e oltre,"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+46,Produzione minimo 30 mesi e oltre,"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+47,Produzione minimo 24 mesi e oltre,"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+48,Produzione minimo 18 mesi e oltre,"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+49,Produzione minimo 15 mesi e oltre,"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+50,Lotto/i di produzione minima 12 mesi e oltre (da caseificio produttore),"Formaggio > Parmigiano-Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2023-10-06,2026-12-23,158,158
+51,"Da 9,0 a 11,0 kg",Salumi > Prosciutto di Parma con osso da produttore a venditore finale per lotti selezionati con specifiche peculiarità contrattuali di stagionatura da 16 mesi ed oltre.,EUR/kg,2023-10-06,2026-12-23,158,158
+52,"Inferiore a 8,5 kg","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 12 mesi e oltre",EUR/kg,2023-10-06,2026-06-26,134,134
+53,"Da 8,5 kg a 9,5 kg","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 12 mesi e oltre",EUR/kg,2023-10-06,2026-06-26,134,134
+54,"Da 9,5 kg e oltre","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 12 mesi e oltre",EUR/kg,2023-10-06,2026-06-26,134,134
+55,"Inferiore a 9,0 kg",Salumi > Prosciutto crudo nazionale stagionato con osso per partite intere,EUR/kg,2023-10-06,2026-12-23,158,158
+56,"Da 9,0 kg e oltre",Salumi > Prosciutto crudo nazionale stagionato con osso per partite intere,EUR/kg,2023-10-06,2026-12-23,158,158
+57,Inferiore a 7 kg,Salumi > Prosciutto crudo con osso,EUR/kg,2023-10-06,2026-12-23,158,158
+58,"Da 7,0 kg a 8,0 kg",Salumi > Prosciutto crudo con osso,EUR/kg,2023-10-06,2026-12-23,158,158
+59,Superiore ad 8 kg,Salumi > Prosciutto crudo con osso,EUR/kg,2023-10-06,2026-12-23,158,158
+60,Salame Felino IGP,Salumi > Altri Salumi,EUR/kg,2023-10-06,2026-12-23,158,158
+61,Coppa di Parma IGP,Salumi > Altri Salumi,EUR/kg,2023-10-06,2026-12-23,158,158
+62,Pancetta c.c. stagionata,Salumi > Altri Salumi,EUR/kg,2023-10-06,2026-12-23,158,158
+63,Mortadella Bologna IGP preaffettata,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+64,Mortadella Bologna IGP fino a 2 kg,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+65,Mortadella Bologna IGP oltre 2 kg,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+66,Mortadella generica di puro suino preaffettata,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+67,Mortadella generica di puro suino fino a 2 kg,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+68,Mortadella generica di puro suino oltre a 2 kg,Salumi > Mortadella,EUR/kg,2023-10-06,2024-07-05,39,39
+69,Salamini Italiani alla Cacciatora DOP,Salumi > Salamini,EUR/kg,2023-10-06,2026-12-23,158,158
+70,Salamini generici di puro suino fino a 350 g,Salumi > Salamini,EUR/kg,2023-10-06,2026-12-23,158,158
+71,Zampone Modena IGP precotto 1 Kg,Salumi > Zampone,EUR/kg,2023-10-06,2026-12-23,158,158
+72,Zampone Modena IGP da cuocere 1 Kg,Salumi > Zampone,EUR/kg,2023-10-06,2026-12-23,158,158
+73,Zampone generico precotto 1 Kg,Salumi > Zampone,EUR/kg,2023-10-06,2026-12-23,158,158
+74,Zampone generico da cuocere,Salumi > Zampone,EUR/kg,2023-10-06,2026-12-23,158,158
+75,Cotechino Modena IGP precotto 500 g,Salumi > Cotechino,EUR/kg,2023-10-06,2026-12-23,158,158
+76,Cotechino generico precotto 500 g,Salumi > Cotechino,EUR/kg,2023-10-06,2026-12-23,158,158
+77,Cotechino Modena IGP da cuocere 500 g,Salumi > Cotechino,EUR/kg,2023-10-06,2026-12-23,158,158
+78,Cotechino generico da cuocere 500 g,Salumi > Cotechino,EUR/kg,2023-10-06,2026-12-23,158,158
+79,"Residuato della lavorazione del formaggio grana, per uso zootecnico, franco caseificio",Siero di latte,EUR/t,2023-10-06,2026-12-23,152,152
+80,"Raffreddato, per uso industriale, franco caseificio",Siero di latte,EUR/t,2023-10-06,2026-12-23,152,152
+81,"In fusti sterili o similari, peso netto",Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/kg,2023-10-06,2026-12-23,149,136
+82,In barattoli di marca da 1/2 kg nominale,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+83,In barattoli di marca da 5/1 kg nominali,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+84,In tubetti di marca da 100 g peso netto,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+85,In tubetti di marca da 185 g peso netto,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+86,In tubetti di marca da 200 g peso netto,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+87,In tubetti di marca da 280 g peso netto,Derivati del pomodoro > Triplo concentrato residuo refrattometrico minimo 36%,EUR/pz,2023-10-06,2026-12-23,149,136
+88,"In fusti sterili o similari, peso netto CB",Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/kg,2023-10-06,2026-12-23,149,136
+89,"In fusti sterili o similari, peso netto HB",Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/kg,2023-10-06,2026-12-23,149,136
+90,"In sacchi sterili, peso netto 10 kg",Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+91,"In sacchi sterili, peso netto 20 kg",Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+92,In barattoli di marca da 1/5 kg nominale,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+93,In barattoli di marca da 1/2 kg nominale,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+94,In barattoli di marca da 4/4 kg nominale,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+95,In barattoli di marca da 5/2 kg nominale,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+96,In barattoli di marca da 3/1 kg nominale,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+97,In barattoli di marca da 5/1 kg nominale CB,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+98,In barattoli di marca da 5/1 kg nominale HB,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+99,In tubetti di marca da 130 g peso netto,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+100,In tubetti di marca da 150 g peso netto,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+101,In tubetti di marca da 200 g peso netto,Derivati del pomodoro > Doppio concentrato residuo refrattometrico minimo 28%,EUR/pz,2023-10-06,2026-12-23,149,136
+102,"In fusti sterili o similari, peso netto",Derivati del pomodoro > Semplice concentrato residuo refrattometrico minimo 18% HB,EUR/kg,2023-10-06,2026-12-23,149,136
+103,In scatole 3/1 nominale,Derivati del pomodoro > Passata residuo refrattometrico minimo 7% HB,EUR/pz,2023-10-06,2026-12-23,149,136
+104,In bottiglie 700 g peso netto,Derivati del pomodoro > Passata residuo refrattometrico minimo 7% HB,EUR/pz,2023-10-06,2026-12-23,149,136
+105,In sacchi sterili da 20 kg,Derivati del pomodoro > Passata residuo refrattometrico minimo 7% HB,EUR/pz,2023-10-06,2026-12-23,149,136
+106,"In fusti sterili o similari, residuo refrattometrico 8%",Derivati del pomodoro > Passata residuo refrattometrico minimo 7% HB,EUR/kg,2023-10-06,2026-12-23,149,136
+107,"In fusti o similari, residuo refrattometrico min 12%",Derivati del pomodoro > Passata residuo refrattometrico minimo 7% HB,EUR/kg,2023-10-06,2026-12-23,149,136
+108,In fusti sterili o similari,Derivati del pomodoro > Pizza Sauce 12% - 14%,EUR/kg,2023-10-06,2026-12-23,149,136
+109,In barattoli di marca da 5/1 kg nominali,Derivati del pomodoro > Pizza Sauce 12% - 14%,EUR/pz,2023-10-06,2026-12-23,149,136
+110,"In fusti sterili o similari, peso netto",Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/kg,2023-10-06,2026-12-23,149,136
+111,"In sacchi sterili, peso netto 10 kg",Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+112,"In sacchi sterili, peso netto 15 kg",Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+113,In barattoli di marca da 1/2 kg nominale,Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+114,In barattoli di marca da 4/4 kg nominale,Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+115,In barattoli di marca da 3/1 kg nominale,Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+116,In barattoli di marca da 5/1 kg nominale,Derivati del pomodoro > Polpa di pomodoro (pomodori triturati) residuo refrattometrico minimo 5%,EUR/pz,2023-10-06,2026-12-23,149,136
+117,"Pezzatura 10/14 in fusti sterili e similari, peso netto",Derivati del pomodoro > Polpa di pomodoro cubettata residuo refrattometrico minimo 5%,EUR/kg,2023-10-06,2026-12-23,149,136
+118,"Pezzatura 16/20 in fusti sterili e similari, peso netto",Derivati del pomodoro > Polpa di pomodoro cubettata residuo refrattometrico minimo 5%,EUR/kg,2023-10-06,2026-12-23,149,136
+119,"Bucce, semi e cellulosa: umidità 10% circa",Derivati del pomodoro > Residui del pomodoro,EUR/100kg,2023-10-06,2026-12-23,149,0
+120,Fieno di Erba Medica o Prato Stabile 1° taglio pressato 2024,Foraggi > Fieno,EUR/t,2024-06-21,2026-05-08,91,44
+121,Fieno di Erba Medica di 2° e 3° taglio pressato 2024,Foraggi > Fieno,EUR/t,2024-06-21,2026-05-08,91,47
+122,Fieno di Prato Stabile di 2° e 3° taglio pressato 2024,Foraggi > Fieno,EUR/t,2024-06-21,2026-05-08,91,39
+123,"Fieno di Prati Vallivi, Argini 2024",Foraggi > Fieno,EUR/t,2024-06-21,2026-05-08,91,44
+124,Paglia di frumento pressata 2024,Foraggi > Paglia di frumento,EUR/t,2024-06-21,2026-06-12,96,46
+125,Fieno di erba medica o prato stabile 1° taglio pressato da agricoltura biologica 2024,Foraggi > Fieno da agricoltura biologica,EUR/t,2024-06-21,2026-05-08,91,44
+126,Fieno di erba medica o prato stabile 2° e 3° taglio pressato da agricoltura biologica 2024,Foraggi > Fieno da agricoltura biologica,EUR/t,2024-06-21,2026-05-08,91,47
+127,Paglia di frumento pressata da agricoltura biologica 2024,Foraggi > Paglia di frumento da agricoltura biologica,EUR/t,2024-06-21,2026-06-12,96,46
+128,Biologico fino (peso per hl 78/79; proteine minimo 13%),"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2024-07-12,2026-12-23,119,66
+129,Biologico buono mercantile,"Granaglie, farine e sottoprodotti > Frumento: duro nazionale",EUR/t,2024-07-12,2026-12-23,119,102
+130,Biologico speciale di forza (peso per hl 78 min; proteine minimo 13%),"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2024-07-12,2026-12-23,119,66
+131,Biologico di base (peso per hl 77 min; proteine minimo 11%),"Granaglie, farine e sottoprodotti > Frumento: tenero nazionale",EUR/t,2024-07-12,2026-12-23,119,105
+132,Mortadella Bologna IGP fino a 1 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+133,Mortadella Bologna IGP da 1 a 6 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+134,Mortadella Bologna IGP oltre 6 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+135,Mortadella Bologna IGP affettata,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+136,Mortadella generica di puro suino fino a 1 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+137,Mortadella generica di puro suino da 1 a 6 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+138,Mortadella generica di puro suino oltre 6 kg,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+139,Mortadella generica di puro suino affettata,Salumi > Mortadella,EUR/kg,2024-07-12,2026-12-23,119,118
+140,Lambrusco,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,16
+141,Malvasia,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,19
+142,Moscato,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,19
+143,Sauvignon,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,19
+144,Barbera,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,16
+145,Bonarda e Croatina,Uve > Uve per vini DOC «Colli di Parma»,EUR/100kg,2024-08-23,2025-12-12,19,16
+146,I.G.T. di collina,Uve > Uve bianche,EUR/100kg,2024-08-23,2026-09-04,20,15
+147,I.G.T. di pianura,Uve > Uve bianche,EUR/100kg,2024-08-23,2026-09-04,20,0
+148,Mercantile di pianura,Uve > Uve bianche,EUR/100kg,2024-08-23,2026-09-04,20,0
+149,I.G.T. di collina,Uve > Uve rosse,EUR/100kg,2024-08-23,2026-09-04,20,15
+150,Fortana I.G.T. Taro,Uve > Uve rosse,EUR/100kg,2024-08-23,2026-09-04,20,17
+151,Lambrusco,Uve > Uve rosse,EUR/100kg,2024-08-23,2026-09-04,20,17
+152,Fieno di Erba Medica o Prato Stabile 1° taglio pressato 2025,Foraggi > Fieno,EUR/t,2025-05-09,2026-12-23,81,52
+153,Fieno di Erba Medica di 2° e 3° taglio pressato 2025,Foraggi > Fieno,EUR/t,2025-05-09,2026-12-23,81,48
+154,Fieno di Prato Stabile di 2° e 3° taglio pressato 2025,Foraggi > Fieno,EUR/t,2025-05-09,2026-12-23,81,48
+155,"Fieno di Prati Vallivi, Argini 2025",Foraggi > Fieno,EUR/t,2025-05-09,2026-12-23,81,45
+156,Paglia di frumento pressata 2025,Foraggi > Paglia di frumento,EUR/t,2025-05-09,2026-12-23,81,48
+157,Fieno di erba medica o prato stabile 1° taglio pressato da agricoltura biologica 2025,Foraggi > Fieno da agricoltura biologica,EUR/t,2025-05-09,2026-12-23,81,52
+158,Fieno di erba medica o prato stabile 2° e 3° taglio pressato da agricoltura biologica 2025,Foraggi > Fieno da agricoltura biologica,EUR/t,2025-05-09,2026-12-23,81,48
+159,Paglia di frumento pressata da agricoltura biologica 2025,Foraggi > Paglia di frumento da agricoltura biologica,EUR/t,2025-05-09,2026-12-23,81,48
+160,Fieno di Erba Medica o Prato Stabile 1° taglio pressato 2026,Foraggi > Fieno,EUR/t,2026-05-15,2026-12-23,31,31
+161,Fieno di Erba Medica di 2° e 3° taglio pressato 2026,Foraggi > Fieno,EUR/t,2026-05-15,2026-12-23,31,26
+162,Fieno di Prato Stabile di 2° e 3° taglio pressato 2026,Foraggi > Fieno,EUR/t,2026-05-15,2026-12-23,31,0
+163,"Fieno di Prati Vallivi, Argini 2026",Foraggi > Fieno,EUR/t,2026-05-15,2026-12-23,31,29
+164,Fieno di erba medica o prato stabile 1° taglio pressato da agricoltura biologica 2026,Foraggi > Fieno da agricoltura biologica,EUR/t,2026-05-15,2026-12-23,31,31
+165,Fieno di erba medica o prato stabile 2° e 3° taglio pressato da agricoltura biologica 2026,Foraggi > Fieno da agricoltura biologica,EUR/t,2026-05-15,2026-12-23,31,26
+166,Paglia di frumento pressata 2026,Foraggi > Paglia di frumento,EUR/t,2026-06-19,2026-12-23,26,26
+167,Paglia di frumento pressata da agricoltura biologica 2026,Foraggi > Paglia di frumento da agricoltura biologica,EUR/t,2026-06-19,2026-12-23,26,26
+168,"Inferiore a 8,5 kg","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 14 mesi e oltre",EUR/kg,2026-07-03,2026-12-23,24,24
+169,"Da 8,5 kg a 9,5 kg","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 14 mesi e oltre",EUR/kg,2026-07-03,2026-12-23,24,24
+170,"Da 9,5 kg e oltre","Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 14 mesi e oltre",EUR/kg,2026-07-03,2026-12-23,24,24
+171,Lambrusco,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1
+172,Malvasia,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1
+173,Moscato,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1
+174,Sauvignon,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1
+175,Barbera,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1
+176,Bonarda e Croatina,Uve > Uve per vini DOC «Colli di Parma» anche da agricoltura biologica,EUR/100kg,2026-09-04,2026-09-04,1,1

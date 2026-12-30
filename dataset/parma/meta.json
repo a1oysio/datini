@@ -1,0 +1,21 @@
+{
+  "exchange_code": "PR",
+  "exchange_name": "Borsa Merci di Parma",
+  "source_url": "https://prezzi.emilia.camcom.it/ingrosso/parma/",
+  "license": "Listini pubblici della Camera di commercio dell'Emilia, citare la fonte",
+  "generated_at": "2026-12-30T16:37:29+00:00",
+  "last_issue_number": 3991,
+  "first_date": "2023-10-06",
+  "last_date": "2026-12-23",
+  "n_products": 176,
+  "n_observations": 19007,
+  "n_quoted": 15531,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2023": 1547,
+    "2024": 5737,
+    "2025": 6191,
+    "2026": 5532
+  }
+}

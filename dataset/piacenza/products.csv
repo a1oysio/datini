@@ -1,0 +1,240 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,"Varietà speciali di forza (impurità max 1% - umidità max 14%-W non infer. a 350-p.spec.78-79-prot. 13,5% P/L non super. a 0.60)",Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-07-25,2024-07-25,1,0
+2,Superfino (impurità max 1% - umidità max 14% peso spec. 78 - 79 kg - prot. min 12%),Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-07-25,2026-06-18,48,44
+3,Fino (impurità max 1% - umidità max 14% peso spec. 73 - 75 kg - proteine min 11%),Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-07-25,2025-06-19,23,22
+4,Buono mercantile (impurità max 1% - umidità max 14% peso specifico 70 - 72 kg),Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-07-25,2025-06-19,23,22
+5,Altri usi (peso specifico 64 - 68 kg),Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-07-25,2025-06-19,23,8
+6,Fino (peso spec. 74-76 kg/hl - prot. min. 13%),Cereali e cascami > Frumento duro nazionale,EUR/t,2024-07-25,2025-06-19,23,22
+7,Buono mercantile (peso spec. 71-73 kg/hl - prot. min. 12%),Cereali e cascami > Frumento duro nazionale,EUR/t,2024-07-25,2025-06-19,23,22
+8,Mercantile (peso spec. inf. 70 kg/hl - prot. min. 11%),Cereali e cascami > Frumento duro nazionale,EUR/t,2024-07-25,2025-06-19,23,22
+9,Granoturco Nazionale Comune Ibrido (impurità massima 1% - umidità massima 14%),Cereali e cascami > Granoturco,EUR/t,2024-07-25,2026-12-17,61,61
+10,Granoturco ad uso energetico,Cereali e cascami > Granoturco,EUR/t,2024-07-25,2026-12-17,61,0
+11,Peso specifico 55/60 kg,Cereali e cascami > Orzo Nazionale,EUR/t,2024-07-25,2026-12-17,61,46
+12,Peso specifico 61/64 kg,Cereali e cascami > Orzo Nazionale,EUR/t,2024-07-25,2026-12-17,61,58
+13,Peso specifico 65 kg e oltre,Cereali e cascami > Orzo Nazionale,EUR/t,2024-07-25,2026-12-17,61,12
+14,In Granella (imp.max 2% - umid.max 14%),Cereali e cascami > Soja,EUR/t,2024-07-25,2026-12-17,61,47
+15,Farinaccio (rinfusa),Cereali e cascami > Cascami di frumento tenero,EUR/t,2024-07-25,2026-12-17,61,17
+16,Crusca e cruschello (sacco per merce),Cereali e cascami > Cascami di frumento tenero,EUR/t,2024-07-25,2026-12-17,61,16
+17,Crusca e cruschello (rinfusa),Cereali e cascami > Cascami di frumento tenero,EUR/t,2024-07-25,2026-12-17,61,17
+18,Stagionato 20 mesi (riserva),Latticini > Grana Padano,EUR/kg,2024-07-25,2026-12-17,61,61
+19,Stagionato 12-15 mesi,Latticini > Grana Padano,EUR/kg,2024-07-25,2026-12-17,61,61
+20,Stagionato 10 mesi,Latticini > Grana Padano,EUR/kg,2024-07-25,2026-12-17,61,61
+21,Di affioramento,Latticini > Burro,EUR/kg,2024-07-25,2026-12-17,61,61
+22,Zangolato di creme fresche per la burrificazione,Latticini > Burro,EUR/kg,2024-07-25,2026-12-17,61,61
+23,Raffreddato ad uso industriale,Latticini > Siero di latte (franco azienda produttrice),EUR/100kg,2024-07-25,2026-12-17,61,61
+24,Residuato lavorazione formaggio grana e provolone,Latticini > Siero di latte (franco azienda produttrice),EUR/100kg,2024-07-25,2026-12-17,61,58
+25,Incroci con razze da carne,Bestiame > Da allevamento > Vitelli da latte (baliotti) maschi e femmine,EUR/kg,2024-07-25,2026-12-17,61,12
+26,Incroci con extra Pie Blue Belga inferiori a 55 kg,Bestiame > Da allevamento > Vitelli da latte (baliotti) maschi e femmine,EUR/kg,2024-07-25,2026-12-17,61,12
+27,Incroci con extra Pie Blue Belga inferiori a 75 kg,Bestiame > Da allevamento > Vitelli da latte (baliotti) maschi e femmine,EUR/kg,2024-07-25,2026-12-17,61,12
+28,Nostrani inferiori a kg 45,Bestiame > Da allevamento > Vitelli da latte (baliotti) maschi e femmine,EUR/kg,2024-07-25,2026-12-17,61,2
+29,Nostrani da kg 45 a kg 55,Bestiame > Da allevamento > Vitelli da latte (baliotti) maschi e femmine,EUR/kg,2024-07-25,2026-12-17,61,12
+30,Vitelloni nostrani da ingrasso da 6 a 12 mesi,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+31,Vitelloni nostrani da ingrasso oltre 12 fino a 18 mesi,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+32,"Vitelloni Limousine dell'annata, svezzati maschi",Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+33,"Vitelloni Limousine dell'annata, svezzati femmine",Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+34,Vitelloni Charollais maschi,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+35,Vitelloni Charollais femmine,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+36,Vitelloni incroci nazionali maschi,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+37,Vitelloni incroci nazionali femmine,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+38,Vitelloni incroci importati maschi,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+39,Vitelloni incroci importati femmine,Bestiame > Da allevamento > Vitelloni da ingrasso,EUR/kg,2024-07-25,2026-12-17,61,12
+40,Manzette fino a 12 mesi,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+41,Manzette oltre 12 mesi,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+42,Manze gravide di oltre 6 mesi 1ª scelta,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+43,Manze gravide di oltre 6 mesi 2ª scelta,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+44,Vacche da latte 1ª scelta,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+45,Vacche da latte 2ª scelta,"Bestiame > Da allevamento > Manze, manzette e vacche da latte",EUR/pz,2024-07-25,2026-12-17,61,12
+46,Manzette da 8 a 12 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Ordinario,EUR/pz,2024-07-25,2026-12-17,61,12
+47,Manzette oltre 12 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Ordinario,EUR/pz,2024-07-25,2026-12-17,61,12
+48,Manze gravide oltre 6 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Ordinario,EUR/pz,2024-07-25,2026-12-17,61,12
+49,Vacche da Latte,Bestiame > Da allevamento > Iscritto al Libro Genealogico Ordinario,EUR/pz,2024-07-25,2026-12-17,61,12
+50,Manzette da 8 a 12 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Avanzato,EUR/pz,2024-07-25,2026-12-17,61,12
+51,Manzette oltre 12 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Avanzato,EUR/pz,2024-07-25,2026-12-17,61,12
+52,Manze gravide oltre 6 mesi,Bestiame > Da allevamento > Iscritto al Libro Genealogico Avanzato,EUR/pz,2024-07-25,2026-12-17,61,12
+53,Vitelli da Latte di razza da carne,Bestiame > Da macello > Vitelli,EUR/kg,2024-07-25,2026-12-17,61,16
+54,Vitelli da Latte comuni nostrani,Bestiame > Da macello > Vitelli,EUR/kg,2024-07-25,2026-12-17,61,16
+55,Limousine maschi,Bestiame > Da macello > Vitelloni e scottone extra razze da carne inferiori 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+56,Limousine femmine,Bestiame > Da macello > Vitelloni e scottone extra razze da carne inferiori 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+57,Charollaise e incroci francesi maschi,Bestiame > Da macello > Vitelloni e scottone extra razze da carne inferiori 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+58,Charollaise e incroci francesi femmine,Bestiame > Da macello > Vitelloni e scottone extra razze da carne inferiori 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+59,Extra incroci con razze da carne,Bestiame > Da macello > Vitelloni inferiori a 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+60,Extra incroci con razze da carne nostrani di 1ª qualità,Bestiame > Da macello > Vitelloni inferiori a 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+61,Extra incroci con razze da carne nostrani di 2ª qualità,Bestiame > Da macello > Vitelloni inferiori a 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+62,Da incrocio da kg 380 a kg 500,Bestiame > Da macello > Scottone inferiori a 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+63,Da incrocio oltre kg 500,Bestiame > Da macello > Scottone inferiori a 24 mesi,EUR/kg,2024-07-25,2026-12-17,61,16
+64,Nostrane di 1ª qualità,Bestiame > Da macello > Scottone,EUR/kg,2024-07-25,2026-12-17,61,16
+65,Nostrane di 2ª qualità,Bestiame > Da macello > Scottone,EUR/kg,2024-07-25,2026-12-17,61,16
+66,1ª qualità,Bestiame > Da macello > Vacche,EUR/kg,2024-07-25,2026-12-17,61,16
+67,2ª qualità,Bestiame > Da macello > Vacche,EUR/kg,2024-07-25,2026-12-17,61,16
+68,3ª qualità,Bestiame > Da macello > Vacche,EUR/kg,2024-07-25,2026-12-17,61,16
+69,Incroci,Bestiame > Da macello > Manzi,EUR/kg,2024-07-25,2026-12-17,61,16
+70,Nostrani,Bestiame > Da macello > Manzi,EUR/kg,2024-07-25,2026-12-17,61,16
+71,1ª qualità,Bestiame > Da macello > Tori,EUR/kg,2024-07-25,2026-12-17,61,16
+72,2ª qualità,Bestiame > Da macello > Tori,EUR/kg,2024-07-25,2026-12-17,61,16
+73,Puledri da latte,Bestiame > Da macello > Equino,EUR/kg,2024-07-25,2026-12-17,61,16
+74,Puledri,Bestiame > Da macello > Equino,EUR/kg,2024-07-25,2026-12-17,61,16
+75,Cavalli,Bestiame > Da macello > Equino,EUR/kg,2024-07-25,2026-12-17,61,16
+76,Agnelli,Bestiame > Da macello > Ovino,EUR/kg,2024-07-25,2026-12-17,61,16
+77,Capretti,Bestiame > Da macello > Ovino,EUR/kg,2024-07-25,2026-12-17,61,16
+78,Pecore,Bestiame > Da macello > Ovino,EUR/kg,2024-07-25,2026-12-17,61,16
+79,Castrati,Bestiame > Da macello > Ovino,EUR/kg,2024-07-25,2026-12-17,61,16
+80,1º sfalcio,Foraggi > Fieno di prato stabile,EUR/100kg,2024-07-25,2026-12-17,61,59
+81,2º sfalcio,Foraggi > Fieno di prato stabile,EUR/100kg,2024-07-25,2026-12-17,61,59
+82,3º sfalcio,Foraggi > Fieno di prato stabile,EUR/100kg,2024-07-25,2026-12-17,61,59
+83,1º sfalcio,Foraggi > Fieno di erba medica,EUR/100kg,2024-07-25,2026-12-17,61,59
+84,2º sfalcio,Foraggi > Fieno di erba medica,EUR/100kg,2024-07-25,2026-12-17,61,59
+85,3º sfalcio,Foraggi > Fieno di erba medica,EUR/100kg,2024-07-25,2026-12-17,61,60
+86,Fieno in Ballette,Foraggi > Fieno di erba medica,EUR/100kg,2024-07-25,2025-05-22,21,0
+87,Insilato,Foraggi > Trinciato di mais,EUR/100kg,2024-07-25,2026-12-17,51,9
+88,Fresco,Foraggi > Trinciato di mais,EUR/100kg,2024-07-25,2026-12-17,50,23
+89,In rotoballe,Foraggi > Paglia di frumento pressata,EUR/100kg,2024-07-25,2026-12-17,61,60
+90,In ballette,Foraggi > Paglia di frumento pressata,EUR/100kg,2024-07-25,2026-12-17,61,0
+91,"Balloni rettangolari (quintali 3,00 - 5,00)",Foraggi > Paglia di frumento pressata,EUR/100kg,2024-07-25,2026-12-17,61,60
+92,Verde francese,Ortaggi > Aglio,EUR/100kg,2024-07-25,2026-12-17,49,0
+93,Secco francese,Ortaggi > Aglio,EUR/100kg,2024-07-25,2026-12-17,49,23
+94,Verde piacentino,Ortaggi > Aglio,EUR/100kg,2024-07-25,2026-12-17,49,1
+95,Semisecco piacentino,Ortaggi > Aglio,EUR/100kg,2024-07-25,2026-12-17,49,2
+96,Secco piacentino,Ortaggi > Aglio,EUR/100kg,2024-07-25,2026-12-17,49,47
+97,Bionde di produzione locale,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,32
+98,Bianche di produzione locale,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,31
+99,Rosse di produzione locale,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,32
+100,Borretane di produzione locale,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,33
+101,Novelle,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,14
+102,Dorata di Parma,Ortaggi > Cipolle,EUR/100kg,2024-07-25,2026-12-17,49,32
+103,Tondino locale,Ortaggi > Pomodoro da tavola,EUR/100kg,2024-07-25,2026-12-17,49,26
+104,Lungo,Ortaggi > Pomodoro da tavola,EUR/100kg,2024-07-25,2026-12-17,49,26
+105,Scalogno,Ortaggi > Scalogno,EUR/100kg,2024-07-25,2026-12-17,49,42
+106,"Tipo 00 W 300 min. P/L 0,55 max - prot.s.s.min. 13",Farine > Farina di frumento da pane (con caratteristiche superiori ai minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+107,"Tipo 00 W 250 min. P/L 0,48 max - prot.s.s.min. 12",Farine > Farina di frumento da pane (con caratteristiche superiori ai minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+108,"Tipo 00 W 200 min. P/L 0,55 max - prot.s.s.min. 11,5",Farine > Farina di frumento da pane (con caratteristiche superiori ai minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+109,"Tipo 0 W 200 min. P/L 0,55 max - prot.s.s.min. 11,5",Farine > Farina di frumento da pane (con caratteristiche superiori ai minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+110,Tipo 00,Farine > Farina di frumento da pane (con caratteristiche entro i minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+111,Tipo 0,Farine > Farina di frumento da pane (con caratteristiche entro i minimi di legge),EUR/t,2024-07-25,2026-12-03,36,26
+112,Bramata,"Farine > Farina di granoturco (franco magazzino produttore, merce in sacchi da kg 25)",EUR/t,2024-07-25,2026-12-03,36,11
+113,Fioretto,"Farine > Farina di granoturco (franco magazzino produttore, merce in sacchi da kg 25)",EUR/t,2024-07-25,2026-12-03,36,11
+114,"Da cm 8 a cm 9,5","Pioppi > Pioppelle di 1 anno (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+115,"Da cm 9,5 a cm 11","Pioppi > Pioppelle di 1 anno (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+116,Oltre cm 11,"Pioppi > Pioppelle di 1 anno (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+117,"Da cm 9,5 a cm 12","Pioppi > Pioppelle di 2 anni (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+118,Da cm 12 a cm 14,"Pioppi > Pioppelle di 2 anni (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+119,Da cm 14 a cm 17,"Pioppi > Pioppelle di 2 anni (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+120,Oltre cm 17,"Pioppi > Pioppelle di 2 anni (franco vivaio, su automezzi)",EUR/pz,2024-07-25,2026-12-03,36,11
+121,Di bosco (svettato a cm 14-16 di diametro),Pioppi > Pioppi in piedi,EUR/100kg,2024-07-25,2026-12-03,36,11
+122,Di ripa (svettato a cm 23-25 di diametro),Pioppi > Pioppi in piedi,EUR/100kg,2024-07-25,2026-12-03,36,11
+123,"Per trancia, diametro minimo cm 22",Pioppi > Tronchi di pioppo (posti su automezzo partenza),EUR/100kg,2024-07-25,2026-12-03,36,11
+124,"Per sfogliatura (cassettame da imballo), diametro minimo cm 20",Pioppi > Tronchi di pioppo (posti su automezzo partenza),EUR/100kg,2024-07-25,2026-12-03,36,11
+125,"Per sega, diametro minimo cm 25",Pioppi > Tronchi di pioppo (posti su automezzo partenza),EUR/100kg,2024-07-25,2026-12-03,36,11
+126,"Per cartiera, diametro minimo cm 10-12",Pioppi > Tronchi di pioppo (posti su automezzo partenza),EUR/100kg,2024-07-25,2026-12-03,36,11
+127,"Misto, diametro da cm 5 a cm 22",Pioppi > Tronchi di pioppo (posti su automezzo partenza),EUR/100kg,2024-07-25,2026-12-03,36,11
+128,Vini sfusi in cisterna Rosso,Vini > Vini Sfusi,EUR/grado-hL,2024-07-25,2026-12-17,36,36
+129,Vini sfusi in cisterna Bianco,Vini > Vini Sfusi,EUR/grado-hL,2024-07-25,2026-12-17,36,36
+130,Vini a I. G. T. sfusi in cisterna Rosso,Vini > Vini Sfusi,EUR/grado-hL,2024-07-25,2026-12-17,36,22
+131,Vini a I. G. T. sfusi in cisterna Bianco,Vini > Vini Sfusi,EUR/grado-hL,2024-07-25,2026-12-17,36,22
+132,"Vini sfusi in damigiana Rosso da 10,5/11 gradi",Vini > Vini Sfusi,EUR/L,2024-07-25,2026-12-17,36,36
+133,Vini sfusi in damigiana Bianco da 10/11 gradi,Vini > Vini Sfusi,EUR/L,2024-07-25,2026-12-17,36,36
+134,Barbera,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+135,Bonarda,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+136,Malvasia Secco,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+137,Malvasia Dolce,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+138,Monterosso Val d'Arda,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,16
+139,Trebbianino Val Trebbia,Vini > Vini DOC Colli Piacentini in cisterna,EUR/L,2024-07-25,2026-12-17,36,16
+140,Barbera,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+141,Bonarda,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+142,Malvasia Secco,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+143,Malvasia Dolce,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+144,Monterosso Val d'Arda,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,13
+145,Trebbianino Val Trebbia,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,13
+146,Val Nure,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,13
+147,Pinot Nero e Grigio,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+148,Sauvignon,Vini > Vini DOC Colli Piacentini in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+149,Gutturnio,Vini > Vini DOC in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+150,Gutturnio Superiore,Vini > Vini DOC in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+151,Ortrugo,Vini > Vini DOC in cisterna,EUR/L,2024-07-25,2026-12-17,36,36
+152,Gutturnio,Vini > Vini DOC in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+153,Ortrugo,Vini > Vini DOC in damigiana,EUR/L,2024-07-25,2026-12-17,36,36
+154,Gutturnio Frizzante,"Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+155,Gutturnio Superiore,"Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+156,Gutturnio Classico,"Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+157,Gutturnio Riserva,"Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+158,Ortrugo,"Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+159,Barbera,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+160,Bonarda,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+161,Cabernet Sauvignon,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+162,Malvasia Secco,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+163,Malvasia Dolce,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+164,Monterosso Val d'Arda,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,13
+165,Trebbianino Val Trebbia,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,13
+166,Val Nure,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,13
+167,Pinot Nero,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+168,Pinot Grigio,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+169,Sauvignon,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+170,Chardonnay,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,36
+171,Malvasia Passito,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,33
+172,"Vin Santo DOC di Vigoleno (da l 0,50)","Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,13
+173,"Vin Santo DOC di Vigoleno (da l 0,375)","Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2024-07-25,2026-12-17,36,13
+174,"Varietà speciali di forza (impurità max 1% - umidità max 14%-W non infer. a 350-p.spec.78-79-prot. 13,5% P/L non super. a 0.60 - Falling Number minimo 250)",Cereali e cascami > Frumento tenero nazionale,EUR/t,2024-08-08,2026-06-18,47,44
+175,Fresco - primo raccolto,Foraggi > Trinciato di mais,EUR/100kg,2024-08-29,2024-08-29,1,1
+176,Fresco - secondo raccolto,Foraggi > Trinciato di mais,EUR/100kg,2024-09-12,2024-11-21,6,6
+177,Gutturnio DOC,Uve > Val Tidone > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,5
+178,Ortrugo DOC,Uve > Val Tidone > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,8
+179,Barbera,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+180,Bonarda,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+181,Pinot Nero,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+182,Pinot Grigio,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+183,Malvasia,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+184,Sauvignon,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+185,Chardonnay,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+186,Cabernet-Sauvignon,Uve > Val Tidone > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+187,Uve Rosse,Uve > Val Tidone > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,1
+188,Uve Bianche,Uve > Val Tidone > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,2
+189,Gutturnio DOC,Uve > Val Trebbia > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,5
+190,Ortrugo DOC,Uve > Val Trebbia > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,8
+191,Trebbianino Val Trebbia,Uve > Val Trebbia > Uvaggi,EUR/100kg,2024-09-19,2026-09-24,8,6
+192,Barbera,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+193,Bonarda,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+194,Pinot Nero,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+195,Pinot Grigio,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+196,Malvasia,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+197,Sauvignon,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+198,Chardonnay,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+199,Cabernet-Sauvignon,Uve > Val Trebbia > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,4
+200,Uve Rosse,Uve > Val Trebbia > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,0
+201,Uve Bianche,Uve > Val Trebbia > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,0
+202,Gutturnio DOC,Uve > Val Nure > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,5
+203,Ortrugo DOC,Uve > Val Nure > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,8
+204,Val Nure,Uve > Val Nure > Uvaggi,EUR/100kg,2024-09-19,2026-09-24,8,6
+205,Barbera,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+206,Bonarda,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+207,Pinot Nero,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+208,Pinot Grigio,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+209,Malvasia,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+210,Sauvignon,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+211,Chardonnay,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+212,Cabernet-Sauvignon,Uve > Val Nure > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+213,Uve Rosse,Uve > Val Nure > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,0
+214,Uve Bianche,Uve > Val Nure > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,0
+215,Gutturnio DOC,Uve > Val d'Arda e Val Chero > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,5
+216,Ortrugo DOC,Uve > Val d'Arda e Val Chero > Uve per vini DOC,EUR/100kg,2024-09-19,2026-09-24,8,8
+217,Monterosso Val d'Arda,Uve > Val d'Arda e Val Chero > Uvaggi,EUR/100kg,2024-09-19,2026-09-24,8,6
+218,Barbera,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+219,Bonarda,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+220,Pinot Nero,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+221,Pinot Grigio,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+222,Malvasia,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,8
+223,Sauvignon,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+224,Chardonnay,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,6
+225,Cabernet-Sauvignon,Uve > Val d'Arda e Val Chero > Uve per vini DOC Colli Piacentini,EUR/100kg,2024-09-19,2026-09-24,8,5
+226,Uve Rosse,Uve > Val d'Arda e Val Chero > Uve per vini da tavola,EUR/100kg,2024-09-19,2026-09-24,8,0
+227,Uve Bianche,Uve > Val d'Arda e Val Chero > Uve per vini da tavola,EUR/100kg,2024-09-19,2024-11-07,4,0
+228,"Vin Santo DOC (da l 0,50)","Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2025-04-24,2026-12-17,22,17
+229,Fino (impurità max 1% - umidità max 14% peso spec. 76 - 78 kg - proteine min 11%),Cereali e cascami > Frumento tenero nazionale,EUR/t,2025-07-03,2026-12-17,38,37
+230,Buono mercantile (impurità max 1% - umidità max 14% peso specifico 76 - 78 kg),Cereali e cascami > Frumento tenero nazionale,EUR/t,2025-07-03,2026-12-17,38,37
+231,Altri usi (peso specifico 68 - 72 kg),Cereali e cascami > Frumento tenero nazionale,EUR/t,2025-07-03,2026-12-17,38,10
+232,Fino (peso spec. 76-78 kg/hl - prot. min. 13%),Cereali e cascami > Frumento duro nazionale,EUR/t,2025-07-03,2026-03-26,19,19
+233,Buono mercantile (peso spec. 74-76 kg/hl - prot. min. 12%),Cereali e cascami > Frumento duro nazionale,EUR/t,2025-07-03,2026-03-26,19,15
+234,Mercantile (peso spec. inf. 72-74 kg/hl - prot. min. 11%),Cereali e cascami > Frumento duro nazionale,EUR/t,2025-07-03,2026-03-26,19,15
+235,Cavolo verza,Ortaggi > Cavoli,EUR/100kg,2025-12-18,2026-12-17,26,13
+236,Cavolo cappuccio,Ortaggi > Cavoli,EUR/100kg,2025-12-18,2026-12-17,26,13
+237,Malvasia Fermo,"Vini > Vini DOC Colli Piacentini in bottiglia (0,75 l, cartone da 12)",EUR/pz,2026-05-07,2026-12-17,9,9
+238,Varietà speciali di forza (impurità max 1% - umidità max 14%-W non infer. a 350-p.spec.78-79-prot.maggiori del 14% P/L non super. a 0.60 - Falling Number minimo 250),Cereali e cascami > Frumento tenero nazionale,EUR/t,2026-07-02,2026-12-17,13,13
+239,Superfino (impurità max 1% - umidità max 14% peso spec. 78 - 79 kg - prot. maggiori del 13%),Cereali e cascami > Frumento tenero nazionale,EUR/t,2026-07-02,2026-12-17,13,13

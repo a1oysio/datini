@@ -33,13 +33,17 @@ _BRACKET = re.compile(r"(?:euro|€|\?)\s*/\s*(100 ?kg|cad|kg|t|l)\b", re.IGNORE
 
 _UNITS = {"t": "EUR/t", "al kg": "EUR/kg", "kg": "EUR/kg", "100 kg": "EUR/100kg",
           "100kg": "EUR/100kg", "capo": "EUR/pz", "cad": "EUR/pz", "l": "EUR/L",
-          "ettolitro": "EUR/hL", "100 pezzi": "EUR/100pz", "?/kg": "EUR/kg",
+          "q (100 kg)": "EUR/100kg", "q (100kg)": "EUR/100kg",
+          "100 kg/gr": "EUR/grado-100kg", "100 kg/g": "EUR/grado-100kg", "ettolitro": "EUR/hL",
+          "100 pezzi": "EUR/100pz", "ettogrado": "EUR/grado-hL",
           # Nocciole: euro al quintale per ogni punto di resa in sgusciato.
           "punto resa": "EUR/punto-100kg"}
 
 
 def unit_of(text: str) -> str:
-    return _UNITS.get(" ".join(text.lower().replace(".", "").split()), "unknown")
+    # "?/l": il portale scrive "?" al posto dell'euro.
+    text = " ".join(text.lower().replace(".", "").split()).removeprefix("?/")
+    return _UNITS.get(text, "unknown")
 
 
 def _clean(cell: str) -> str:

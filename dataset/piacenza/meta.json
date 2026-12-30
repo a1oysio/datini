@@ -1,0 +1,20 @@
+{
+  "exchange_code": "PC",
+  "exchange_name": "Borsa Merci di Piacenza",
+  "source_url": "https://prezzi.emilia.camcom.it/ingrosso/piacenza/",
+  "license": "Listini pubblici della Camera di commercio dell'Emilia, citare la fonte",
+  "generated_at": "2026-12-30T16:37:29+00:00",
+  "last_issue_number": 3947,
+  "first_date": "2024-07-25",
+  "last_date": "2026-12-17",
+  "n_products": 239,
+  "n_observations": 9061,
+  "n_quoted": 4727,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2024": 2097,
+    "2025": 3387,
+    "2026": 3577
+  }
+}

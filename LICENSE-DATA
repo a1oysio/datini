@@ -22,6 +22,9 @@ Commercio di Cremona - Mantova - Pavia. Nessuna licenza dichiarata trovata: cita
 fonte. Vedi dataset/pavia/README.md e dataset/mantova/README.md.
 I dati di dataset/cuneo/ vengono dai listini pubblici della Camera di commercio di
 Cuneo. Nessuna licenza dichiarata trovata: citare la fonte. Vedi dataset/cuneo/README.md.
+I dati di dataset/parma/, dataset/piacenza/ e dataset/reggio-emilia/ vengono dai listini
+pubblici della Camera di commercio dell'Emilia. Nessuna licenza dichiarata trovata: citare
+la fonte. Vedi i README delle tre cartelle.
 I prezzi di dataset/cun-grano-duro/ sono quelli pubblici della Commissione Unica
 Nazionale del grano duro: citare la fonte. Vedi dataset/cun-grano-duro/README.md.
 

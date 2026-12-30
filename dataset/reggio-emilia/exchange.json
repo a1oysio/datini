@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Reggio Emilia",
+  "place": "Reggio Emilia",
+  "lat": 44.6983,
+  "lon": 10.6312,
+  "label": "up",
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio dell'Emilia",
+  "source_url": "https://prezzi.emilia.camcom.it/ingrosso/reggio-emilia/",
+  "license": "Listini pubblici della Camera di commercio dell'Emilia, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati a Reggio Emilia dalla Camera di commercio dell'Emilia: Parmigiano Reggiano e zangolato, bovini, foraggi, cereali, riso, farine e cruscami, proteici, Lambrusco e mosti, latte a uso industriale. Dal settembre 2024.",
+  "notes": [
+    "Vini e mosti sono in euro al quintale per grado; Spergola e Malvasia al quintale.",
+    "Vini e foraggi passano da un'annata all'altra nella stessa serie.",
+    "Ricostruzione automatica dei CSV della Camera di commercio: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

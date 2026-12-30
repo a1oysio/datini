@@ -65,17 +65,22 @@ header nav { margin-left: auto; display: flex; gap: 6px 22px; flex-wrap: wrap; }
 /* Il punto d'ancoraggio è il centro del pallino; l'area da toccare è alta 44px
    e comprende il nome. */
 .pin {
-  position: absolute; height: 44px; margin: -22px 0 0 -22px; padding: 0 8px 0 40px;
+  position: absolute; height: 44px; margin: -22px 0 0 -12px; padding: 0 8px 0 30px;
   display: flex; align-items: center; color: var(--accent); text-decoration: none;
-  font: 700 21px/1 var(--serif);
+  font: 700 19px/1 var(--serif);
   text-shadow: 0 0 3px #f8f1dc, 0 0 3px #f8f1dc, 0 0 5px #f8f1dc, 0 0 5px #f8f1dc;
 }
 .pin::before {
-  content: ""; position: absolute; left: 14px; top: 14px; width: 16px; height: 16px;
+  content: ""; position: absolute; left: 4px; top: 14px; width: 16px; height: 16px;
   border-radius: 50%; background: var(--band); border: 2px solid var(--accent);
   transition: transform .15s;
 }
-/* Nome sopra o sotto il pallino ("label" in exchange.json), dove a destra ce n'è un altro. */
+/* Nome sopra, sotto o a sinistra del pallino ("label" in exchange.json), dove a destra ce
+   n'è un altro; "up" e "down" lo spostano di mezza riga. */
+.pin.left { margin-left: 12px; padding: 0 30px 0 8px; transform: translateX(-100%); }
+.pin.left::before { left: auto; right: 4px; }
+.pin.up { padding-bottom: 16px; }
+.pin.down { padding-top: 16px; }
 .pin.above, .pin.below { width: 80px; margin-left: -40px; padding: 0; justify-content: center; }
 .pin.above { margin-top: -33px; align-items: flex-start; }
 .pin.below { margin-top: -11px; align-items: flex-end; }
@@ -186,7 +191,10 @@ footer { padding: 9px var(--gutter); border-top: 1px solid var(--rule); font-siz
 
   #home { display: block; overflow: visible; }
   .map { height: auto; width: 100%; max-width: 520px; margin: 0 auto 24px; }
-  .pin { font-size: 19px; }
+  .pin { font-size: 14px; padding-left: 24px; }
+  .pin.left { padding: 0 24px 0 8px; }
+  .pin.down { padding-top: 24px; }
+  .pin::before { width: 12px; height: 12px; margin: 2px; }
   .panel { overflow: visible; padding: 0; }
   .panel > section { max-width: none; scroll-margin-top: 12px; }
   .panel h2 { font-size: 36px; }

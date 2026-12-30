@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Parma",
+  "place": "Parma",
+  "lat": 44.8015,
+  "lon": 10.3279,
+  "label": "below",
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio dell'Emilia",
+  "source_url": "https://prezzi.emilia.camcom.it/ingrosso/parma/",
+  "license": "Listini pubblici della Camera di commercio dell'Emilia, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati a Parma dalla Camera di commercio dell'Emilia: Parmigiano-Reggiano, prosciutto di Parma e salumi, derivati del pomodoro, cereali e farine, foraggi, zangolato, siero e uve. Dall'ottobre 2023.",
+  "notes": [
+    "I foraggi sono quotati per annata: ogni annata è una voce, e per qualche mese ce ne sono due insieme.",
+    "Dal luglio 2026 il prosciutto di Parma è quotato con 14 mesi di stagionatura invece di 12: sono voci nuove.",
+    "Ricostruzione automatica dei CSV della Camera di commercio: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

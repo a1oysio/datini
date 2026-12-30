@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Piacenza",
+  "place": "Piacenza",
+  "lat": 45.0526,
+  "lon": 9.693,
+  "label": "left down",
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio dell'Emilia",
+  "source_url": "https://prezzi.emilia.camcom.it/ingrosso/piacenza/",
+  "license": "Listini pubblici della Camera di commercio dell'Emilia, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati a Piacenza dalla Camera di commercio dell'Emilia: cereali e cascami, Grana Padano, burro e siero, foraggi, bestiame, aglio, cipolle e altri ortaggi, farine, pioppi, vini e uve dei Colli Piacentini. Dal luglio 2024.",
+  "notes": [
+    "Il bestiame è in listino ma non ha più quotazioni dal 13 marzo 2025.",
+    "Vini in bottiglia e raccolti passano da un'annata all'altra nella stessa serie.",
+    "Ricostruzione automatica dei CSV della Camera di commercio: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

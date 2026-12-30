@@ -41,6 +41,9 @@ li mantiene aggiornati.
 | Borse Merci di Pavia | Camera di Commercio di Cremona - Mantova - Pavia, listini CSV | 2008 | risoni e risi (Mortara), cereali, foraggi, bestiame e cipolle (Voghera), vini (Broni), uve, pioppi | [`dataset/pavia/`](dataset/pavia/README.md) |
 | Borsa Merci di Mantova | Camera di Commercio di Cremona - Mantova - Pavia, pagine HTML | 2001 | cereali, foraggi, bovini, Grana Padano, Parmigiano Reggiano e burro, risoni, pioppi, uve; fino al 2014-2018 carni suine e suini | [`dataset/mantova/`](dataset/mantova/README.md) |
 | Prezzi all'ingrosso di Cuneo | Camera di commercio di Cuneo, listini CSV | 2010 | bovini piemontesi e altre razze, ovini, carcasse, cereali e foraggi, frutta, nocciole, ortaggi, vini e uve, formaggi, avicoli, miele | [`dataset/cuneo/`](dataset/cuneo/README.md) |
+| Borsa Merci di Parma | Camera di commercio dell'Emilia, listini CSV | 2023 | Parmigiano Reggiano, prosciutto di Parma e salumi, derivati del pomodoro, cereali e farine, foraggi, zangolato, siero, uve | [`dataset/parma/`](dataset/parma/README.md) |
+| Borsa Merci di Piacenza | Camera di commercio dell'Emilia, listini CSV | 2024 | cereali e cascami, Grana Padano, burro, foraggi, bestiame, aglio e cipolle, farine, pioppi, vini e uve dei Colli Piacentini | [`dataset/piacenza/`](dataset/piacenza/README.md) |
+| Borsa Merci di Reggio Emilia | Camera di commercio dell'Emilia, listini CSV | 2024 | Parmigiano Reggiano e zangolato, bovini, foraggi, cereali, riso, farine e cruscami, Lambrusco e mosti, latte | [`dataset/reggio-emilia/`](dataset/reggio-emilia/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -105,7 +108,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `parma`, `piacenza`, `reggio-emilia`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -127,7 +130,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano e CUN, CSV di Pavia e Cuneo, HTML di Mantova)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -180,10 +183,13 @@ dai listini pubblici e di libera consultazione della borsa: chiunque può usarli
 citando la fonte, vedi [`dataset/bologna/README.md`](dataset/bologna/README.md). Lo
 stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
 [`dataset/foggia/README.md`](dataset/foggia/README.md), e di quelle di Cremona - Mantova -
-Pavia e di Cuneo, che non dichiarano una licenza, vedi
+Pavia, di Cuneo e dell'Emilia, che non dichiarano una licenza, vedi
 [`dataset/pavia/README.md`](dataset/pavia/README.md),
-[`dataset/mantova/README.md`](dataset/mantova/README.md) e
-[`dataset/cuneo/README.md`](dataset/cuneo/README.md). I dati di Torino e Treviso
+[`dataset/mantova/README.md`](dataset/mantova/README.md),
+[`dataset/cuneo/README.md`](dataset/cuneo/README.md),
+[`dataset/parma/README.md`](dataset/parma/README.md),
+[`dataset/piacenza/README.md`](dataset/piacenza/README.md) e
+[`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md). I dati di Torino e Treviso
 hanno una licenza più restrittiva, CC BY-NC-ND 3.0 IT: vedi
 [`dataset/torino/README.md`](dataset/torino/README.md) e
 [`dataset/treviso/README.md`](dataset/treviso/README.md). I dati di Milano sono di

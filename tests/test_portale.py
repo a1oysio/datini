@@ -1,5 +1,5 @@
-"""Il portale prezzi delle Camere di commercio: indice, colonne e voci di Pavia e
-Cuneo, su CSV veri in tests/fixtures/.  ``python -m tests.test_portale``.
+"""Il portale prezzi delle Camere di commercio: indice, colonne e voci di Pavia, Cuneo,
+Parma, Piacenza e Reggio Emilia, su CSV veri in tests/fixtures/.  ``python -m tests.test_portale``.
 """
 import tempfile
 from datetime import date
@@ -8,9 +8,12 @@ from pathlib import Path
 from exchanges.cuneo import parser as cuneo
 from exchanges.cuneo.aliases import canonical as cuneo_canonical
 from exchanges.pavia import parser as pavia
+from exchanges.parma import parser as parma
 from exchanges.pavia.aliases import canonical
+from exchanges.piacenza import parser as piacenza
 from exchanges.portale import parser as portale
 from exchanges.portale.fetcher import parse_index
+from exchanges.reggio_emilia import parser as reggio_emilia
 from pipeline import csvstore
 
 ROOT = Path(__file__).parent
@@ -19,7 +22,7 @@ DATASET = ROOT.parent / "dataset"
 
 
 def _read(rel: str, exchange=pavia):
-    slug = exchange.__name__.split(".")[1]
+    slug = exchange.__name__.split(".")[1].replace("_", "-")
     meta, entries = exchange.parse_file(FIXTURES / slug / rel)
     by = {(" > ".join(e.path), e.name): e for e in entries}
     assert len(by) == len(entries), "voci doppie"
@@ -119,9 +122,29 @@ def test_cuneo_names():
         assert cuneo_canonical(*raw) == want, (raw, cuneo_canonical(*raw))
 
 
+def test_emilia():
+    _, by = _read("6/2026-12-23_n3991.csv", parma)
+    path = "Salumi > Prosciutto di Parma con osso alla produzione per partite intere, stagionatura 14 mesi e oltre"
+    assert (path, "Da 9,5 kg e oltre") in by
+    # La valle sta sopra le testate; l'annata e il "?/ettogrado" non restano.
+    _, by = _read("32/2024-09-19_n630.csv", piacenza)
+    e = by["Uve > Val Nure > Uve per vini DOC Colli Piacentini", "Pinot Nero"]
+    assert (e.unit, e.low, e.high) == ("EUR/100kg", 55.0, 65.0)
+    _, by = _read("20/2026-07-02_n3396.csv", piacenza)
+    assert by["Vini > Vini Sfusi", "Vini sfusi in cisterna Rosso"].unit == "EUR/grado-hL"
+    e = by["Vini > Vini DOC Colli Piacentini in cisterna", "Barbera"]
+    assert (e.unit, e.low, e.high) == ("EUR/L", 0.75, 0.8)
+    assert by["Vini > Vini DOC in bottiglia (da l 0,75 vetro compreso, cartone da 12)", "Gutturnio Riserva"].high == 12.0
+    # Le uve, ferme al 2021, non si leggono.
+    _, by = _read("30/2025-06-03_n1770.csv", reggio_emilia)
+    e = by["Vini e mosti > Vini", "Vino Lambrusco Emilia rosso"]
+    assert (e.unit, e.low, e.high) == ("EUR/grado-100kg", 5.1, 5.5)
+    assert not any("Uv" in name for _, name in by)
+
+
 def test_matches_dataset():
-    for exchange in (pavia, cuneo):
-        slug = exchange.__name__.split(".")[1]
+    for exchange in (pavia, cuneo, parma, piacenza, reggio_emilia):
+        slug = exchange.__name__.split(".")[1].replace("_", "-")
         prices = csvstore.read_prices(DATASET / slug / "prices")
         products = csvstore.read_products(DATASET / slug / "products.csv")
         codes = {(p.category_path, p.name): c for c, p in products.items()}

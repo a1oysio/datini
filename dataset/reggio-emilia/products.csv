@@ -1,0 +1,97 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Prezzo a riferimento del latte uso industriale conferito ai caseifici,Latte,EUR/100kg,2024-06-12,2026-09-16,8,8
+2,Vacca prima qualità,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,112
+3,Vacca seconda qualità,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,112
+4,Vacca scarto,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,112
+5,Tori (entro i 24 mesi),"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,17
+6,Vitelli extra (Razze da incroci da carne),"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,0
+7,Vitelli polacchi di 1° qualità,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,0
+8,Vitelli di prima qualità,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,0
+9,Vitelli di seconda qualità,"Bovini e foraggi > Bovini da macello, a peso vivo",EUR/kg,2024-09-10,2026-12-22,112,0
+10,Vacca prima qualità,"Bovini e foraggi > Bovini da macello, a peso morto",EUR/kg,2024-09-10,2026-12-22,112,112
+11,Vacca seconda qualità,"Bovini e foraggi > Bovini da macello, a peso morto",EUR/kg,2024-09-10,2026-12-22,112,112
+12,Vacca scarto,"Bovini e foraggi > Bovini da macello, a peso morto",EUR/kg,2024-09-10,2026-12-22,112,112
+13,Tori (entro i 24 mesi),"Bovini e foraggi > Bovini da macello, a peso morto",EUR/kg,2024-09-10,2026-12-22,112,17
+14,Manzette (scottone) e giovenche,"Bovini e foraggi > Bovini da macello, a peso morto",EUR/kg,2024-09-10,2026-12-22,112,0
+15,Vitelli bleu belga,Bovini e foraggi > Bovini da allevamento e da riproduzione,EUR/kg,2024-09-10,2026-12-22,112,112
+16,Vitelli bleu belga 2° categoria,Bovini e foraggi > Bovini da allevamento e da riproduzione,EUR/kg,2024-09-10,2026-12-22,112,112
+17,Vitelli da latte di 1° qualità - bianchi e neri,Bovini e foraggi > Bovini da allevamento e da riproduzione,EUR/kg,2024-09-10,2026-12-22,112,112
+18,Vitelli da latte di 2° qualità: 43 - 46 kg,Bovini e foraggi > Bovini da allevamento e da riproduzione,EUR/kg,2024-09-10,2026-12-22,112,112
+19,Fieno 1° taglio in cascina in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-09-10,2026-12-22,96,96
+20,Fieno 2° taglio in cascina in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-09-10,2026-12-22,104,104
+21,Fieno 3° taglio in cascina in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-09-10,2026-12-22,106,106
+22,Fieno 4° taglio in campo in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-09-10,2026-10-13,22,19
+23,Paglia in cascina in rotoballe,Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-09-10,2026-12-22,100,100
+24,"Zangolato di creme fresche per la burrificazione della provincia di Reggio Emilia, destinato ad ulteriore lavorazione, raffreddato e conservato a temperatura inferiore a 4°C, materia grassa min. 82%, residuo secco magro max, 2%, acidità max 1% (Prezzo alla produzione)",Zangolato e Parmigiano Reggiano > Altri Latticini,EUR/kg,2024-09-10,2026-12-22,112,112
+25,Siero (franco caseificio),Zangolato e Parmigiano Reggiano > Altri Latticini,EUR/100kg,2024-09-10,2026-12-22,112,112
+26,Produzione minimo 30 mesi e oltre,"Zangolato e Parmigiano Reggiano > Parmigiano Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2024-09-10,2026-12-22,112,112
+27,Produzione minimo 24 mesi e oltre,"Zangolato e Parmigiano Reggiano > Parmigiano Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2024-09-10,2026-12-22,112,112
+28,Produzione minimo 18 mesi e oltre,"Zangolato e Parmigiano Reggiano > Parmigiano Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2024-09-10,2026-12-22,112,112
+29,Produzione minimo 15 mesi e oltre,"Zangolato e Parmigiano Reggiano > Parmigiano Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2024-09-10,2026-12-22,112,112
+30,Lotto/i di produzione minima 12 mesi e oltre (da caseificio produttore),"Zangolato e Parmigiano Reggiano > Parmigiano Reggiano scelto 12%, 0-1 per lotti di partita",EUR/kg,2024-09-10,2026-12-22,112,112
+31,"Frumento tenero nazionale panificabile varietà speciali grani di forza (p.s. 79/80, prot. min. 14%, c.e. 1%)","Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,107
+32,"Frumento tenero nazionale panificabile varietà speciali (p.s. 78/79, prot. min. 12%, c.e. 1%)","Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,107
+33,"Frumento tenero nazionale panificabile fino (p.s. 78, prot. 11 % min, c.e. 1%)","Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,107
+34,"Frumento buono mercantile (p.s. 75/76, c.e. 2%)","Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-03-24,75,70
+35,Frumento mercantile (p.s.73/75 - c.e. 2%),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-03-24,75,37
+36,"Frumento mercantile (p.s. minore di 73, c.e 2%)","Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-03-24,75,31
+37,Mais nazionale ibrido comune (umidità 14% franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,110
+38,Mais verde base 25 di acqua (franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,0
+39,Orzo nazionale (p.s. 62 e oltre franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,104
+40,Orzo nazionale (p.s. 58/60 franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,47
+41,Orzo nazionale (p.s. 55/57 franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,34
+42,Sorgo Nazionale (franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,2
+43,Sorgo Rosato (franco partenza),"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,0
+44,Risone Ribe,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,97
+45,Riso Ribe,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,102
+46,Risone comune,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,98
+47,Riso comune,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,104
+48,Risone Arborio,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,98
+49,Riso Arborio,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,103
+50,Risone Roma Baldo,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,98
+51,Riso Roma Baldo,"Cereali, farine e proteici > Cereali",EUR/t,2024-09-10,2026-12-22,112,103
+52,Farine di frumento - tipo 00,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,75
+53,Farine di frumento - tipo 0,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,75
+54,Semola di grano duro - con caratteristiche di legge,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,75
+55,Semola di grano duro - con caratteristiche superiori al minimo di legge,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,75
+56,Farina integrale di granone (sacco carta),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,0
+57,Crusca e cruschello di grano tenero - rinfusa - autotreno completo,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+58,Crusca e cruschello di grano tenero - rinfusa - per partite frazionate,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+59,Crusca e cruschello di grano tenero - sacco carta - autotreno completo,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+60,Crusca e cruschello di grano tenero - sacco carta - per partite frazionate,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+61,Cruscame di grano tenero cubettato nazionale (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+62,Cruscame cubettato di grano duro (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+63,Farinaccio di grano tenero - rinfusa - autotreno completo,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+64,Farinaccio di grano tenero - rinfusa - per partite frazionate,"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+65,Farinaccio di grano tenero (sacco carta),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,105
+66,Sottoprodotti del riso - Corpetto (rinfusa) (franco riseria),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,107
+67,Sottoprodotti del riso - Mezzagrana (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,107
+68,Sottoprodotti del riso - Grana verde (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,107
+69,Sottoprodotti del riso - Farinaccio (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,107
+70,Sottoprodotti del riso - Pula vergine (rinfusa),"Cereali, farine e proteici > Farine, cruscami e sottoprodotti",EUR/t,2024-09-10,2026-12-22,112,107
+71,"Farine di estrazione di soia tostata - per partite frazionate, rinfusa motrice","Cereali, farine e proteici > Proteici",EUR/t,2024-09-10,2026-12-22,112,10
+72,Farine di estrazione di soia tostata - nazionale rinfusa non OGM,"Cereali, farine e proteici > Proteici",EUR/t,2024-09-10,2026-12-22,112,9
+73,Farine di estrazione di soia tostata estera rinfusa (prot. 44% s.t.q.),"Cereali, farine e proteici > Proteici",EUR/t,2024-09-10,2026-12-22,112,10
+74,Polpa di bietole secche,"Cereali, farine e proteici > Proteici",EUR/t,2024-09-10,2026-12-22,112,97
+75,Colli di Scandiano e Canossa Spergola D.O.C. (dolce),Vini e mosti > Vini,EUR/100kg,2024-09-10,2026-12-15,88,0
+76,Colli di Scandiano e Canossa Spergola D.O.C. (secco),Vini e mosti > Vini,EUR/100kg,2024-09-10,2026-12-15,88,56
+77,Malvasia D.O.C. Colli di Scandiano,Vini e mosti > Vini,EUR/100kg,2024-09-10,2026-12-15,88,0
+78,Vino Lambrusco Emilia rosso,Vini e mosti > Vini,EUR/grado-100kg,2024-09-10,2026-12-15,88,65
+79,Vino Lambrusco Emilia rosato,Vini e mosti > Vini,EUR/grado-100kg,2024-09-10,2026-12-15,88,65
+80,Vino Lambrusco Reggiano D.O.C.,Vini e mosti > Vini,EUR/grado-100kg,2024-09-10,2026-12-15,88,54
+81,Vino Lambrusco bianco Emilia,Vini e mosti > Vini,EUR/grado-100kg,2024-09-10,2026-12-15,88,33
+82,Vino rossissimo,Vini e mosti > Vini,EUR/grado-100kg,2024-09-10,2026-11-03,85,81
+83,Mosto concentrato rossissimo (BE'),Vini e mosti > Mosti,EUR/grado-100kg,2024-09-10,2026-12-15,88,69
+84,Mosto muto di lancellotta (BE'),Vini e mosti > Mosti,EUR/grado-100kg,2024-09-10,2026-12-15,88,69
+85,Mosto muto di Lambrusco,Vini e mosti > Mosti,EUR/grado-100kg,2024-09-10,2026-12-15,88,0
+86,Mosto filtrato dolce di Lancellotta,Vini e mosti > Mosti,EUR/grado-100kg,2024-09-10,2026-12-15,88,62
+87,Fieno 4° taglio in cascina in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2024-10-01,2026-12-22,90,88
+88,Vino da tavola rosso,Vini e mosti > Vini,EUR/grado-100kg,2025-02-11,2026-12-15,67,27
+89,Vino bianco Emilia IGP,Vini e mosti > Vini,EUR/grado-100kg,2025-02-11,2026-12-15,67,27
+90,Vino Lambrusco Emilia frizzantato rosso,Vini e mosti > Vini,EUR/grado-100kg,2025-02-11,2026-12-15,67,44
+91,Vino Lambrusco Emilia frizzantato rosato,Vini e mosti > Vini,EUR/grado-100kg,2025-02-11,2026-12-15,67,44
+92,Fieno 1° taglio in campo in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2025-05-13,2026-07-07,16,16
+93,Fieno 2° taglio in campo in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2025-06-17,2026-07-07,8,8
+94,Paglia in campo in rotoballe,Bovini e foraggi > Foraggi e paglia,EUR/100kg,2025-07-01,2026-08-04,12,11
+95,Fieno 3° taglio in campo in rotoballe (umidità max 20%),Bovini e foraggi > Foraggi e paglia,EUR/100kg,2025-07-22,2026-08-04,6,5
+96,Vino rossissimo (punti colore 35),Vini e mosti > Vini,EUR/grado-100kg,2026-11-17,2026-12-15,3,3
