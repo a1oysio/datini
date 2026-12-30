@@ -1,0 +1,18 @@
+{
+  "exchange_code": "CUN-GD",
+  "exchange_name": "CUN Grano duro",
+  "source_url": "https://www.listinicun.it/pages/Home?cod=11",
+  "license": "Prezzi pubblici della Commissione Unica Nazionale del grano duro (art. 6-bis del D.L. 51/2015): citare la fonte",
+  "generated_at": "2026-12-30T12:41:35+00:00",
+  "last_issue_number": 52,
+  "first_date": "2026-03-30",
+  "last_date": "2026-12-21",
+  "n_products": 16,
+  "n_observations": 576,
+  "n_quoted": 458,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2026": 576
+  }
+}

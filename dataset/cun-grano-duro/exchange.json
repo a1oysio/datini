@@ -1,0 +1,17 @@
+{
+  "name": "CUN Grano duro",
+  "place": "Roma",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "section": "Grano duro (CUN)",
+  "publisher": "Commissione Unica Nazionale del grano duro",
+  "source_url": "https://www.listinicun.it/pages/Home?cod=11",
+  "license": "Prezzi pubblici della Commissione Unica Nazionale del grano duro (art. 6-bis del D.L. 51/2015): citare la fonte",
+  "description": "Prezzi indicativi settimanali del grano duro nazionale formulati dalla Commissione Unica Nazionale, per Nord, Centro, Sud e Isole e per quattro qualità: fino alto proteico, fino proteico, fino e convenzionale. Dal 30 marzo 2026.",
+  "notes": [
+    "Con la partenza della CUN, il 30 marzo 2026, le borse di Bologna e Foggia hanno sospeso la propria rilevazione del grano duro convenzionale. Le serie non sono unite, perché sono rilevazioni diverse.",
+    "Il pallino su Roma è convenzionale: i prezzi sono nazionali, divisi per zona di produzione.",
+    "Prezzi in euro per tonnellata, franco partenza, I.V.A. esclusa. «Non formulato» diventa un campo vuoto.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino pubblicato dalla CUN."
+  ]
+}

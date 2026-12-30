@@ -44,7 +44,8 @@ comparsa, stabile fra una ricostruzione e l'altra.
   prezzi della CUN del grano duro (Sud Italia, quattro qualità). Sono un'altra
   fonte, con altre date, e qui non ci sono. Il grano duro convenzionale (fino,
   buono mercantile, mercantile) la borsa di Foggia l'ha quotato fino al 25 marzo
-  2026; da allora resta solo il biologico.
+  2026; da allora resta solo il biologico. I prezzi della CUN, per tutta Italia, sono in
+  [`dataset/cun-grano-duro/`](../cun-grano-duro/README.md).
 - **Prima del 23 giugno 2021.** La pagina della Camera elenca anche i listini
   dal 2018 al 16 giugno 2021. Erano un altro documento: il listino generale
   della Camera, dieci pagine con vini, olio, bestiame e prodotti petroliferi.

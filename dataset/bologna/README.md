@@ -78,6 +78,9 @@ colonna (`… c.e.1% max; p`): restano troncati, com'erano stampati.
 - **Settimane recuperate.** Dei listini del 22 gennaio 2004, 28 maggio 2009, 18
   dicembre 2014 e 22 ottobre 2015 il PDF non è più scaricabile: i loro prezzi
   vengono dalle colonne "settimana precedente" del listino successivo.
+- **Grano duro.** Quello convenzionale la borsa l'ha quotato fino al 26 marzo 2026: da
+  allora il prezzo lo formula la Commissione Unica Nazionale, in
+  [`dataset/cun-grano-duro/`](../cun-grano-duro/README.md). Resta il biologico.
 - **Cosa manca.** Il 2003 e le settimane fra il 27 novembre e l'11 dicembre 2014.
 
 ## Come si controlla la lettura

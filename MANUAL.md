@@ -520,6 +520,20 @@ python -m pipeline.rebuild --exchange torino
 python -m tests.test_torino
 ```
 
+### CUN del grano duro
+
+Passa anche questa per `pipeline/bologna.py`, via `pipeline/cun.py`. La pagina della
+CUN mostra solo l'ultimo listino, e l'archivio è riservato agli utenti registrati: il
+fetcher, lanciato da solo, ricostruisce lo storico dalle copie della Camera di
+commercio di Bologna. Se l'aggiornamento salta una settimana la recupera la colonna
+"precedente" del listino dopo; se ne salta di più, si rifà il giro qui sotto.
+
+```bash
+python -m exchanges.cun.fetcher --dest data/cun-grano-duro     # ~35 PDF, ~2 minuti
+python -m pipeline.rebuild --exchange cun-grano-duro
+python -m tests.test_cun
+```
+
 ### Un'altra borsa ancora
 
 Perché un'altra borsa arrivi fino ai CSV serve:

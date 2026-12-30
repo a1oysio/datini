@@ -1,0 +1,17 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Fino alto proteico,FRUMENTO DURO > Nord Italia,EUR/t,2026-03-30,2026-12-21,36,32
+2,Fino proteico,FRUMENTO DURO > Nord Italia,EUR/t,2026-03-30,2026-12-21,36,33
+3,Fino,FRUMENTO DURO > Nord Italia,EUR/t,2026-03-30,2026-12-21,36,33
+4,Convenzionale,FRUMENTO DURO > Nord Italia,EUR/t,2026-03-30,2026-12-21,36,33
+5,Fino alto proteico,FRUMENTO DURO > Centro Italia,EUR/t,2026-03-30,2026-12-21,36,30
+6,Fino proteico,FRUMENTO DURO > Centro Italia,EUR/t,2026-03-30,2026-12-21,36,33
+7,Fino,FRUMENTO DURO > Centro Italia,EUR/t,2026-03-30,2026-12-21,36,34
+8,Convenzionale,FRUMENTO DURO > Centro Italia,EUR/t,2026-03-30,2026-12-21,36,34
+9,Fino alto proteico,FRUMENTO DURO > Sud Italia,EUR/t,2026-03-30,2026-12-21,36,32
+10,Fino proteico,FRUMENTO DURO > Sud Italia,EUR/t,2026-03-30,2026-12-21,36,32
+11,Fino,FRUMENTO DURO > Sud Italia,EUR/t,2026-03-30,2026-12-21,36,32
+12,Convenzionale,FRUMENTO DURO > Sud Italia,EUR/t,2026-03-30,2026-12-21,36,32
+13,Fino alto proteico,FRUMENTO DURO > Isole,EUR/t,2026-03-30,2026-12-21,36,0
+14,Fino proteico,FRUMENTO DURO > Isole,EUR/t,2026-03-30,2026-12-21,36,4
+15,Fino,FRUMENTO DURO > Isole,EUR/t,2026-03-30,2026-12-21,36,32
+16,Convenzionale,FRUMENTO DURO > Isole,EUR/t,2026-03-30,2026-12-21,36,32
