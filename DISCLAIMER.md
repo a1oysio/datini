@@ -12,7 +12,8 @@ listini PDF di Bologna sono in
 sono in [`dataset/torino/README.md`](dataset/torino/README.md), quelli della CUN del
 grano duro in [`dataset/cun-grano-duro/README.md`](dataset/cun-grano-duro/README.md),
 quelli di Treviso in [`dataset/treviso/README.md`](dataset/treviso/README.md), quelli di
-Milano in [`dataset/milano/README.md`](dataset/milano/README.md).
+Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavia in
+[`dataset/pavia/README.md`](dataset/pavia/README.md).
 
 ## Cosa il progetto modifica rispetto alla fonte
 

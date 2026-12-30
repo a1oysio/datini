@@ -1,0 +1,17 @@
+{
+  "name": "Borse Merci di Pavia",
+  "place": "Pavia",
+  "lat": 45.1847,
+  "lon": 9.1582,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di Commercio di Cremona - Mantova - Pavia",
+  "source_url": "https://www.paviaprezzi.it/ingrosso/",
+  "license": "Listini pubblici della Camera di Commercio di Cremona - Mantova - Pavia, citare la fonte",
+  "description": "Prezzi all'ingrosso delle sale della provincia di Pavia: risoni e risi a Mortara, cereali e foraggi a Pavia e Voghera, bestiame e cipolle a Voghera, vini a Broni, pioppi e uve dell'Oltrepò. Dal dicembre 2008.",
+  "notes": [
+    "Il percorso di ogni voce comincia dalla piazza: lo stesso prodotto quotato a Mortara e a Voghera è due voci diverse.",
+    "Dall'ottobre 2025 i cereali di Pavia e Voghera escono in un solo listino, «Pavia-Voghera»: le serie delle due piazze si fermano lì.",
+    "Peso specifico, proteine e resa del riso, che cambiano quasi a ogni raccolto, non sono riportati: la serie continua.",
+    "Ricostruzione automatica dei CSV della Camera di Commercio: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

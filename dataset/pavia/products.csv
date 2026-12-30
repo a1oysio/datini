@@ -1,0 +1,448 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Farinaccio,Pavia > Cascami di frumento tenero,EUR/t,2008-12-24,2009-03-25,13,9
+2,Tritello,Pavia > Cascami di frumento tenero,EUR/t,2008-12-24,2009-03-25,13,9
+3,Crusca e Cruschello,Pavia > Cascami di frumento tenero,EUR/t,2008-12-24,2009-03-25,13,9
+4,Farinaccio,Pavia > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-24,2009-03-25,13,9
+5,Tritello,Pavia > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-24,2009-03-25,13,9
+6,Crusca e Cruschello,Pavia > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-24,2009-03-25,13,9
+7,Frumento di forza,Pavia > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-24,2025-10-15,691,618
+8,Panificabile Superiore,Pavia > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-24,2025-10-15,691,620
+9,Panificabile,Pavia > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-24,2025-10-15,691,630
+10,Biscottiero,Pavia > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-24,2025-10-15,691,624
+11,Altri usi,Pavia > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-24,2025-10-15,691,498
+12,Nazionale ibrido (umid. base 14%),Pavia > Granoturco,EUR/t,2008-12-24,2025-10-15,691,675
+13,Nazionale ibrido (umid. base 30%),Pavia > Granoturco,EUR/t,2008-12-24,2025-10-15,691,111
+14,Tipo Leggero,Pavia > Orzo,EUR/t,2008-12-24,2025-10-15,691,314
+15,Tipo Pesante,Pavia > Orzo,EUR/t,2008-12-24,2025-10-15,691,486
+16,Semi di soia nazionali,Pavia > Semi di soia nazionali,EUR/t,2008-12-24,2025-10-15,691,584
+17,Carnaroli,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,611
+18,Arborio e similari,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,597
+19,Roma e similari,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,586
+20,Baldo e similari,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,558
+21,Sant'Andrea e similari,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,575
+22,Ariete - Loto e similari,Pavia > Risone,EUR/t,2008-12-24,2014-02-26,232,201
+23,Vialone Nano e similari,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,584
+24,Padano - Argo,Pavia > Risone,EUR/t,2008-12-24,2024-10-30,653,301
+25,Lido - Flipper - similari,Pavia > Risone,EUR/t,2008-12-24,2024-10-30,653,521
+26,Selenio,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,573
+27,Centauro [Originario],Pavia > Risone,EUR/t,2008-12-24,2024-10-30,653,544
+28,Lungo B,Pavia > Risone,EUR/t,2008-12-24,2025-10-15,691,600
+29,Carnaroli,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+30,Arborio,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+31,Roma,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+32,Baldo,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+33,S. Andrea,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+34,Ribe,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+35,Lungo B,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+36,Vialone Nano,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+37,Padano - Argo,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,465
+38,Lido - similari,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+39,Originario o Tondo,Pavia > Riso: non parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+40,Baldo,Pavia > Riso: Parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+41,Ribe,Pavia > Riso: Parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+42,Lungo B,Pavia > Riso: Parboiled,EUR/t,2008-12-24,2024-10-30,653,612
+43,Risetto,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2019-10-30,470,467
+44,Corpettone,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+45,Corpetto,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+46,Mezzagrana,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+47,Risina,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2019-10-30,470,467
+48,Grana Verde,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+49,Farinaccio,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+50,"Pula vergine (max.1,7% silice)",Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+51,"Pula (max.2,50% silice)",Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+52,Gemma,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2009-03-25,13,11
+53,Lolla di Parboiled,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+54,Lolla,Pavia > Sottoprodotti del riso,EUR/t,2008-12-24,2024-10-30,653,617
+55,Fieno maggengo,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,616
+56,Fieno agostano,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,556
+57,Fieno terzuolo,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,518
+58,Fieno di erba medica,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,640
+59,Paglia pressata,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,654
+60,Paglia di riso,Pavia > Fieni e paglia in balloni,EUR/t,2008-12-24,2025-10-15,691,303
+61,Farinaccio,Mortara > Cascami di frumento tenero,EUR/t,2008-12-26,2009-03-20,12,10
+62,Tritello,Mortara > Cascami di frumento tenero,EUR/t,2008-12-26,2009-03-20,12,10
+63,Crusca e Cruschello,Mortara > Cascami di frumento tenero,EUR/t,2008-12-26,2009-03-20,12,10
+64,Farinaccio,Mortara > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2009-03-20,12,10
+65,Tritello,Mortara > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2009-03-20,12,10
+66,Crusca e Cruschello,Mortara > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2009-03-20,12,10
+67,Frumento di forza,Mortara > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-26,2026-12-18,721,229
+68,Panificabile superiore,Mortara > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-26,2026-12-18,721,216
+69,Panificabile,Mortara > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-26,2026-12-18,721,304
+70,Biscottiero,Mortara > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-26,2026-12-18,721,375
+71,Altri Usi,Mortara > Frumenti nazionali teneri B.M.A.,EUR/t,2008-12-26,2026-12-18,721,364
+72,Nazionale ibrido (umidità base 14%),Mortara > Granoturco,EUR/t,2008-12-26,2026-12-18,721,688
+73,Nazionale ibrido (umidità base 30%),Mortara > Granoturco,EUR/t,2008-12-26,2023-09-15,594,44
+74,Tipo leggero,Mortara > Orzo,EUR/t,2008-12-26,2026-12-18,721,221
+75,Tipo pesante,Mortara > Orzo,EUR/t,2008-12-26,2026-12-18,721,327
+76,Semi di soia nazionali,Mortara > Semi di Soia Nazionali,EUR/t,2008-12-26,2026-12-18,721,543
+77,Balilla,Mortara > Risone,EUR/t,2008-12-26,2016-10-07,344,292
+78,Selenio,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,606
+79,Flipper-Alpe-Lido,Mortara > Risone,EUR/t,2008-12-26,2016-10-07,344,275
+80,Padano-Argo,Mortara > Risone,EUR/t,2008-12-26,2015-10-09,300,132
+81,Vialone Nano e similari,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,614
+82,Sant'Andrea e similari,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,628
+83,Loto,Mortara > Risone,EUR/t,2008-12-26,2023-11-10,601,391
+84,Ariete e similari,Mortara > Risone,EUR/t,2008-12-26,2014-02-28,234,205
+85,Lungo B,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,644
+86,Altre Indica,Mortara > Risone,EUR/t,2008-12-26,2019-01-25,437,397
+87,Arborio e similari,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,632
+88,Baldo e similari,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,589
+89,Roma e similari,Mortara > Risone,EUR/t,2008-12-26,2025-11-07,673,554
+90,Carnaroli,Mortara > Risone,EUR/t,2008-12-26,2026-12-18,721,637
+91,Carnaroli,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+92,Arborio,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+93,Roma,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+94,Baldo,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+95,S. Andrea,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+96,Ribe,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+97,Lungo B,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+98,Vialone Nano,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,515
+99,Padano-Argo,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2015-10-09,300,252
+100,Lido-similari,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,355
+101,Originario o Tondo,Mortara > Riso: non parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+102,Baldo,Mortara > Riso: Parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+103,Ribe,Mortara > Riso: Parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+104,Lungo B,Mortara > Riso: Parboiled,EUR/t,2008-12-26,2024-09-27,630,516
+105,Risetto,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+106,Corpettone,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+107,Corpetto,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+108,Mezzagrana,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+109,Risina,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+110,Grana Verde,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+111,Farinaccio,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+112,"Pula Vergine (max. 1,7% di silice)",Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+113,"Pula (max. 2,50% di silice)",Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,719
+114,Gemma,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2009-03-27,13,12
+115,Lolla di Parboiled,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,366
+116,Lolla,Mortara > Sottoprodotti del riso,EUR/t,2008-12-26,2026-12-18,721,673
+117,Varietà di forza,Voghera > Grano tenero,EUR/t,2008-12-26,2025-10-10,659,578
+118,Panificabile Superiore,Voghera > Grano tenero,EUR/t,2008-12-26,2025-10-10,659,591
+119,Panificabile,Voghera > Grano tenero,EUR/t,2008-12-26,2025-10-10,659,598
+120,Biscottiero,Voghera > Grano tenero,EUR/t,2008-12-26,2025-10-10,659,542
+121,Fino,Voghera > Grano duro,EUR/t,2008-12-26,2025-10-10,659,569
+122,Mercantile,Voghera > Grano duro,EUR/t,2008-12-26,2025-10-10,659,446
+123,Nazionale tenero e duro,Voghera > Frumenti altri usi,EUR/t,2008-12-26,2010-06-18,68,25
+124,Nazionale ibrido (umid. base 14% - spezz. 4%),Voghera > Granoturco,EUR/t,2008-12-26,2016-11-11,337,335
+125,Tipo leggero,Voghera > Orzo per uso zootecnico,EUR/t,2008-12-26,2025-10-10,659,375
+126,Tipo pesante,Voghera > Orzo per uso zootecnico,EUR/t,2008-12-26,2025-10-10,659,532
+127,Soia in granella,Voghera > Soia in granella,EUR/t,2008-12-26,2025-10-10,659,426
+128,Pisello Proteico,Voghera > Pisello Proteico,EUR/t,2008-12-26,2025-10-10,659,168
+129,Tipo 00 W 380-430,Voghera > Farine per panificazione ad alto ten. di glutine,EUR/t,2008-12-26,2019-01-25,421,419
+130,Tipo 00 W 280-330,Voghera > Farine per panificazione ad alto ten. di glutine,EUR/t,2008-12-26,2019-01-25,421,419
+131,Tipo 00 W 180-200,Voghera > Farine per panificazione ad alto ten. di glutine,EUR/t,2008-12-26,2019-01-25,421,418
+132,Farinaccio,Voghera > Cascami di frumento tenero,EUR/t,2008-12-26,2019-01-25,421,419
+133,Tritello,Voghera > Cascami di frumento tenero,EUR/t,2008-12-26,2019-01-25,421,419
+134,Crusca e cruschello,Voghera > Cascami di frumento tenero,EUR/t,2008-12-26,2019-01-25,421,419
+135,Germe di grano,Voghera > Cascami di frumento tenero,EUR/t,2008-12-26,2019-01-25,421,288
+136,Farinaccio,Voghera > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2016-11-11,337,304
+137,Tritello,Voghera > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2016-11-11,337,304
+138,Crusca e cruschello,Voghera > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2016-11-11,337,304
+139,Germe di grano,Voghera > Cascami di frumento tenero (in sacchi carta),EUR/t,2008-12-26,2016-11-11,337,287
+140,Fieno maggengo di erba medica,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,606
+141,Fieno agostano di erba medica,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,546
+142,Fieno terzuolo di erba medica,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,493
+143,Loietto,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,490
+144,Paglia pressata in balle quadrate,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,566
+145,Paglia pressata in rotoballe,Voghera > Foraggi e paglia,EUR/t,2008-12-26,2025-10-10,659,566
+146,Cipolla dorata,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,270
+147,Cipolla dorata frigo conservata,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,157
+148,Cipolla bianca,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,63
+149,Cipolla bianca frigo conservata,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,228
+150,Cipolla rossa,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,213
+151,Cipolla rossa frigo conservata,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,203
+152,Patata sfusa,Voghera > Ortaggi,EUR/kg,2008-12-26,2025-10-10,659,103
+153,Femmine da kg140 a kg200,Voghera > Bestiame > Piemontesi da ristallo,EUR/kg,2008-12-26,2025-10-10,637,636
+154,Maschi da kg160 a kg220,Voghera > Bestiame > Piemontesi da ristallo,EUR/kg,2008-12-26,2025-10-10,637,636
+155,Fassone femmina da kg350 a kg430,Voghera > Bestiame > Piemontesi da macello,EUR/kg,2008-12-26,2025-10-10,637,636
+156,Fassone maschio da kg500 a kg600,Voghera > Bestiame > Piemontesi da macello,EUR/kg,2008-12-26,2025-10-10,637,636
+157,Da Kg200 a Kg250,Voghera > Bestiame > Garonesi,EUR/kg,2008-12-26,2025-10-10,637,628
+158,Da Kg250 a Kg300,Voghera > Bestiame > Garonesi,EUR/kg,2008-12-26,2025-10-10,637,628
+159,Da Kg300 a Kg350,Voghera > Bestiame > Garonesi,EUR/kg,2008-12-26,2025-10-10,637,628
+160,Da macello finiti,Voghera > Bestiame > Garonesi,EUR/kg,2008-12-26,2025-10-10,637,636
+161,Da Kg200 a Kg250,Voghera > Bestiame > Limousine,EUR/kg,2008-12-26,2025-10-10,637,433
+162,Da Kg250 a Kg300,Voghera > Bestiame > Limousine,EUR/kg,2008-12-26,2025-10-10,637,635
+163,Da Kg300 a Kg350,Voghera > Bestiame > Limousine,EUR/kg,2008-12-26,2025-10-10,637,636
+164,Da macello finiti,Voghera > Bestiame > Limousine,EUR/kg,2008-12-26,2025-10-10,637,636
+165,Da Kg200 a Kg250,Voghera > Bestiame > Charolaise,EUR/kg,2008-12-26,2025-10-10,637,421
+166,Da Kg250 a Kg300,Voghera > Bestiame > Charolaise,EUR/kg,2008-12-26,2025-10-10,637,623
+167,Da Kg300 a Kg350,Voghera > Bestiame > Charolaise,EUR/kg,2008-12-26,2025-10-10,637,628
+168,Da macello finiti,Voghera > Bestiame > Charolaise,EUR/kg,2008-12-26,2025-10-10,637,636
+169,Da Kg200 a Kg250,Voghera > Bestiame > Incroci di 1° qualità,EUR/kg,2008-12-26,2025-10-10,637,634
+170,Da Kg250 a Kg300,Voghera > Bestiame > Incroci di 1° qualità,EUR/kg,2008-12-26,2025-10-10,637,636
+171,Da Kg300 a Kg350,Voghera > Bestiame > Incroci di 1° qualità,EUR/kg,2008-12-26,2025-10-10,637,636
+172,Da macello finiti,Voghera > Bestiame > Incroci di 1° qualità,EUR/kg,2008-12-26,2025-10-10,637,636
+173,Vitelli da macello 1° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+174,Vitelli da macello 2° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+175,Vitelli immaturi (gg.8-10) 1° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+176,Vitelli immaturi (gg.8-10) 2° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,36
+177,Vitelloni razza Frisona 1° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+178,Vitelloni razza Frisona 2° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+179,Vitelloni Incrocio 1° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+180,Vitelloni Incrocio 2° qualità (peso vivo),Pavia > Bestiame > Vitelli e vitelloni,EUR/kg,2008-12-27,2010-11-20,43,42
+181,Vacche da scarto 1* classe super (>850 kg),Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+182,Vacche da scarto 1° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+183,Vacche da scarto 2° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+184,Vacche da scarto 3° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+185,Giovenche da macello 1° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+186,Giovenche da macello 2° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2010-11-20,43,42
+187,Giovenche da macello 3° classe,Pavia > Bestiame > Vacche e giovenche,EUR/kg,2008-12-27,2009-09-19,17,0
+188,Riesling O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,134
+189,Pinot Nero vinificato in rosso O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,134
+190,Pinot Nero vinificato in bianco O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,135
+191,Pinot Grigio O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2016-12-16,68,67
+192,Cortese O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2014-03-07,43,0
+193,Moscato O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,127
+194,Malvasia O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2016-12-16,68,24
+195,Chardonnay O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,113
+196,Barbera O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,135
+197,Bonarda O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2026-12-04,135,135
+198,Rosso O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2015-01-16,51,3
+199,Buttafuoco O.P.-Sangue di Giuda O.P.,Broni > Vini D.O.C.,EUR/L,2009-01-16,2011-10-07,21,3
+200,Rosso da tavola I.G.T. (gradi 11-12),Broni > Vini da tavola,EUR/L,2009-01-16,2019-12-13,96,60
+201,"Rosso da tavola comune (gradi 10,5-11,5)",Broni > Vini da tavola,EUR/L,2009-01-16,2019-12-13,96,65
+202,Riesling D.O.C. O.P.,Broni > Vini in damigiane,EUR/L,2009-01-16,2026-12-04,135,135
+203,Pinot D.O.C. O.P.,Broni > Vini in damigiane,EUR/L,2009-01-16,2026-12-04,135,135
+204,Barbera D.O.C. O.P.,Broni > Vini in damigiane,EUR/L,2009-01-16,2026-12-04,135,135
+205,Croatina I.G.T.,Broni > Vini in damigiane,EUR/L,2009-01-16,2026-12-04,135,135
+206,Riesling O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+207,Pinot in bianco vivace O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+208,Cortese O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,121
+209,Moscato vivace O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+210,Malvasia O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,125
+211,Chardonnay O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+212,Barbera O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+213,Bonarda O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+214,Rosso O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,94
+215,Buttafuoco O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+216,Sangue di Giuda O.P.,Broni > Vini in bottiglie,EUR/pz,2009-01-16,2026-12-04,135,135
+217,1 anno in vivaio,Pavia > Pioppi > Pioppelle,EUR/pz,2009-01-24,2026-11-25,167,107
+218,"2 anni in vivaio (diam.cm.3,5-4,5 circ.cm.11-14 a m.1 di altezza)",Pavia > Pioppi > Pioppelle,EUR/pz,2009-01-24,2026-11-25,167,107
+219,"2 anni in vivaio (diam.cm.4,5-5,5 circ.cm.14-17 a m.1 di altezza)",Pavia > Pioppi > Pioppelle,EUR/pz,2009-01-24,2026-11-25,167,107
+220,"2 anni in vivaio (diam.oltre cm.5,5 circ.oltre cm.17 a m.1 di altezza)",Pavia > Pioppi > Pioppelle,EUR/pz,2009-01-24,2026-11-25,167,106
+221,Di bosco,Pavia > Pioppi > Piante in piedi,EUR/100kg,2009-01-24,2026-11-25,167,167
+222,Di ripa,Pavia > Pioppi > Piante in piedi,EUR/100kg,2009-01-24,2026-11-25,167,167
+223,Impianto arboreo da biomassa,Pavia > Pioppi > Piante in piedi,EUR/100kg,2009-01-24,2026-11-25,167,167
+224,Per trancia (collaudo),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2014-02-26,49,48
+225,Per trancia (taglio da cm.21)(Con varietà I. 214),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,167
+226,Per segheria pianta intera (fino a diametro cm.20),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,167
+227,Per segheria sotto trancia (da cm.20 a cm.15),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,165
+228,Per cartiera (da cm.20 a cm.9),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,167
+229,Per sfibramento tronchetti (diam.min.cm.10),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,107
+230,Per sfibramento misto tronchetti e cimali,Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,107
+231,Per sfibramento cimali (sino a cm.3),Pavia > Pioppi > Tronchi,EUR/100kg,2009-01-24,2026-11-25,167,166
+232,Cortese D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,11
+233,Moscato D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,14
+234,Riesling Renano D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,0
+235,Riesling Italico D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,1
+236,Pinot grigio D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,14
+237,Pinot nero D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,14
+238,Pinot nero D.O.C. (raccolta a cassetta),Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,11
+239,Chardonnay D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,14
+240,Sauvignon D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,10
+241,Barbera D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,14
+242,Bonarda D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,14
+243,Cabernet Sauvignon D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,12
+244,Pinot nero D.O.C. vinificaz. Rosso,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,14
+245,Rosso O.P. D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,13
+246,Sangue di Giuda e Buttafuoco D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,4
+247,Mezza fina ad indicazione geografica (Barbera),Uve > Broni - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,14
+248,Cortese D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+249,Moscato D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+250,Riesling Italico D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,1
+251,Pinot grigio D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+252,Riesling Renano D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,0
+253,Pinot nero D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+254,Pinot nero D.O.C. (raccolta a cassetta),Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+255,Chardonnay D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+256,Sauvignon D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2009-11-26,2012-11-15,4,3
+257,Barbera D.O.C.,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,3
+258,Bonarda D.O.C.,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,3
+259,Cabernet Sauvignon D.O.C.,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,3
+260,Pinot nero D.O.C. vinificaz. Rosso,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,3
+261,Rosso O.P. D.O.C.,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,0
+262,Sangue di Giuda e Buttafuoco D.O.C.,Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,0
+263,Mezza fina ad indicazione geografica (Barbera),Uve > Casteggio - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,3
+264,Cortese D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,1
+265,Riesling Italico D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,1
+266,Moscato D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,10
+267,Pinot grigio D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,10
+268,Pinot nero D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,10
+269,Riesling Renano D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2009-11-26,1,0
+270,Pinot nero D.O.C. (raccolta a cassetta),Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,4
+271,Chardonnay D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,10
+272,Sauvignon D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2009-11-26,2018-11-15,15,1
+273,Barbera D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,10
+274,Bonarda D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,10
+275,Cabernet Sauvignon D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,1
+276,Pinot nero D.O.C. vinificaz. Rosso,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,10
+277,Rosso O.P. D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,8
+278,Sangue di Giuda e Buttafuoco D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2012-11-15,4,4
+279,Mezza fina ad indicazione geografica (Barbera),Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2009-11-26,2018-11-15,15,9
+280,Augusto,Mortara > Risone,EUR/t,2009-12-04,2023-11-10,557,356
+281,Frumento,Mortara > Agricoltura Biologica,EUR/t,2010-06-25,2026-12-18,650,264
+282,Mais,Mortara > Agricoltura Biologica,EUR/t,2010-06-25,2026-12-18,650,378
+283,Soia,Mortara > Agricoltura Biologica,EUR/t,2010-06-25,2026-12-18,650,331
+284,Ribe,Mortara > Agricoltura Biologica: Risone,EUR/t,2010-06-25,2026-12-18,650,300
+285,Lungo B,Mortara > Agricoltura Biologica: Risone,EUR/t,2010-06-25,2026-12-18,650,318
+286,Tondo,Mortara > Agricoltura Biologica: Risone,EUR/t,2010-06-25,2026-12-18,650,360
+287,Nazionale tenero,Voghera > Frumenti altri usi,EUR/t,2010-06-25,2013-03-22,125,17
+288,Pinot Nero D.O.C.G.,Uve > Broni - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,13
+289,Pinot Grigio I.G.T.,Uve > Broni - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,13
+290,Pinot Nero I.G.T.,Uve > Broni - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,13
+291,Riesling D.O.C.,Uve > Broni - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,13
+292,Pinot Nero D.O.C.G.,Uve > Casteggio - Uva Bianca,EUR/100kg,2010-12-09,2012-11-15,3,2
+293,Pinot Grigio I.G.T.,Uve > Casteggio - Uva Bianca,EUR/100kg,2010-12-09,2012-11-15,3,2
+294,Pinot Nero I.G.T.,Uve > Casteggio - Uva Bianca,EUR/100kg,2010-12-09,2012-11-15,3,2
+295,Riesling D.O.C.,Uve > Casteggio - Uva Bianca,EUR/100kg,2010-12-09,2012-11-15,3,2
+296,Pinot Nero D.O.C.G.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,9
+297,Pinot Grigio I.G.T.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,9
+298,Pinot Nero I.G.T.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,9
+299,Riesling D.O.C.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2010-12-09,2018-11-15,14,9
+300,Buttafuoco O.P.,Broni > Vini D.O.C.,EUR/L,2011-11-11,2015-01-16,30,0
+301,Sangue di Giuda,Broni > Vini D.O.C.,EUR/L,2011-11-11,2026-12-04,114,104
+302,Sorgo per uso zootecnico,Voghera > Sorgo Nazionale,EUR/t,2013-03-29,2025-10-10,466,353
+303,Moscato I.G.T.,Broni > Vini D.O.C.,EUR/L,2013-04-12,2026-12-04,100,98
+304,Fieno maggengo di erba medica di seconda scelta,Voghera > Foraggi e paglia,EUR/t,2013-07-19,2025-10-10,451,237
+305,Sangue di Giuda D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2013-07-24,2018-11-15,11,10
+306,Buttafuoco D.O.C.,Uve > Broni - Uva Nera,EUR/100kg,2013-07-24,2018-11-15,11,10
+307,Sangue di Giuda D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2013-07-24,2018-11-15,11,6
+308,Buttafuoco D.O.C.,Uve > S. Maria della Versa - Uva Nera,EUR/100kg,2013-07-24,2018-11-15,11,6
+309,O.P. metodo classico DOCG,Broni > Vini in bottiglie,EUR/pz,2013-11-15,2026-12-04,96,96
+310,Dardo-Luna CL e similari,Pavia > Risone,EUR/t,2014-03-05,2024-10-30,421,366
+311,Loto e Nembo,Pavia > Risone,EUR/t,2014-03-05,2024-10-30,421,325
+312,Augusto,Pavia > Risone,EUR/t,2014-03-05,2023-12-13,386,280
+313,Dardo-Luna CL e similari,Mortara > Risone,EUR/t,2014-03-07,2024-09-27,396,343
+314,Altri usi,Voghera > Grano tenero,EUR/t,2014-09-05,2025-10-10,405,258
+315,Pinot Nero Vinificato in bianco O.P. spumante (Metodo Martinotti),Broni > Vini in bottiglie,EUR/pz,2015-02-27,2026-12-04,84,84
+316,Pinot Nero Vinificato in rosa O.P. spumante (Metodo Martinotti),Broni > Vini in bottiglie,EUR/pz,2015-02-27,2026-12-04,84,84
+317,Moscato I.G.T.,Uve > Broni - Uva Bianca,EUR/100kg,2015-07-30,2018-11-15,7,5
+318,Moscato I.G.T.,Uve > S. Maria della Versa - Uva Bianca,EUR/100kg,2015-07-30,2018-11-15,7,4
+319,Nazionale Zootecnico (AFL. B1 inf. 5ppb e DON inf. 4000ppb),Pavia > Granoturco,EUR/t,2015-09-30,2025-10-15,391,391
+320,Nazionale Zootecnico (AFL. B1 inf. 5ppb e DON inf. 4000ppb),Mortara > Granoturco,EUR/t,2015-10-09,2026-12-18,422,254
+321,Oltrepò Pavese Metodo classico DOCG Cruasé,Broni > Vini in bottiglie,EUR/pz,2015-10-30,2026-12-04,77,77
+322,Araldo PV e similari,Mortara > Risone,EUR/t,2016-10-14,2026-12-18,377,329
+323,Centauro,Mortara > Risone,EUR/t,2016-10-14,2024-09-27,286,234
+324,"Nazionale zoot. qualità con caratteristiche (Milano) - aflatossina B1 inferiore a 0,005 ppm (5ppb) e DON inferiore a 4 ppm (4.000 ppb)",Voghera > Granoturco,EUR/t,2016-11-18,2025-10-10,322,312
+325,"Nazionale ibrido (umid. base 14% - spezz. 4%) - aflatossina B1 inferiore a 0,020 ppm (20ppb) e DON inferiore a 4 ppm (4.000 ppb)",Voghera > Granoturco,EUR/t,2016-11-18,2025-10-10,322,290
+326,Bioenergetico,Voghera > Granoturco,EUR/t,2016-11-18,2025-10-10,322,58
+327,Pinot Grigio I.G.T.,Broni > Vini D.O.C.,EUR/L,2017-01-20,2026-12-04,67,67
+328,Malvasia I.G.T.,Broni > Vini D.O.C.,EUR/L,2017-01-20,2026-12-04,67,43
+329,Pinot nero vinificato in rosso O.P.,Broni > Vini in bottiglie,EUR/pz,2017-02-03,2026-12-04,66,66
+330,Pinot nero vinificato rosato O.P.,Broni > Vini in bottiglie,EUR/pz,2017-02-03,2026-12-04,66,66
+331,Similari del Carnaroli,Pavia > Risone,EUR/t,2017-03-01,2025-10-15,330,298
+332,Riesling O.P. spumante (metodo Martinotti),Broni > Vini in bottiglie,EUR/pz,2017-06-01,2026-12-04,54,54
+333,Frumento tenero bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,197
+334,Frumento duro bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,191
+335,Mais bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,209
+336,Orzo bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,186
+337,Semi di soia bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,152
+338,Sorgo bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,86
+339,Cece ad uso alimentare bio,Voghera > Prodotti Biologici,EUR/t,2019-02-08,2025-10-10,238,37
+340,Cortese D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+341,Moscato D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+342,Pinot grigio D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+343,Pinot nero D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+344,Pinot nero D.O.C. (raccolta a cassetta),Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+345,Pinot Nero D.O.C.G.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+346,Pinot Grigio I.G.T.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+347,Pinot Nero I.G.T.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+348,Riesling D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2025-11-20,10,10
+349,Chardonnay D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+350,Sauvignon D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,9
+351,Moscato I.G.T.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2019-07-25,2026-11-05,12,12
+352,Barbera D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+353,Bonarda D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+354,Cabernet Sauvignon D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+355,Pinot nero D.O.C. vinificaz. Rosso,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+356,Rosso O.P. D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+357,Sangue di Giuda D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+358,Buttafuoco D.O.C.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+359,Barbera I.G.T.,Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2019-07-25,2026-11-05,12,12
+360,Araldo PV e similari,Pavia > Risone,EUR/t,2019-11-06,2025-10-15,221,186
+361,Caravaggio e Similari,Mortara > Risone,EUR/t,2020-01-17,2026-12-18,251,225
+362,Provincia di Pavia I.G.T. Rosso,Broni > Vini I.G.T. e vini senza D.O.,EUR/L,2020-01-17,2026-12-04,39,38
+363,Vino Rosso senza D.O.,Broni > Vini I.G.T. e vini senza D.O.,EUR/L,2020-01-17,2026-12-04,39,36
+364,Provincia di Pavia I.G.T. Bianco,Broni > Vini I.G.T. e vini senza D.O.,EUR/L,2020-01-17,2026-12-04,39,36
+365,Certificati di 1 anno R2F1,Pavia > Pioppi > Pioppelle,EUR/pz,2020-01-29,2026-11-25,60,42
+366,V.S.Q. Metodo classico Pinot Nero,Broni > Vini in bottiglie,EUR/pz,2020-10-09,2026-12-04,37,36
+367,Favino ad uso zootecnico,Voghera > Favino ad uso zootecnico,EUR/t,2021-09-03,2025-10-10,176,70
+368,Riesling I.G.T.,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2022-07-21,2026-11-05,7,7
+369,Pinot Nero vinificato in bianco I.G.T.,Broni > Vini D.O.C.,EUR/L,2023-02-03,2026-12-04,21,21
+370,Chardonnay D.O.C. (raccolta in cassetta),Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2023-07-25,2026-11-05,5,5
+371,Pinot nero D.O.C. vinificaz. Rosso (raccolta in cassetta),Uve > Uve Mercato Oltrepò Pavese - Uva Nera,EUR/100kg,2023-07-25,2026-11-05,5,5
+372,Nazionale ibrido (umidità base 25%),Mortara > Granoturco,EUR/t,2023-09-22,2026-12-18,127,20
+373,Augusto - CL007,Pavia > Risone,EUR/t,2023-11-15,2024-10-30,35,31
+374,Loto-Leonardo,Mortara > Risone,EUR/t,2023-11-17,2024-09-27,29,21
+375,Buono,Voghera > Grano duro,EUR/t,2024-09-27,2025-10-10,44,39
+376,Centauro Balilla,Mortara > Risone,EUR/t,2024-10-04,2026-12-18,91,74
+377,Omega CL,Mortara > Risone,EUR/t,2024-10-04,2026-12-18,91,75
+378,Crono e similari,Mortara > Risone,EUR/t,2024-10-04,2025-11-07,43,32
+379,Gloria,Mortara > Risone,EUR/t,2024-10-04,2026-12-18,91,81
+380,"CL007, Leonardo e similari",Mortara > Risone,EUR/t,2024-10-04,2025-11-07,43,35
+381,Diva PV,Mortara > Risone,EUR/t,2024-10-04,2025-11-07,43,32
+382,Diva PV e similari,Pavia > Risone,EUR/t,2024-11-06,2025-10-15,38,33
+383,Augusto - CL007 - Leonardo,Pavia > Risone,EUR/t,2024-11-06,2025-10-15,38,33
+384,Sunrose PV - Crono e similari,Pavia > Risone,EUR/t,2024-11-06,2025-10-15,38,33
+385,Centauro - Balilla - Omega,Pavia > Risone,EUR/t,2024-11-06,2025-10-15,38,30
+386,Cippato,Pavia > Pioppi > Tronchi,EUR/100kg,2025-04-30,2026-11-25,15,14
+387,Varietà di forza,Pavia-Voghera > Grano tenero,EUR/t,2025-10-22,2026-12-16,53,52
+388,Panificabile Superiore,Pavia-Voghera > Grano tenero,EUR/t,2025-10-22,2026-12-16,53,52
+389,Panificabile,Pavia-Voghera > Grano tenero,EUR/t,2025-10-22,2026-12-16,53,52
+390,Biscottiero,Pavia-Voghera > Grano tenero,EUR/t,2025-10-22,2026-12-16,53,52
+391,Altri usi,Pavia-Voghera > Grano tenero,EUR/t,2025-10-22,2026-12-16,53,31
+392,Fino,Pavia-Voghera > Grano duro,EUR/t,2025-10-22,2026-12-16,53,20
+393,Buono,Pavia-Voghera > Grano duro,EUR/t,2025-10-22,2026-12-16,53,20
+394,Mercantile,Pavia-Voghera > Grano duro,EUR/t,2025-10-22,2026-12-16,53,20
+395,Sorgo per uso zootecnico,Pavia-Voghera > Sorgo nazionale,EUR/t,2025-10-22,2026-12-16,53,43
+396,Tipo leggero,Pavia-Voghera > Orzo uso zootecnico,EUR/t,2025-10-22,2026-12-16,53,32
+397,Tipo pesante,Pavia-Voghera > Orzo uso zootecnico,EUR/t,2025-10-22,2026-12-16,53,50
+398,Nazionale Zootecnico (AFL. B1 inf. 5ppb e DON inf. 4000ppb),Pavia-Voghera > Granoturco,EUR/t,2025-10-22,2026-12-16,53,53
+399,Nazionale ibrido (umid. base 14%),Pavia-Voghera > Granoturco,EUR/t,2025-10-22,2026-12-16,53,53
+400,Nazionale ibrido (umid. base 30%),Pavia-Voghera > Granoturco,EUR/t,2025-10-22,2026-12-16,53,6
+401,Favino ad uso zootecnico,Pavia-Voghera > Favino ad uso zootecnico,EUR/t,2025-10-22,2026-12-16,53,22
+402,Semi di soia nazionali,Pavia-Voghera > Semi di soia nazionali,EUR/t,2025-10-22,2026-12-16,53,48
+403,Pisello Proteico,Pavia-Voghera > Pisello proteico,EUR/t,2025-10-22,2026-12-16,53,24
+404,Cece,Pavia-Voghera > Cece,EUR/t,2025-10-22,2026-12-16,53,33
+405,Carnaroli,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+406,Similari del Carnaroli,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+407,Arborio e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+408,Roma e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,49
+409,Baldo e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,49
+410,Sant'Andrea e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+411,Kinder PV e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+412,Augusto - CL007 - Leonardo,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+413,Vialone Nano e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+414,Sunrose PV - Crono e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,44
+415,Selenio,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,49
+416,Centauro - Balilla - Omega,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,44
+417,Araldo PV e similari,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,49
+418,Lungo B,Pavia-Voghera > Risone,EUR/t,2025-10-22,2026-12-16,53,50
+419,Fieno maggengo di erba medica,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,49
+420,Fieno maggengo di erba medica di seconda scelta,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,48
+421,Fieno agostano di erba medica,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,45
+422,Fieno terzuolo di erba medica,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,40
+423,Loietto,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,0
+424,Paglia pressata in balle quadrate,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,43
+425,Paglia pressata in rotoballe,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,39
+426,Paglia di riso,Pavia-Voghera > Foraggi e paglia,EUR/t,2025-10-22,2026-12-16,53,10
+427,Cipolla dorata,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,31
+428,Cipolla dorata frigo conservata,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,22
+429,Cipolla bianca,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,5
+430,Cipolla bianca frigo conservata,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,22
+431,Cipolla rossa,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,21
+432,Cipolla rossa frigo conservata,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,22
+433,Patata sfusa,Pavia-Voghera > Ortaggi,EUR/kg,2025-10-22,2026-12-16,53,0
+434,Frumento tenero bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,50
+435,Frumento duro bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,46
+436,Mais bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,44
+437,Orzo bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,50
+438,Semi di soia bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,39
+439,Sorgo bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,40
+440,Cece ad uso alimentare bio,Pavia-Voghera > Prodotti biologici,EUR/t,2025-10-22,2026-12-16,53,32
+441,Sunrose PV,Mortara > Risone,EUR/t,2025-11-14,2026-12-18,48,39
+442,CL007,Mortara > Risone,EUR/t,2025-11-14,2026-12-18,48,41
+443,Kinder PV - Ely PV e similari,Mortara > Risone,EUR/t,2025-11-14,2026-12-18,48,45
+444,"CL145, Roma e similari",Mortara > Risone,EUR/t,2025-11-14,2026-12-18,48,45
+445,Buttafuoco O.P. riserva,Broni > Vini in bottiglie,EUR/pz,2025-12-05,2026-12-04,8,8
+446,Riesling D.O.C. varietà Italico,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2026-07-02,2026-11-05,2,2
+447,Riesling D.O.C. varietà Renano,Uve > Uve Mercato Oltrepò Pavese - Uva Bianca,EUR/100kg,2026-07-02,2026-11-05,2,2

@@ -61,6 +61,16 @@ async function boot() {
     CATALOG.forEach((p) => { p.live = true; });
   }
 
+  // Lo stesso prodotto in due rami (il Carnaroli di Mortara e quello di Pavia): in elenco
+  // si distinguono solo dal ramo.
+  const rami = new Map();
+  const key = (p) => `${p.name}|${p.category}`;
+  CATALOG.forEach((p) => rami.set(key(p), (rami.get(key(p)) || new Set()).add(p.group)));
+  CATALOG.forEach((p) => {
+    p.where = rami.get(key(p)).size > 1 && p.group !== p.category
+      ? `${p.group} · ${p.category}` : p.category || p.group;
+  });
+
   document.title = `${EXCHANGE.name} — SPAI`;
   $('#exchange').hidden = false;
   $('#crumb-place').textContent = EXCHANGE.place;
@@ -267,7 +277,7 @@ function renderList() {
          aria-selected="${current && current.code === p.code}">
       <div class="n">${escapeHtml(p.name)}<span class="badge">${p.unit}</span></div>
       <div class="p">${priceHtml(p)}</div>
-      <div class="m">${escapeHtml(p.category || p.group)} · quotato il ${fmtDate(p.last)}</div>
+      <div class="m">${escapeHtml(p.where)} · quotato il ${fmtDate(p.last)}</div>
     </div>`).join('');
 
   $('#list').querySelectorAll('.item').forEach((el) =>

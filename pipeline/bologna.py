@@ -51,11 +51,14 @@ Prices = dict[tuple[str, str], tuple[Optional[float], Optional[float]]]
 
 @dataclass(frozen=True)
 class Source:
-    """Una borsa a listini PDF: il modulo con nome e licenza, il fetcher (con
-    ``list_bulletins`` e ``fetch``) e il parser (con ``parse_file``)."""
+    """Una borsa a listini senza codici: il modulo con nome e licenza, il fetcher (con
+    ``list_bulletins`` e ``fetch``), il parser (con ``parse_file``), l'estensione dei
+    listini e quanti ricontrollarne a ogni aggiornamento."""
     exchange: ModuleType
     fetcher: ModuleType
     parser: ModuleType
+    suffix: str = ".pdf"
+    recheck: int = RECHECK_ISSUES
 
 
 BOLOGNA = Source(exchange, fetcher, parser)
@@ -156,7 +159,7 @@ def _write(dataset: Path, prices: Prices, book: Codebook, last_issue: Optional[i
 
 
 def rebuild(src: Path, dataset: Path, source: Source = BOLOGNA) -> dict:
-    """Riscrive il dataset da tutti i PDF in ``src``.
+    """Riscrive il dataset da tutti i listini in ``src``.
 
     I codici gia' assegnati in ``products.csv`` restano: una voce non cambia
     numero perche' si e' rifatto il giro, e i link al sito continuano a valere.
@@ -164,7 +167,7 @@ def rebuild(src: Path, dataset: Path, source: Source = BOLOGNA) -> dict:
     book = Codebook(csvstore.read_products(dataset / "products.csv"))
     known = set(book.products)
     prices: Prices = {}
-    stats = merge(sorted(src.glob("*/*.pdf")), prices, book, source)
+    stats = merge(sorted(src.glob(f"*/*{source.suffix}")), prices, book, source)
     # Le voci che il parser non produce piu' -- un nome letto meglio di prima --
     # non devono restare in anagrafica senza una riga di prezzo.
     used = {code for _, code in prices}
@@ -235,7 +238,7 @@ def main_update(args, source: Source = BOLOGNA) -> int:
     import tempfile
     with tempfile.TemporaryDirectory() as tmp:
         stats = update(args.dataset, args.staging or Path(tmp),
-                       RECHECK_ISSUES if args.recheck is None else args.recheck,
+                       source.recheck if args.recheck is None else args.recheck,
                        args.sleep, args.dry_run, source)
     print(
         f"  listini ricontroll.: {stats['rechecked']}\n"
@@ -251,8 +254,8 @@ def main_update(args, source: Source = BOLOGNA) -> int:
 
 
 def main_rebuild(args, source: Source = BOLOGNA) -> int:
-    if not args.src.is_dir() or not any(args.src.glob("*/*.pdf")):
-        print(f"Nessun PDF in {args.src}. Per scaricarli:\n"
+    if not args.src.is_dir() or not any(args.src.glob(f"*/*{source.suffix}")):
+        print(f"Nessun listino {source.suffix} in {args.src}. Per scaricarli:\n"
               f"    python -m {source.fetcher.__name__} --dest {args.src}", file=sys.stderr)
         return 1
     print(f"Ricostruzione di {args.dataset} da {args.src} …")
