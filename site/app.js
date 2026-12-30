@@ -144,12 +144,22 @@ async function bootHome(params) {
   });
 
   $('#home').hidden = false;
-  $('#pins').innerHTML = [...places.values()].map(([x]) => `
-    <a class="pin ${x.label || ''}" href="${placeUrl(x.place)}" style="${pinPosition(x)}">${escapeHtml(x.place)}</a>`).join('');
+  // Il Nord è troppo fitto per i nomi: sulla mappa ha solo puntini, i nomi
+  // stanno nel riquadro ingrandito. Tastiera e lettori di schermo usano quelli.
+  const cities = [...places.values()].map(([x]) => x);
+  const north = cities.filter(inNorth);
+  const pin = (x, box) => `
+    <a class="pin ${x.label || ''}" data-place="${escapeHtml(x.place)}" href="${placeUrl(x.place)}" style="${pinPosition(x, box)}"><span>${escapeHtml(x.place)}</span></a>`;
+  const dot = (x) => `
+    <a class="dot" data-place="${escapeHtml(x.place)}" href="${placeUrl(x.place)}" style="${pinPosition(x, MAP)}" title="${escapeHtml(x.place)}" tabindex="-1" aria-hidden="true"></a>`;
+  $('#pins').innerHTML = `<a class="frame" href="#nord" style="${boxStyle(MAP, NORTH)}" aria-label="Vai al riquadro del Nord"></a>`
+    + north.map(dot).join('') + cities.filter((x) => !inNorth(x)).map((x) => pin(x, MAP)).join('');
+  $('#pins-north').innerHTML = north.map((x) => pin(x, NORTH)).join('');
+  $('#nord img').style = boxStyle(NORTH, MAP);
 
   const show = () => showPlace(places);
-  $('#pins').addEventListener('click', (e) => {
-    const pin = e.target.closest('.pin');
+  $('#home').addEventListener('click', (e) => {
+    const pin = e.target.closest('[data-place]');
     // Ctrl, Maiusc e simili aprono un'altra scheda: ci pensa il browser.
     if (!pin || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
@@ -167,9 +177,18 @@ const placeUrl = (place) => `./?c=${encodeURIComponent(place.toLowerCase())}`;
 
 // I limiti di italia.svg, in gradi: la proiezione è lineare.
 const MAP = { west: 6.2, east: 18.9, north: 47.4, south: 35.2 };
-const pinPosition = ({ lat, lon }) =>
-  `left:${100 * (lon - MAP.west) / (MAP.east - MAP.west)}%;` +
-  `top:${100 * (MAP.north - lat) / (MAP.north - MAP.south)}%`;
+// Il riquadro ingrandito; la proporzione è in style.css (.north).
+const NORTH = { west: 7.3, east: 12.5, north: 46, south: 44.15 };
+const inNorth = ({ lat, lon }) =>
+  lon > NORTH.west && lon < NORTH.east && lat > NORTH.south && lat < NORTH.north;
+const pinPosition = ({ lat, lon }, box) =>
+  `left:${100 * (lon - box.west) / (box.east - box.west)}%;` +
+  `top:${100 * (box.north - lat) / (box.north - box.south)}%`;
+// Dove cade `inner` dentro `outer`, in percentuale; vale anche se è più grande.
+const boxStyle = (outer, inner) =>
+  `${pinPosition({ lat: inner.north, lon: inner.west }, outer)};` +
+  `width:${100 * (inner.east - inner.west) / (outer.east - outer.west)}%;` +
+  `height:${100 * (inner.north - inner.south) / (outer.north - outer.south)}%`;
 
 // Il pannello accanto alla mappa: la borsa in ?c=, o la presentazione.
 function showPlace(places) {
@@ -178,8 +197,8 @@ function showPlace(places) {
   $('#intro').hidden = Boolean(group);
   document.title = group
     ? `${group[0].place} — SPAI` : 'SPAI – Storico dei prezzi agricoli italiani';
-  document.querySelectorAll('.pin').forEach((pin) => {
-    if (group && pin.textContent === group[0].place) pin.setAttribute('aria-current', 'true');
+  document.querySelectorAll('[data-place]').forEach((pin) => {
+    if (group && pin.dataset.place === group[0].place) pin.setAttribute('aria-current', 'true');
     else pin.removeAttribute('aria-current');
   });
   if (!group) return;

@@ -311,6 +311,11 @@ per `section`; `lat` e `lon` dicono dove posarlo. `site/italia.svg` viene da
 Natural Earth (pubblico dominio) in proiezione lineare: se si ridisegna con altri
 limiti va aggiornata anche la costante `MAP` di `app.js`.
 
+Il Nord è troppo fitto per scriverci i nomi: le città dentro i limiti di `NORTH`
+(`app.js`) hanno sulla mappa solo un puntino, e nome e pallino nel riquadro
+ingrandito, che è la stessa `italia.svg` spostata. Se cambiano quei limiti va
+aggiornata la proporzione di `.north` in `style.css`.
+
 Scaricare i 4 MB dell'intero dataset per disegnare un grafico sarebbe
 inaccettabile: da qui la divisione.
 
@@ -651,5 +656,6 @@ Perché un'altra borsa arrivi fino ai CSV serve:
    sito e `pipeline.publish` sono già multi-borsa, il pallino compare da solo
    sulla mappa. Se il nome finisce su un pallino vicino, `"label": "above"`, `"below"` o
    `"left"` lo sposta sopra, sotto o a sinistra; `"up"` e `"down"`, anche insieme a `"left"`,
-   di mezza riga. Servono `place`, `lat`, `lon` e `section`: li controlla
+   di mezza riga. Vale per la mappa e per il riquadro del Nord: va guardato anche a
+   larghezza di telefono, dove i nomi sono più vicini. Servono `place`, `lat`, `lon` e `section`: li controlla
    `python -m tests.test_publish`.
