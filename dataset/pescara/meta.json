@@ -1,0 +1,27 @@
+{
+  "exchange_code": "PE",
+  "exchange_name": "Borsa Merci di Pescara",
+  "source_url": "https://www.chpe.camcom.it/pagina182556_listini-prezzi.html",
+  "license": "Listini della Camera di Commercio Chieti Pescara, che ne riserva l'uso a chi e' autorizzato",
+  "generated_at": "2026-12-30T23:43:25+00:00",
+  "last_issue_number": 34,
+  "first_date": "2017-01-16",
+  "last_date": "2026-12-14",
+  "n_products": 284,
+  "n_observations": 42703,
+  "n_quoted": 29316,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2017": 4340,
+    "2018": 4588,
+    "2019": 3816,
+    "2020": 3584,
+    "2021": 4352,
+    "2022": 4352,
+    "2023": 4318,
+    "2024": 4445,
+    "2025": 4182,
+    "2026": 4726
+  }
+}

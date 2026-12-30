@@ -1,0 +1,16 @@
+{
+  "name": "Borsa Merci di Pescara",
+  "place": "Pescara",
+  "lat": 42.4618,
+  "lon": 14.2161,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio Chieti Pescara",
+  "source_url": "https://www.chpe.camcom.it/pagina182556_listini-prezzi.html",
+  "license": "Riproduzione soggetta ad autorizzazione della Camera di commercio Chieti Pescara",
+  "description": "Prezzi all'ingrosso del mercato di Pescara, quasi ogni settimana: cereali, farine e semole, foraggi, legumi, sementi, oli e olive, vini e uve, bovini, suini e ovini. Dal gennaio 2017.",
+  "notes": [
+    "Molte voci sono nel listino ma non quotate; suini e grano duro rimandano alla Commissione Unica Nazionale.",
+    "Il listino quota un'annata per volta di oli, olive, uve e vini: qui l'annata è tolta dal nome e la serie continua.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino della Camera di commercio."
+  ]
+}

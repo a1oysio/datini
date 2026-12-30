@@ -167,6 +167,11 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange marche
 
+      - name: Scarica i listini nuovi di Pescara
+        id: pescara
+        continue-on-error: true
+        run: python -m pipeline.update --exchange pescara
+
       # Prodotti petroliferi di Verona: stessa regola di Bologna, un guasto qui
       # non ferma le borse ma fa fallire il workflow dopo il commit.
       - name: Scarica le rilevazioni nuove dei petroliferi
@@ -179,7 +184,7 @@ jobs:
       # ritentano solo le fonti fallite, prima di chiamarlo guasto.
       - name: Riprova le fonti fallite
         id: riprova
-        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.roma.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.parma.outcome == 'failure' || steps.piacenza.outcome == 'failure' || steps.reggio.outcome == 'failure' || steps.bari.outcome == 'failure' || steps.perugia.outcome == 'failure' || steps.marche.outcome == 'failure' || steps.energia.outcome == 'failure')
+        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.roma.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.parma.outcome == 'failure' || steps.piacenza.outcome == 'failure' || steps.reggio.outcome == 'failure' || steps.bari.outcome == 'failure' || steps.perugia.outcome == 'failure' || steps.marche.outcome == 'failure' || steps.pescara.outcome == 'failure' || steps.energia.outcome == 'failure')
         continue-on-error: true
         env:
           FALLITE: >-
@@ -201,6 +206,7 @@ jobs:
             ${{ steps.bari.outcome == 'failure' && 'bari' || '' }}
             ${{ steps.perugia.outcome == 'failure' && 'perugia' || '' }}
             ${{ steps.marche.outcome == 'failure' && 'marche' || '' }}
+            ${{ steps.pescara.outcome == 'failure' && 'pescara' || '' }}
             ${{ steps.energia.outcome == 'failure' && 'verona-energia' || '' }}
         run: |
           for minuti in 2 5 10; do
@@ -244,7 +250,7 @@ jobs:
       - name: Fa valere i guasti delle fonti
         if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Roma: ${{ steps.roma.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, Parma: ${{ steps.parma.outcome }}, Piacenza: ${{ steps.piacenza.outcome }}, Reggio Emilia: ${{ steps.reggio.outcome }}, Bari: ${{ steps.bari.outcome }}, Perugia: ${{ steps.perugia.outcome }}, Marche: ${{ steps.marche.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Roma: ${{ steps.roma.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, Parma: ${{ steps.parma.outcome }}, Piacenza: ${{ steps.piacenza.outcome }}, Reggio Emilia: ${{ steps.reggio.outcome }}, Bari: ${{ steps.bari.outcome }}, Perugia: ${{ steps.perugia.outcome }}, Marche: ${{ steps.marche.outcome }}, Pescara: ${{ steps.pescara.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

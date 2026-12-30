@@ -667,6 +667,20 @@ python -m pipeline.rebuild --exchange marche
 python -m tests.test_marche
 ```
 
+### Pescara
+
+Passa per `pipeline/bologna.py`, via `pipeline/pescara.py`. L'aggiornamento legge la pagina
+dell'anno in corso e, a gennaio, anche quella dell'anno prima. Un titolo di gruppo nuovo ferma la
+lettura: si aggiunge a `TITLES`, in `exchanges/pescara/aliases.py`. Le diciture unite sono in
+`_REWRITES`, i nomi tagliati dalla fonte in `_CUT`; le date sbagliate nell'elenco del sito stanno in
+`_TYPOS`, in `exchanges/pescara/fetcher.py`.
+
+```bash
+python -m exchanges.pescara.fetcher --dest data/pescara     # ~340 PDF, riprendibile
+python -m pipeline.rebuild --exchange pescara
+python -m tests.test_pescara
+```
+
 ### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
 Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un

@@ -1,0 +1,285 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Grano tenero > kg hl 79,Cereali,EUR/t,2017-01-16,2023-07-24,215,193
+2,Grano tenero mercantile < kg hl 79,Cereali,EUR/t,2017-01-16,2023-07-24,215,146
+3,Grano duro fino extra (bianconato max 25%) kg hl 79/80 prot.>14%,Cereali,EUR/t,2017-01-16,2017-06-26,16,14
+4,Grano duro fino (bianconato max 35%) kg hl 78/80 prot.13%,Cereali,EUR/t,2017-01-16,2017-06-26,16,14
+5,Grano duro mercantile (bianconato max 50%) kg hl 77/78 proteine 12%,Cereali,EUR/t,2017-01-16,2017-06-26,16,14
+6,Grano duro Mercantile slavato kg hl 70/74 proteine <11%,Cereali,EUR/t,2017-01-16,2018-07-02,51,14
+7,Granoturco Nazionale,Cereali,EUR/t,2017-01-16,2026-12-14,335,302
+8,Granoturco Produzione Locale,Cereali,EUR/t,2017-01-16,2026-12-14,335,252
+9,Avena nazionale rossa,Cereali,EUR/t,2017-01-16,2026-12-14,335,272
+10,Orzo vestito nazionale kg hl 62-64,Cereali,EUR/t,2017-01-16,2023-07-10,213,150
+11,Orzo vestito nazionale kg hl 65-67,Cereali,EUR/t,2017-01-16,2023-07-10,213,195
+12,Orzo distico per malterie,Cereali,EUR/t,2017-01-16,2023-07-10,213,103
+13,Sorgo nazionale bianco,Cereali,EUR/t,2017-01-16,2026-12-14,335,152
+14,Sorgo nazionale rosso,Cereali,EUR/t,2017-01-16,2026-12-14,335,142
+15,Farina di soia nazionale – prot. 44%,Cereali,EUR/t,2017-01-16,2026-12-14,335,310
+16,Farina di grano tenero tipo 00 in sacchi carta da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2019-04-08,78,78
+17,Farina di grano tenero tipo 00 alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2019-04-08,78,78
+18,Farina di grano tenero tipo 0 in sacchi carta da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2019-04-08,78,78
+19,Farina di grano tenero tipo 0 alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2019-04-08,78,78
+20,Farinaccio di grano tenero in sacchi carta da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+21,Tritello e cruschello di grano tenero in sacchi di carta/rafia da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+22,Tritello di grano tenero cubettato alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+23,Crusca di grano tenero in sacchi di carta/rafia da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+24,Farina di grano duro in sacchi di carta/rafia da kg 25 per uso panificazione,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2024-12-16,267,266
+25,Farina di grano duro per panificazione alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+26,Farinaccio di grano tenero alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+27,Farinaccio di grano duro in sacchi di carta/rafia da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2024-12-16,267,266
+28,Farinaccio di grano duro alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+29,Tritello e cruschello di grano duro in sacchi di carta/rafia da kg 25,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2024-12-16,267,266
+30,Tritello di grano duro cubettato alla rinfusa,Sfarinati e sottoprodotti,EUR/t,2017-01-16,2026-12-14,335,335
+31,Paglia pressata,Foraggi e paglia,EUR/t,2017-01-16,2026-12-14,335,323
+32,Fieno secco di medica pressato,Foraggi e paglia,EUR/t,2017-01-16,2026-12-14,335,322
+33,Fieno prato polifita pressato,Foraggi e paglia,EUR/t,2017-01-16,2026-12-14,335,311
+34,Semole con caratteristiche di legge ceneri max 88/90,Semole di grano duro,EUR/t,2017-01-16,2026-12-14,335,335
+35,Semole con caratteristiche superiori ai minimi di legge,Semole di grano duro,EUR/t,2017-01-16,2026-12-14,335,0
+36,Semolato di grano duro,Semole di grano duro,EUR/t,2017-01-16,2026-12-14,335,335
+37,"Pasta di semola di grano duro in pacchi da kg 0,500",Paste alimentari,EUR/kg,2017-01-16,2022-07-04,180,180
+38,"Pasta di semola di grano duro pregiata da kg 0,500",Paste alimentari,EUR/kg,2017-01-16,2022-12-19,198,193
+39,Ceci di produzione nazionale calibro grande,Legumi secchi,EUR/t,2017-01-16,2026-12-14,335,239
+40,Ceci di massa di produzione nazionale,Legumi secchi,EUR/t,2017-01-16,2025-07-14,283,196
+41,Favino bianco di produzione nazionale commerciale,Legumi secchi,EUR/t,2017-01-16,2026-12-14,335,299
+42,Favino nero di produzione nazionale commerciale,Legumi secchi,EUR/t,2017-01-16,2026-12-14,335,276
+43,Pisello proteico,Legumi secchi,EUR/t,2017-01-16,2026-12-14,335,230
+44,Grano duro trattato C3,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2026-12-14,335,97
+45,Grano duro trattato C3S,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2024-10-21,260,56
+46,Grano tenero trattato C3,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2026-12-14,335,98
+47,Grano tenero trattato C3S,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2024-10-21,260,50
+48,Orzo distico,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2023-10-30,227,63
+49,Orzo polistico,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2023-10-30,227,60
+50,Favino bianco e nero,"Seme certificato, seconda riproduzione",EUR/t,2017-01-16,2026-12-14,335,79
+51,Olio extra vergine di oliva DOP “Aprutino-Pescarese”,Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,259
+52,"Olio extra vergine di oliva prod. Abruzzo Prov.di Pescara acidità max 0,60",Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,332
+53,"Olio extra vergine di oliva prod. Abruzzo Prov.di Pescara acidità max 0,80",Oli commestibili,EUR/100kg,2017-01-16,2021-12-20,164,0
+54,"Olio vergine di oliva prod. Abruzzo altre zone ac. max 0,60",Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,0
+55,"Olio extra vergine di oliva prod. altre zone acidità max 0,60",Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,312
+56,Olio rettificato di oliva (Raff. A),Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,143
+57,Olio di sansa di oliva rettificato (Raff. B),Oli commestibili,EUR/100kg,2017-01-16,2026-12-14,335,173
+58,Olio di semi “Arachide”,Oli commestibili,EUR/100kg,2017-01-16,2024-12-16,267,173
+59,Olio di semi “Mais”,Oli commestibili,EUR/100kg,2017-01-16,2024-12-16,267,173
+60,Olio di semi “Girasole”,Oli commestibili,EUR/100kg,2017-01-16,2024-12-16,267,173
+61,Olio di semi “Soia”,Oli commestibili,EUR/100kg,2017-01-16,2024-12-16,267,189
+62,Olive atte a produrre olio DOP Aprutino Pescarese con resa olio da 14% a 18%,Olive,EUR/100kg,2017-01-16,2021-10-11,136,8
+63,Olive con resa olio da 12% a 14% Produzione Prov. di Pescara,Olive,EUR/100kg,2017-01-16,2026-12-14,299,45
+64,Olive con resa olio da 10% a 12% Produzione Prov. di Pescara,Olive,EUR/100kg,2017-01-16,2018-10-01,62,0
+65,Olive con resa olio da…%.a….% altre zone Abruzzo,Olive,EUR/100kg,2017-01-16,2025-10-20,294,0
+66,"Olio extra vergine Aprutino-Pescarese DOP litri 0,50","Olio extravergine DOP Aprutino Pescarese, in confezioni",EUR/pz,2017-01-16,2026-12-14,335,254
+67,"Olio extra vergine Aprutino-Pescarese DOP litri 0,75","Olio extravergine DOP Aprutino Pescarese, in confezioni",EUR/pz,2017-01-16,2026-12-14,335,248
+68,"Olio extra vergine Aprutino-Pescarese DOP litri 5,00","Olio extravergine DOP Aprutino Pescarese, in confezioni",EUR/pz,2017-01-16,2026-12-14,335,310
+69,"Montepulciano d’Abruzzo D.O.P. a gr. 12,00/13,00",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2019-12-16,102,102
+70,"Montepulciano d’Abruzzo D.O.P. a gr. 13,50/14,00",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2026-12-14,240,240
+71,"Cerasuolo d’Abruzzo D.O.P. a gr. 12,50/13,00",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2026-12-14,335,335
+72,"Cerasuolo d’Abruzzo D.O.P. a gr. 13,00/13,50",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2019-12-16,102,102
+73,"Trebbiano d’Abruzzo D.O.P. a gr. 12,00/12,50",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2019-12-16,102,97
+74,"Abruzzo D.O.P. varietà Pecorino a gr. 13,00-13,50",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2026-12-14,335,296
+75,Abruzzo D.O.P. varietà……..a gr…….,Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2026-12-14,335,0
+76,"Colline Pescaresi I.G.P. varietà Chardonnay a gr. 12,50-13,00",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2021-11-29,162,81
+77,"Colline Pescaresi I.G.P. varietà Pecorino a gr. 12,50-13,00",Vini DOP e IGP,EUR/grado-100kg,2017-01-16,2021-11-29,162,121
+78,"Vino bianco a gr. 10,50",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2018-11-05,67,67
+79,"Vino bianco a gr. 10,50/11,50",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2026-12-14,277,277
+80,"Vino bianco “Termocondizionato” gr. 11,50/12,00",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2020-11-09,125,111
+81,"Vino rosso a gr. 11,50",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2018-11-05,67,67
+82,"Vino rosso a gr. 12,00/13,00",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2024-10-28,134,134
+83,"Vino rosato a gr. 11,50/12,00",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2020-11-09,125,125
+84,"Vino rosso Sangiovese a gr. 11,00/11,50",Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2020-11-09,125,125
+85,“Vino Nuovo in Fermentazione bianco” gr…….,Vini senza DOP o IGP,EUR/grado-100kg,2017-01-16,2026-12-14,335,0
+86,"Montepulciano DOC in ceste gr. 18,50-19,50 BABO 1^ qual.",Uve,EUR/100kg,2017-01-16,2026-12-14,335,10
+87,"Montepulciano in ceste gr. 18,00-18,50 BABO 2^ qual.",Uve,EUR/100kg,2017-01-16,2019-09-23,92,0
+88,"Montepulciano DOC su telone gr. 18,00-19,00 BABO 1^ qual.",Uve,EUR/100kg,2017-01-16,2017-09-18,23,0
+89,"Montepulciano su telone gr. 17,00-17,50 BABO 2^ qual.",Uve,EUR/100kg,2017-01-16,2017-09-18,23,0
+90,"Trebbiano DOC in ceste gr. 18-18,50 BABO 1^ qual.",Uve,EUR/100kg,2017-01-16,2019-09-23,92,0
+91,"Trebbiano DOC su telone gr. 17,00-18,00 BABO 1^ qual.",Uve,EUR/100kg,2017-01-16,2026-12-14,105,22
+92,"Trebbiano su telone gr. 15,00-16,50 BABO 2^ qualità",Uve,EUR/100kg,2017-01-16,2017-08-28,21,0
+93,"Abruzzo D.O.P. Pecorino in ceste gr. 18,50-19,50",Uve,EUR/100kg,2017-01-16,2026-12-14,335,14
+94,Abruzzo D.O.P……………..in ceste gr………,Uve,EUR/100kg,2017-01-16,2026-12-14,335,0
+95,"Abruzzo D.O.P. Pecorino su telone gr. 18,50-19,00",Uve,EUR/100kg,2017-01-16,2017-08-21,20,0
+96,"Colline Pescaresi I.G.P. Pecorino su telone gr. 18,00-18,50",Uve,EUR/100kg,2017-01-16,2019-08-26,52,9
+97,Colline Pescaresi I.G.P. Chardonnay in ceste gr. 18-19,Uve,EUR/100kg,2017-01-16,2024-07-29,251,0
+98,Colline Pescaresi I.G.P. Chardonnay su telone gr. 17-18,Uve,EUR/100kg,2017-01-16,2017-08-21,20,0
+99,Vitelli Scolostrati,"Bovini da allevamento, peso vivo",EUR/pz,2017-01-16,2025-12-15,301,301
+100,Manzetta (da mesi 12 a 18),"Bovini da allevamento, peso vivo",EUR/pz,2017-01-16,2025-12-15,301,301
+101,Giovenche (da mesi 19-36 gravide),"Bovini da allevamento, peso vivo",EUR/pz,2017-01-16,2025-12-15,301,301
+102,Torelli,"Bovini da allevamento, peso vivo",EUR/kg,2017-01-16,2025-12-15,301,0
+103,Vacche da allevamento gravide,"Bovini da allevamento, peso vivo",EUR/pz,2017-01-16,2025-12-15,301,301
+104,Vitelli di 1^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+105,Vitelli di 2^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+106,Vitelloni di 1^ qualità e I.G.P.,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+107,Vitelloni di 2^ qualità e incroci,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+108,Vitelloni razza “Charolaise”,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+109,Vitelloni razza “Limusine”,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+110,Vitelloni razza “Garonnaise”,Bovini da macello,EUR/kg,2017-01-16,2024-12-16,267,267
+111,Vacche di 1^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+112,Vacche di 2^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+113,Tori di 1^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+114,Tori di 2^ qualità,Bovini da macello,EUR/kg,2017-01-16,2025-12-15,301,301
+115,Lattonzoli Kg. 15-30,"Suini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,47
+116,Magroncelli Kg. 35-60,"Suini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,47
+117,Magroni Kg. 65-90,"Suini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,47
+118,Grassi Kg. 100-150 e oltre,"Suini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,47
+119,Agnelli di 1^ qualità e I.G.P.,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+120,Agnelli di 2^ qualità,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+121,Pecore di 1^ qualità,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+122,Pecore di 2^ qualità,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+123,Montoni di 1^ qualità,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+124,Montoni di 2^ qualità,"Ovini, peso vivo",EUR/kg,2017-01-16,2026-12-14,335,335
+125,Grano duro fino extra (bianconato max 20%) kg hl 79/80 prot.>15%,Cereali,EUR/t,2017-07-03,2019-07-08,70,32
+126,"Grano duro fino (bianconato max 20%) kg hl 78/80 prot.13,50%",Cereali,EUR/t,2017-07-03,2019-07-08,70,63
+127,"Grano duro mercantile (bianconato max 20%) kg hl 78/79 proteine 12,50%",Cereali,EUR/t,2017-07-03,2019-07-08,70,63
+128,"Abruzzo D.O.P. Pecorino su telone gr. 19,00-20,00",Uve,EUR/100kg,2017-08-28,2023-08-28,166,35
+129,"Colline Pescaresi I.G.P. Pecorino su telone gr. 18,50-19,00",Uve,EUR/100kg,2017-08-28,2024-07-29,199,43
+130,"Colline Pescaresi I.G.P. Chardonnay su telone gr. 18,00-19,00",Uve,EUR/100kg,2017-08-28,2024-07-29,130,27
+131,"Trebbiano su telone gr. 16,50-17,00 BABO 2^ qualità",Uve,EUR/100kg,2017-09-11,2022-09-26,74,14
+132,"Montepulciano DOC su telone gr. 19,00-19,50 BABO 1^ qual.",Uve,EUR/100kg,2017-09-25,2022-09-19,133,17
+133,"Montepulciano su telone gr. 18,50-19,00 BABO 2^ qual.",Uve,EUR/100kg,2017-09-25,2024-09-16,71,9
+134,Olive con resa olio da 14% a 16% Produzione Prov. di Pescara,Olive,EUR/100kg,2017-10-16,2026-12-14,278,51
+135,Olive con resa olio da 16% a 18% Produzione Prov. di Pescara,Olive,EUR/100kg,2017-11-20,2018-10-01,31,3
+136,"Montepulciano d’Abruzzo D.O.P. a gr. 13,00/14,00",Vini DOP e IGP,EUR/grado-100kg,2018-03-26,2019-12-16,61,61
+137,Grano duro Mercantile slavato kg hl 74/76 proteine <11%,Cereali,EUR/t,2018-07-09,2023-07-10,162,31
+138,"Abruzzo D.O.P. Pecorino su telone gr. 18,50-19,50",Uve,EUR/100kg,2018-09-03,2019-08-26,32,9
+139,"Colline Pescaresi I.G.P. Chardonnay su telone gr. 17,50-18,50",Uve,EUR/100kg,2018-09-03,2019-08-26,32,9
+140,"Trebbiano su telone gr. 16,00-16,50 BABO 2^ qualità",Uve,EUR/100kg,2018-09-10,2021-09-13,93,16
+141,"Montepulciano DOC su telone gr. 18,50-19,00 BABO 1^ qual.",Uve,EUR/100kg,2018-09-24,2019-09-23,32,6
+142,"Montepulciano su telone gr. 17,00-18,00 BABO 2^ qual.",Uve,EUR/100kg,2018-09-24,2019-09-23,32,6
+143,Olive atte a produrre olio DOP Aprutino Pescarese con resa olio da % a %,Olive,EUR/100kg,2018-10-08,2019-06-10,20,0
+144,"Vino bianco a gr. 10,00/11,00",Vini senza DOP o IGP,EUR/grado-100kg,2018-11-12,2020-11-09,58,58
+145,"Vino bianco a gr. 11,50/12,00",Vini senza DOP o IGP,EUR/grado-100kg,2018-11-12,2020-11-09,58,58
+146,"Vino rosso a gr. 11,50/12,50",Vini senza DOP o IGP,EUR/grado-100kg,2018-11-12,2020-11-09,58,58
+147,"Vino rosso a gr. 12,50/13,50",Vini senza DOP o IGP,EUR/grado-100kg,2018-11-12,2023-11-06,127,127
+148,Farina di grano tenero tipo 00 in sacchi carta da kg 25 W 200/220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,224
+149,Farina di grano tenero tipo 00 alla rinfusa W 200/220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,224
+150,Farina di grano tenero tipo 0 in sacchi carta da kg 25 W 200/220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,224
+151,Farina di grano tenero tipo 0 alla rinfusa W 200/220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,224
+152,Farina di grano tenero tipo 00 in sacchi carta da kg 25 W >220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,223
+153,Farina di grano tenero tipo 00 alla rinfusa W >220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,223
+154,Farina di grano tenero tipo 0 in sacchi carta da kg 25 W >220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,214
+155,Farina di grano tenero tipo 0 alla rinfusa W >220,Sfarinati e sottoprodotti,EUR/t,2019-04-29,2026-12-14,257,214
+156,Grano duro fino extra (bianconato max 10%) kg hl 81/82 prot.>14%,Cereali,EUR/t,2019-07-15,2021-07-05,59,53
+157,Grano duro fino (bianconato max 20%) kg hl 79/81 prot.13%,Cereali,EUR/t,2019-07-15,2021-07-05,59,53
+158,"Grano duro mercantile (bianconato max 20%) kg hl 78/79 proteine 12,00%",Cereali,EUR/t,2019-07-15,2021-07-05,59,23
+159,"Trebbiano DOC su telone gr. 17,50-18,50 BABO 1^ qual.",Uve,EUR/100kg,2019-09-23,2019-09-23,1,1
+160,"Trebbiano su telone gr. 16,00-17,00 BABO 2^ qualità",Uve,EUR/100kg,2019-09-23,2019-09-23,1,1
+161,"Montepulciano in ceste gr. 18,50-19,00 BABO 2^ qual.",Uve,EUR/100kg,2019-09-30,2026-12-14,243,18
+162,"Montepulciano su telone gr. 18,00-19,00 BABO 2^ qual.",Uve,EUR/100kg,2019-09-30,2022-09-19,96,13
+163,"Trebbiano DOC in ceste gr. 17,50-18,50 BABO 1^ qual.",Uve,EUR/100kg,2019-09-30,2026-12-14,243,0
+164,"Trebbiano DOC su telone gr. 16,50-17,50 BABO 1^ qual.",Uve,EUR/100kg,2019-09-30,2020-09-14,27,3
+165,"Montepulciano d’Abruzzo D.O.P. a gr. 12,50/13,00",Vini DOP e IGP,EUR/grado-100kg,2020-01-27,2026-12-14,165,165
+166,"Cerasuolo d’Abruzzo D.O.P. a gr. 13,50/14,00",Vini DOP e IGP,EUR/grado-100kg,2020-01-27,2026-12-14,233,233
+167,"Trebbiano d’Abruzzo D.O.P. a gr. 12,00/13,00",Vini DOP e IGP,EUR/grado-100kg,2020-01-27,2026-12-14,199,199
+168,"Trebbiano DOC su telone gr. 16,50-17,00 BABO 1^ qual.",Uve,EUR/100kg,2020-09-28,2021-09-13,33,5
+169,"Vino bianco a gr. 11,50/12,50",Vini senza DOP o IGP,EUR/grado-100kg,2020-11-16,2024-12-16,142,142
+170,"Vino bianco “Termocondizionato” gr. 11,50/12,50",Vini senza DOP o IGP,EUR/grado-100kg,2020-11-16,2024-10-28,136,136
+171,"Vino rosso a gr. 13,00/14,00",Vini senza DOP o IGP,EUR/grado-100kg,2020-11-16,2024-10-28,67,67
+172,"Vino rosato a gr. 12,00/13,00",Vini senza DOP o IGP,EUR/grado-100kg,2020-11-16,2024-01-15,108,108
+173,"Vino rosso Sangiovese a gr. 11,50/12,00",Vini senza DOP o IGP,EUR/grado-100kg,2020-11-16,2021-11-08,34,34
+174,Grano duro fino extra (bianconato max 10%) kg hl 80 prot.>14%,Cereali,EUR/t,2021-07-12,2023-07-10,68,59
+175,Grano duro fino (bianconato max 20%) kg hl 80 prot.13%,Cereali,EUR/t,2021-07-12,2023-07-10,68,62
+176,"Grano duro fino (bianconato max 20%) kg hl 78/79 proteine 12,00%",Cereali,EUR/t,2021-07-12,2022-06-27,34,32
+177,"Colline Pescaresi I.G.P. Chardonnay su telone gr. 18,50-19,50",Uve,EUR/100kg,2021-08-30,2022-08-22,35,9
+178,"Trebbiano DOC su telone gr. 17,00-17,50 BABO 1^ qual.",Uve,EUR/100kg,2021-09-20,2022-09-26,37,8
+179,Olive atte a produrre olio DOP Aprutino Pescarese con resa olio da 14% a 16%,Olive,EUR/100kg,2021-10-18,2026-12-14,179,18
+180,"Vino rosso a gr. 13,50/14,50",Vini senza DOP o IGP,EUR/grado-100kg,2021-11-15,2023-11-06,69,69
+181,"Vino rosso Sangiovese a gr. 12,00/12,50",Vini senza DOP o IGP,EUR/grado-100kg,2021-11-15,2024-10-28,102,102
+182,"Montepulciano d’Abruzzo D.O.P. a gr. 13,00/13,50",Vini DOP e IGP,EUR/grado-100kg,2021-12-06,2022-11-28,34,34
+183,"Montepulciano d’Abruzzo D.O.P. a gr. 13,50/14,50",Vini DOP e IGP,EUR/grado-100kg,2021-12-06,2022-11-28,34,34
+184,"Colline Pescaresi I.G.P. varietà Chardonnay a gr. 13,00-13,50",Vini DOP e IGP,EUR/grado-100kg,2021-12-06,2024-07-29,89,89
+185,"Colline Pescaresi I.G.P. varietà Pecorino a gr. 13,00-13,50",Vini DOP e IGP,EUR/grado-100kg,2021-12-06,2024-07-29,89,89
+186,"Olio extra vergine di oliva prod. Abruzzo Prov.di Pescara acidità max 0,60 in confezioni da litri 5,00",Oli commestibili,EUR/pz,2022-01-17,2026-12-14,171,164
+187,"Grano duro fino (bianconato max 20%) kg hl 76/77 proteine 12,00%",Cereali,EUR/t,2022-07-04,2023-07-10,34,31
+188,Pasta di semola di grano duro in pacchi da kg 500,Paste alimentari,EUR/kg,2022-07-11,2024-12-16,87,13
+189,"Colline Pescaresi I.G.P. Chardonnay su telone gr. 19,00-19,50",Uve,EUR/100kg,2022-08-29,2023-08-28,34,9
+190,"Montepulciano DOC su telone gr. 19,00-20,00 BABO 1^ qual.",Uve,EUR/100kg,2022-09-26,2026-09-14,69,23
+191,"Montepulciano DOC su telone gr. 20,00-21,00 BABO 1^ qual.",Uve,EUR/100kg,2022-10-03,2026-12-14,45,10
+192,"Montepulciano su telone gr. 19,00-19,50 BABO 2^ qual.",Uve,EUR/100kg,2022-10-03,2023-09-25,33,4
+193,"Trebbiano DOC su telone gr. 18,00-18,50 BABO 1^ qual.",Uve,EUR/100kg,2022-10-03,2026-08-24,132,36
+194,"Trebbiano su telone gr. 17,50-18,00 BABO 2^ qualità",Uve,EUR/100kg,2022-10-03,2024-09-02,64,10
+195,"Montepulciano d’Abruzzo D.O.P. a gr. 14,00/14,50",Vini DOP e IGP,EUR/grado-100kg,2022-12-05,2023-11-20,34,34
+196,"Trebbiano d’Abruzzo D.O.P. a gr. 12,50/13,50",Vini DOP e IGP,EUR/grado-100kg,2022-12-05,2023-11-20,34,34
+197,"Grano duro fino extra (P.S. min. 80 kg/hl, proteine min. 14%, bianconati max 10%, volpati max 8%, non slavato)",Cereali,EUR/t,2023-07-17,2024-06-24,34,21
+198,"Grano duro fino extra (P.S. min. 78 kg/hl, proteine min. 13%, bianconati max 20%, volpati max 8%)",Cereali,EUR/t,2023-07-17,2023-07-17,1,0
+199,"Grano duro buono mercantile extra (P.S. min. 76 kg/hl, proteine min. 12%, bianconati max 30%, volpati max 12%)",Cereali,EUR/t,2023-07-17,2023-07-17,1,0
+200,"Grano duro mercantile (P.S. min. 74 kg/hl, proteine min. 11%, bianconati >30%, volpati max 15%)",Cereali,EUR/t,2023-07-17,2023-07-17,1,0
+201,Orzo vestito nazionale kg hl 55-57,Cereali,EUR/t,2023-07-17,2026-12-14,122,96
+202,Orzo vestito nazionale kg hl 58-60,Cereali,EUR/t,2023-07-17,2026-12-14,122,115
+203,Orzo distico p.s. >62,Cereali,EUR/t,2023-07-17,2026-12-14,122,115
+204,"Grano duro fino (P.S. min. 78 kg/hl, proteine min. 13%, bianconati max 20%, volpati max 8%, non slavato)",Cereali,EUR/t,2023-07-24,2024-06-24,33,31
+205,"Grano duro buono mercantile (P.S. min. 76 kg/hl, proteine min. 12%, bianconati max 30%, volpati max 12%, non slavato)",Cereali,EUR/t,2023-07-24,2024-06-24,33,31
+206,"Grano duro mercantile (P.S. min. 74 kg/hl, proteine min. 11%, bianconati >30%, volpati max 15%, slavato)",Cereali,EUR/t,2023-07-24,2024-06-24,33,31
+207,Grano tenero > kg hl 75,Cereali,EUR/t,2023-07-31,2025-06-23,66,62
+208,Grano tenero mercantile < kg hl 75,Cereali,EUR/t,2023-07-31,2025-06-23,66,62
+209,"Abruzzo D.O.P. Pecorino su telone gr. 19,00-19,50",Uve,EUR/100kg,2023-09-04,2026-12-14,117,46
+210,"Montepulciano DOC su telone gr. 19,50-20,00 BABO 1^ qual.",Uve,EUR/100kg,2023-10-02,2024-09-16,33,4
+211,Orzo distico trattato C3,"Seme certificato, seconda riproduzione",EUR/t,2023-11-06,2026-12-14,108,42
+212,Orzo polistico trattato C3,"Seme certificato, seconda riproduzione",EUR/t,2023-11-06,2026-12-14,108,42
+213,"Vino rosato a gr. 12,00/13,50",Vini senza DOP o IGP,EUR/grado-100kg,2024-01-29,2024-10-28,28,28
+214,"Grano duro fino extra (P.S. min. 80 kg/hl, proteine min. 14%, bianconati max 5%, volpati max 3%, non slavato)",Cereali,EUR/t,2024-07-08,2026-05-25,66,60
+215,"Grano duro fino (P.S. min. 79 kg/hl, proteine min. 13%, bianconati max 15%, volpati max 3%, non slavato)",Cereali,EUR/t,2024-07-08,2026-05-25,66,59
+216,"Grano duro buono mercantile (P.S. min. 78 kg/hl, proteine min. 12%, bianconati max 25%, volpati max 5%, non slavato)",Cereali,EUR/t,2024-07-08,2026-05-25,66,27
+217,"Grano duro mercantile (P.S. min. 76 kg/hl, proteine min. 11%, bianconati >30%, volpati max 10%, slavato)",Cereali,EUR/t,2024-07-08,2026-05-25,66,0
+218,"Terre d'Abruzzo I.G.P. varietà Chardonnay a gr. 13,00-13,50",Vini DOP e IGP,EUR/grado-100kg,2024-08-26,2026-12-14,84,84
+219,"Terre d'Abruzzo I.G.P. varietà Pecorino a gr. 13,00-13,50",Vini DOP e IGP,EUR/grado-100kg,2024-08-26,2026-12-14,84,84
+220,"Terre d'Abruzzo I.G.P. Pecorino su telone gr. 18,50-19,00",Uve,EUR/100kg,2024-08-26,2024-12-16,16,16
+221,Terre d'Abruzzo I.G.P. Chardonnay in ceste gr. 18-19,Uve,EUR/100kg,2024-08-26,2024-12-16,16,16
+222,"Terre d'Abruzzo I.G.P. Chardonnay su telone gr. 18,00-19,00",Uve,EUR/100kg,2024-08-26,2024-12-16,16,0
+223,"Trebbiano su telone gr. 17,00-17,50 BABO 2^ qualità",Uve,EUR/100kg,2024-09-09,2026-08-24,68,26
+224,"Montepulciano su telone gr. 18,00-18,50 BABO 2^ qual.",Uve,EUR/100kg,2024-09-23,2026-09-14,68,22
+225,Grano duro trattato C4,"Seme certificato, seconda riproduzione",EUR/t,2024-10-28,2026-12-14,75,33
+226,Grano tenero trattato C4,"Seme certificato, seconda riproduzione",EUR/t,2024-10-28,2026-12-14,75,33
+227,"Vino bianco “Termocondizionato” gr. 12,00/12,50",Vini senza DOP o IGP,EUR/grado-100kg,2024-11-04,2026-12-14,74,74
+228,"Vino rosso a gr. 12,50/13,00",Vini senza DOP o IGP,EUR/grado-100kg,2024-11-04,2026-12-14,74,74
+229,"Vino rosso a gr. 13,50/14,00",Vini senza DOP o IGP,EUR/grado-100kg,2024-11-04,2026-12-14,74,74
+230,"Vino rosato a gr. 12,50/13,50",Vini senza DOP o IGP,EUR/grado-100kg,2024-11-04,2026-12-14,74,74
+231,"Vino rosso Sangiovese a gr. 12,50/13,00",Vini senza DOP o IGP,EUR/grado-100kg,2024-11-04,2026-12-14,74,74
+232,Olio extra vergine di oliva DOP “Colline Teatine”,Oli commestibili,EUR/100kg,2025-01-13,2026-12-14,68,0
+233,Olive atte a produrre olio DOP Colline Teatine con resa olio da 14% a 16%,Olive,EUR/100kg,2025-01-13,2026-12-14,68,0
+234,Terre d'Abruzzo I.G.P. varietà a gr……..,Vini DOP e IGP,EUR/grado-100kg,2025-01-13,2026-12-14,68,0
+235,vino bianco termocondizionato gr 11.00-12.00,Vini senza DOP o IGP,EUR/grado-100kg,2025-01-13,2026-12-14,68,68
+236,Abruzzo D.O.P……………..su telone gr………,Uve,EUR/100kg,2025-01-13,2026-12-14,68,0
+237,"Terre d'Abruzzo I.G.P. Pecorino su telone/bins gr. 18,50-19,00",Uve,EUR/100kg,2025-01-13,2026-12-14,68,22
+238,"Terre d'Abruzzo I.G.P. Chardonnay su telone/bins gr. 18,00-19,00",Uve,EUR/100kg,2025-01-13,2026-12-14,68,22
+239,Terre d'Abruzzo I.G.P. varietà …… su telone/bins a gr…,Uve,EUR/100kg,2025-01-13,2025-08-25,19,0
+240,Agnelloni (peso 30-40),"Ovini, peso vivo",EUR/kg,2025-01-13,2026-12-14,68,66
+241,Grano tenero > kg hl 78,Cereali,EUR/t,2025-07-07,2026-12-14,54,52
+242,Grano tenero mercantile < kg hl 78,Cereali,EUR/t,2025-07-07,2026-12-14,54,33
+243,Ceci di massa di produzione nazionale calibro piccolo,Legumi secchi,EUR/t,2025-07-21,2026-12-14,52,34
+244,Terre d'Abruzzo I.G.P. varietà Pinot Grigio su telone/bins a gr…,Uve,EUR/100kg,2025-09-01,2026-12-14,49,22
+245,Olive con resa olio da 14% a 16% altre zone Abruzzo,Olive,EUR/100kg,2025-10-27,2026-12-14,41,8
+246,BALIOTTI Vitelli baliotti da vita: razze pregiate da carne-extra kg. 70,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,28
+247,BALIOTTI Vitelli baliotti da vita: razze pregiate da carne kg. 60,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+248,BALIOTTI Vitelli baliotti da vita: pezzati neri da kg. 45 a kg. 55,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+249,VITELLI MASCHI - RAZZA LIMOUSINE NATI ED ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 180 a kg. 240,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-01-12,1,1
+250,VITELLI MASCHI - RAZZA LIMOUSINE NATI ED ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 240 a kg. 300,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-01-12,1,1
+251,VITELLI PRODOTTI INCROCIO MASCHIO - RAZZA MARCHIGIANA Bovini maschi da ristallo: peso base da kg. 180 a kg. 240,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+252,VITELLI PRODOTTI INCROCIO MASCHIO - RAZZA MARCHIGIANA Bovini maschi da ristallo: peso base da kg. 240 a kg. 300,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+253,VITELLI PRODOTTI INCROCIO MASCHIO - RAZZE DIVERSE - NATI ED ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 180 a kg. 240,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+254,VITELLI PRODOTTI INCROCIO MASCHIO - RAZZE DIVERSE - NATI ED ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 240 a kg. 300,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+255,MANZE Razza Marchigiana da 12 a 14 mesi,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+256,MANZE Simmenthal - Brunalpina - Pezzata rossa 1° qualità,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+257,MANZE Frisona - Pezzata nera 1° qualità,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+258,VACCHE Razza Marchigiana,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+259,VACCHE Simmenthal - Brunalpina - Pezzata rossa 1° qualità,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+260,VACCHE Frisona - Pezzata nera 1° qualità,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-12,2026-12-14,34,34
+261,VITELLONI Vitelloni maschi da macello - peso morto: Chianina 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+262,VITELLONI Vitelloni maschi da macello - peso morto: Chianina 2° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,1
+263,VITELLONI Vitelloni maschi da macello - peso morto: Marchigiana 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+264,VITELLONI Vitelloni maschi da macello - peso morto: Marchigiana 2° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+265,VITELLONI Vitellone bianco dell'Appennino Centrale IGP - Chianino,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+266,VITELLONI Vitellone bianco dell'Appennino Centrale IGP - Marchigiano,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+267,VITELLONI MASCHI - RAZZA LIMOUSINE NATI ED ALLEVATI IN ITALIA Vitelloni maschi da macello - peso morto: Limousine 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+268,VITELLONI MASCHI - RAZZA LIMOUSINE NATI ED ALLEVATI IN ITALIA Vitelloni maschi da macello - peso morto: Limousine 2° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+269,GIOVENCHE (SCOTTONE) - NATE IN ITALIA Vitelloni femmine da macello - peso morto: Limousine 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+270,GIOVENCHE (SCOTTONE) - NATE IN ITALIA Vitelloni femmine da macello - peso morto: Limousine 2° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+271,GIOVENCHE (SCOTTONE) - NATE IN ITALIA Razze diverse da carne - peso morto 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+272,GIOVENCHE (SCOTTONE) - NATE IN ITALIA Razze diverse da carne - peso morto 2° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+273,VACCHE Razza Chianina 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+274,VACCHE Razza Marchigiana 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+275,VACCHE Simmenthal - Brunalpina - Pezzata rossa 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+276,VACCHE Frisona - Pezzata nera 1° qualità,Bovini da macello,EUR/kg,2026-01-12,2026-12-14,34,34
+277,VITELLI MASCHI - RAZZE PREGIATE DA CARNE NATI E ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 180 a kg. 240,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-26,2026-12-14,33,33
+278,VITELLI MASCHI - RAZZE PREGIATE DA CARNE NATI E ALLEVATI IN ITALIA Bovini maschi da ristallo: peso base da kg. 240 a kg. 300,"Bovini da allevamento, peso vivo",EUR/kg,2026-01-26,2026-12-14,33,33
+279,"FRUMENTO DURO — PRODUZIONE SUD ITALIA Fino alto proteico (prot. 15% min – PS 80 kg/hl min – Umid. 12% max - Vitrei 80% min – Volp. 2% max – Spezz. e strim. 5% max – Farinosi 1% – Nulli 0,50)",Cereali,EUR/t,2026-06-08,2026-12-14,22,0
+280,"FRUMENTO DURO — PRODUZIONE SUD ITALIA Fino proteico (prot. 14% min – PS 80 kg/hl min – Umid. 12% max – Vitrei 80% min – Volp. 3% max – Spezz. e strim. 5% max – Farinosi 1% – Nulli 0,50%)",Cereali,EUR/t,2026-06-08,2026-12-14,22,0
+281,"FRUMENTO DURO — PRODUZIONE SUD ITALIA Fino (prot. 12% min – PS 80 kg/hl – Umid. 12% max – Vitrei 80% min – Volp. 3% max - Spezz. e strim. 5% max – Farinosi 1% – Nulli 0,50%)",Cereali,EUR/t,2026-06-08,2026-12-14,22,0
+282,"FRUMENTO DURO — PRODUZIONE SUD ITALIA Convenzionale (prot. 11,5% min – PS 78 kg/hl – Umid. 12% max – Vitrei 60% min - Volp. 5% max – Spezz. e strim. 6% max – Farinosi 1% – Nulli 0,50%)",Cereali,EUR/t,2026-06-08,2026-12-14,22,0
+283,"Trebbiano su telone gr. 15,50-16,50 BABO 2^ qualità",Uve,EUR/100kg,2026-09-07,2026-12-14,14,8
+284,"Montepulciano su telone gr. 19,00-20,00 BABO 2^ qual.",Uve,EUR/100kg,2026-09-21,2026-12-14,12,6
