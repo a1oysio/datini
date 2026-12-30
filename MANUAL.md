@@ -590,6 +590,29 @@ python -m pipeline.rebuild --exchange milano
 python -m tests.test_milano
 ```
 
+### Roma
+
+Roma passa per `pipeline/bologna.py`, via `pipeline/roma.py`. Tre cose da sapere:
+
+- **Certificato.** Il server non manda il certificato intermedio e `requests` da solo
+  rifiuta la connessione. Il fetcher lo scarica dall'indirizzo scritto nel certificato del
+  sito e lo accetta solo se `openssl` lo riconduce alle radici di sistema. Un errore di
+  certificato si risolve lì, mai con `verify=False`.
+  Se il certificato è scaduto non c'è niente da risolvere: il workflow lascia un avviso, salta
+  Roma e riprende da solo al rinnovo.
+- **Unità.** La fonte dichiara solo la base (tonnellata, prima 100 kg). Quelle delle
+  altre voci sono in `unit_of`, in `exchanges/roma/aliases.py`: se cambia un titolo si
+  controllano.
+- **File sbagliati.** Una scansione o la copia di un altro listino si aggiunge a
+  `FROM_NEXT`, in `exchanges/roma/parser.py`: i prezzi si prendono dalla colonna
+  "precedente" del numero dopo.
+
+```bash
+python -m exchanges.roma.fetcher --dest data/roma     # ~1300 PDF, un'ora circa, riprendibile
+python -m pipeline.rebuild --exchange roma
+python -m tests.test_roma
+```
+
 ### Bari
 
 Bari passa per `pipeline/bologna.py`, via `pipeline/bari.py`. Quattro listini a settimana,

@@ -40,7 +40,7 @@ ENERGY = ("price", "price_with_excise", "vat_rate", "consumer_price")
 # dicembre 2022 la borsa le ha pubblicate fra 70 e 140.
 OUTLIER_FACTOR = 10.0
 MIN_HISTORY_FOR_OUTLIER = 12
-FIRST_PLAUSIBLE_DATE = date(2000, 1, 1)
+FIRST_PLAUSIBLE_DATE = date(1999, 1, 1)
 
 # La borsa data il listino al giorno della rilevazione e lo pubblica prima: un
 # bollettino scaricato oggi puo' portare legittimamente la data della settimana

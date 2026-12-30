@@ -190,7 +190,7 @@ def update(dataset: Path, staging: Path, start: int | None = None,
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "torino", "cun-grano-duro",
-                                           "treviso", "milano", "mantova", "pavia", "cuneo",
+                                           "treviso", "milano", "roma", "mantova", "pavia", "cuneo",
                                            "parma", "piacenza", "reggio-emilia", "bari", "perugia", "verona-energia"],
                     default="verona")
     ap.add_argument("--dataset", type=Path, default=None)
@@ -227,6 +227,9 @@ def main() -> int:
     if args.exchange == "milano":
         from pipeline import milano
         return milano.main_update(args)
+    if args.exchange == "roma":
+        from pipeline import roma
+        return roma.main_update(args)
     if args.exchange == "mantova":
         from pipeline import mantova
         return mantova.main_update(args)

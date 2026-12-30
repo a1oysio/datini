@@ -133,8 +133,9 @@ def list_bulletins(timeout: float = 30.0) -> list[Bulletin]:
 
 
 def fetch(b: Bulletin, dest: Path, overwrite: bool = False,
-          timeout: float = 30.0) -> tuple[int, Optional[Path]]:
-    """Scarica un listino in ``dest/<anno>/<data>_n<numero>.pdf``.
+          timeout: float = 30.0, get=None) -> tuple[int, Optional[Path]]:
+    """Scarica un listino in ``dest/<anno>/<data>_n<numero>.pdf``.  ``get`` sostituisce
+    ``requests.get`` per i siti che chiedono altro (Roma, il certificato).
 
     Restituisce (stato_http, percorso_o_None); 0 = errore di rete.
     """
@@ -142,7 +143,7 @@ def fetch(b: Bulletin, dest: Path, overwrite: bool = False,
     if out.exists() and not overwrite:
         return 200, out
     try:
-        resp = requests.get(b.url, headers=_HEADERS, timeout=timeout)
+        resp = (get or requests.get)(b.url, headers=_HEADERS, timeout=timeout)
     except requests.RequestException:
         return 0, None
     if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):

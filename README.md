@@ -40,6 +40,7 @@ li mantiene aggiornati.
 | Granaria di Milano | Associazione Granaria di Milano, listini PDF | 2023 | frumenti, sfarinati, mais, biologico, semi oleosi, oli vegetali e d'oliva, farine di estrazione, foraggi, risoni e risi | [`dataset/milano/`](dataset/milano/README.md) |
 | Borse Merci di Pavia | Camera di Commercio di Cremona - Mantova - Pavia, listini CSV | 2008 | risoni e risi (Mortara), cereali, foraggi, bestiame e cipolle (Voghera), vini (Broni), uve, pioppi | [`dataset/pavia/`](dataset/pavia/README.md) |
 | Borsa Merci di Mantova | Camera di Commercio di Cremona - Mantova - Pavia, pagine HTML | 2001 | cereali, foraggi, bovini, Grana Padano, Parmigiano Reggiano e burro, risoni, pioppi, uve; fino al 2014-2018 carni suine e suini | [`dataset/mantova/`](dataset/mantova/README.md) |
+| Borsa Merci di Roma | Agro Camera per la Camera di Commercio di Roma, listini PDF | 1999 | frumenti, sfarinati, cereali minori, foraggi, sementi, patate, legumi, oli d'oliva e di semi, vini del Lazio, pesce conservato, salumi, formaggi, fertilizzanti, biologico; uova fino al 2016 circa | [`dataset/roma/`](dataset/roma/README.md) |
 | Prezzi all'ingrosso di Cuneo | Camera di commercio di Cuneo, listini CSV | 2010 | bovini piemontesi e altre razze, ovini, carcasse, cereali e foraggi, frutta, nocciole, ortaggi, vini e uve, formaggi, avicoli, miele | [`dataset/cuneo/`](dataset/cuneo/README.md) |
 | Borsa Merci di Parma | Camera di commercio dell'Emilia, listini CSV | 2023 | Parmigiano Reggiano, prosciutto di Parma e salumi, derivati del pomodoro, cereali e farine, foraggi, zangolato, siero, uve | [`dataset/parma/`](dataset/parma/README.md) |
 | Borsa Merci di Piacenza | Camera di commercio dell'Emilia, listini CSV | 2024 | cereali e cascami, Grana Padano, burro, foraggi, bestiame, aglio e cipolle, farine, pioppi, vini e uve dei Colli Piacentini | [`dataset/piacenza/`](dataset/piacenza/README.md) |
@@ -110,7 +111,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -132,7 +133,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Bari, Perugia e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Roma, Bari, Perugia e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -184,7 +185,8 @@ Codice: [MIT](LICENSE). Dati di Verona (borsa merci e prodotti petroliferi):
 dai listini pubblici e di libera consultazione della borsa: chiunque può usarli
 citando la fonte, vedi [`dataset/bologna/README.md`](dataset/bologna/README.md). Lo
 stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
-[`dataset/foggia/README.md`](dataset/foggia/README.md), e di quelle di Cremona - Mantova -
+[`dataset/foggia/README.md`](dataset/foggia/README.md), per quelli della Borsa Merci di
+Roma, vedi [`dataset/roma/README.md`](dataset/roma/README.md), e di quelle di Cremona - Mantova -
 Pavia, di Cuneo, dell'Emilia e dell'Umbria, che non dichiarano una licenza, vedi
 [`dataset/pavia/README.md`](dataset/pavia/README.md),
 [`dataset/mantova/README.md`](dataset/mantova/README.md),

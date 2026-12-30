@@ -1,0 +1,665 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,"Tenero di forza, p.s. 78/80 prot. 14%, umid. max. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2009-07-15,494,0
+2,"Tenero, fino, p.s. 80 e oltre, umid. min. 12%, prot. 14, p/l max 1",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2015-07-01,777,397
+3,"Tenero, buono mercantile, p.s. 78/79, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2011-06-22,586,488
+4,"Tenero, mercantile p.s. inf. 74/76, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2005-08-31,305,110
+5,"Duro, fino, p.s. 80 ed oltre, bianc. fino a 25%, volpati 5%, spezzati 5%, c.e. 1+1, umidità 12%, proteine min. 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2006-07-05,349,317
+6,"Duro, buono mercantile, p.s. 77/79, bianc. 35% max, volpati 6% max, spezzati 6-7%, c.e. 1+1, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2007-06-20,394,299
+7,"Duro, mercantile, p.s. 76/78, bianc. oltre 50%, slavato oltre 50%, volpato oltre 7%, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,1999-05-13,2007-06-20,394,103
+8,"Tenero qualità superiore, glutine 11 min.su sostanza secca, qualità ottima o buona, p.s. 80 min., c.e. 1% max.",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2009-07-15,494,0
+9,"Tenero, fino, p.s. 80 e oltre, umid.13%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2010-07-07,539,343
+10,"Tenero, buono mercantile, p.s. 78/79, umid. 13%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2010-07-07,539,412
+11,"Tenero, mercantile, p.s. inf. 74/76, umid. 13%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2005-08-31,305,119
+12,"Duro, fino, p.s. 80 ed oltre, bianc. fino a 30%, volpati 5%, spezzati 5%, c.e. 1+1, umidità 12%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2010-07-07,539,227
+13,"Duro, buono mercantile, p.s. 77/79, bianc. fino a 40% max, umidità 12%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2010-07-07,539,219
+14,"Duro, mercantile, p.s. 75/76, bianc. Oltre 50%, slavato oltre 50%, volpato oltre 7%, umidità 12%",Frumenti > Nazionale > Provenienza Centro,EUR/t,1999-05-13,2010-07-07,539,62
+15,Tenero francese panificabile,Frumenti > Comunitario,EUR/t,1999-05-13,2026-12-23,1321,638
+16,Tenero francese,Frumenti > Comunitario,EUR/t,1999-05-13,2008-07-09,445,36
+17,Tenero comunitario,Frumenti > Comunitario,EUR/t,1999-05-13,2026-12-23,1321,0
+18,Tenero dark northern spring proteine superiori 14%,Frumenti > Estero,EUR/t,1999-05-13,2026-01-14,1274,835
+19,Tipo 00 in confez. da 1 kg.,Sfarinati,EUR/t,1999-05-13,2026-12-23,1321,1321
+20,Tipo 00 (W 180-200),Sfarinati,EUR/t,1999-05-13,2026-12-23,1321,1321
+21,Tipo 0,Sfarinati,EUR/t,1999-05-13,2026-12-23,1321,1321
+22,Granito 00,Sfarinati,EUR/t,1999-05-13,2026-12-23,1321,1321
+23,Semola sfusa produzione con caratteristiche di legge,Sfarinati,EUR/t,1999-05-13,2026-12-23,1321,1321
+24,Semola sfusa produzione con caratteristiche superiori a quelle minime di legge,Sfarinati,EUR/t,1999-05-13,2021-09-08,1069,1068
+25,Crusca e cruschello di grano tenero,Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1321
+26,Farinaccio di grano tenero,Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1321
+27,Crusca e cruschello di grano duro,Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1151
+28,Farinaccio di grano duro,Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1321
+29,Cubettato tenero (rinfusa),Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1321
+30,Cubettato duro (rinfusa),Cruscami di frumento,EUR/t,1999-05-13,2026-12-23,1321,1321
+31,In confez. da Kg. 1,Paste alimentari,EUR/t,1999-05-13,2005-09-07,306,306
+32,"In confez. da kg. 0,500",Paste alimentari,EUR/t,1999-05-13,2005-09-14,307,307
+33,Ibrido nazionale aflatossine max 20,Granturco,EUR/t,1999-05-13,2026-12-23,1321,1316
+34,Ibrido comunitario,Granturco,EUR/t,1999-05-13,2020-08-26,1020,53
+35,Plata,Granturco,EUR/t,1999-05-13,2013-08-07,686,0
+36,Spezzato,Granturco,EUR/t,1999-05-13,2026-12-23,1321,156
+37,Spezzato in sacchi carta,Granturco,EUR/t,1999-05-13,2026-12-23,1321,1015
+38,"Prod. Centro, leggero, p.s. 55/60, umid. 13-14%",Orzo,EUR/t,1999-05-13,2006-10-18,362,253
+39,"Prod. Centro, pesante, p.s. 62/66, umid. 13-14%",Orzo,EUR/t,1999-05-13,2006-10-18,362,266
+40,"Comunitario, pesante p.s. 65/68",Orzo,EUR/t,1999-05-13,2018-06-27,918,336
+41,"Avena nazionale, p.s. 47/50",Avena e triticale,EUR/t,1999-05-13,2026-12-23,1321,962
+42,"Comunitaria, p.s. 50/52",Avena e triticale,EUR/t,1999-05-13,2013-07-24,684,146
+43,Originario,Riso,EUR/t,1999-05-13,2026-12-23,1321,1312
+44,Fino S. Andrea,Riso,EUR/t,1999-05-13,2010-08-25,544,533
+45,Fino Ribe,Riso,EUR/t,1999-05-13,2026-12-23,1321,1312
+46,Fino Ribe Parboiled,Riso,EUR/t,1999-05-13,2026-12-23,1321,1312
+47,Superfino Roma,Riso,EUR/t,1999-05-13,2026-12-23,1321,1304
+48,Superfino Arborio,Riso,EUR/t,1999-05-13,2026-12-23,1321,1312
+49,Girasole integrale (proteine 32% min.),Farine di estrazione,EUR/t,1999-05-13,2012-09-19,643,628
+50,Soja tostata nazionale (prot. 44%),Farine di estrazione,EUR/t,1999-05-13,2026-12-23,1321,1027
+51,Soja tostata estera (prot. 44%),Farine di estrazione,EUR/t,1999-05-13,2026-12-23,1321,1316
+52,"Fieno di prato naturale, sano, asciutto, pressato, stipato",Foraggi e mangimi,EUR/t,1999-05-13,2026-04-08,873,639
+53,"Fieno di erbaio pressato, stipato",Foraggi e mangimi,EUR/t,1999-05-13,2026-04-08,873,719
+54,"Fieno di erba medica, 1° taglio, sano, asciutto, pressato, stipato",Foraggi e mangimi,EUR/t,1999-05-13,2008-05-21,416,356
+55,"Fieno di erba medica, 2° taglio, sano, asciutto, pressato, sparso sul campo e tagli successivi",Foraggi e mangimi,EUR/t,1999-05-13,2005-08-10,304,239
+56,"Paglia di grano da mietitrebbia, pressata, sparsa sul campo",Foraggi e mangimi,EUR/t,1999-05-13,2011-02-02,522,118
+57,"Paglia di grano da mietitrebbia, stipata",Foraggi e mangimi,EUR/t,1999-05-13,2021-06-30,1059,468
+58,"Erba medica disidratata Pellets sfusa, 16% prot.",Foraggi e mangimi,EUR/t,1999-05-13,2026-12-23,1321,421
+59,Polpe esauste di bietole essiccate Pellets (rinfusa),Foraggi e mangimi,EUR/t,1999-05-13,2026-12-23,1321,1306
+60,Polpe esauste di bietole essiccate Pellets (in sacchi),Foraggi e mangimi,EUR/t,1999-05-13,2025-06-11,1247,418
+61,Sorgo uso zootecnico,Foraggi e mangimi,EUR/t,1999-05-13,2026-12-23,1321,38
+62,Girasole 9/2,Semi in natura,EUR/t,1999-05-13,2026-12-23,1321,144
+63,Soja,Semi in natura,EUR/t,1999-05-13,2026-12-23,1321,0
+64,Colza 9/2,Semi in natura,EUR/t,1999-05-13,2026-12-23,1321,22
+65,"Lupini da sovescio, nazionale e/o estera - calo 3-4%",Semi in natura,EUR/t,1999-05-13,2026-12-23,1321,257
+66,Veccia sativa estera - calo 3-4%,Semi in natura,EUR/t,1999-05-13,2016-07-13,827,27
+67,Trifoglio squarroso produzione nazionale - calo 10-15%,Semi in natura,EUR/t,1999-05-13,2018-08-08,924,429
+68,"Erba medica, uso esportazione - calo 15%",Semi in natura certificati,EUR/t,1999-05-13,2018-08-08,924,397
+69,"Erba medica, di varietà - calo 15%",Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,774
+70,Trifoglio violetto di varietà - calo 10%,Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,255
+71,"Trifoglio incarnato, ""precoci"" di varietà - calo 15%",Semi in natura certificati,EUR/t,1999-05-13,2019-07-17,968,87
+72,"Trifoglio incarnato, ""tardivi"" di varietà - calo 15%",Semi in natura certificati,EUR/t,1999-05-13,2019-07-17,968,473
+73,Trifoglio alessandrino di varietà - calo 10%,Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,717
+74,Trifoglio resupinato di varietà - calo 10%,Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,326
+75,"Lojetto italico ""tetraploide"" di varietà - calo 10%",Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,331
+76,"Lojetto italico ""diploide"" di varietà - calo 10%",Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,320
+77,Sulla sguasciata - calo 10%,Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,280
+78,Lupinella in guscio - calo 5%,Semi in natura certificati,EUR/t,1999-05-13,2019-11-13,983,25
+79,Favino di varietà - calo 10%,Semi in natura certificati,EUR/t,1999-05-13,2026-12-23,1321,220
+80,Pisello da foraggio di varietà - calo 15%,Semi in natura certificati,EUR/t,1999-05-13,2019-11-13,983,0
+81,Grano tenero (seconda riproduzione) (non trattato),Semi selezionati,EUR/t,1999-05-13,2006-10-04,360,97
+82,Grano duro (seconda riproduzione) (non trattato),Semi selezionati,EUR/t,1999-05-13,2006-09-27,359,99
+83,Mais da foraggio (a dose per 25.000 semi) (trattamento tradizionale),Semi selezionati,EUR/pz,1999-05-13,2007-02-14,377,27
+84,"Mais ibrido, 2 vie (a dose per 25.000 semi) (trattamento tradizionale) non OGM",Semi selezionati,EUR/pz,1999-05-13,2026-12-23,1321,101
+85,Orzo (seconda riproduzione) (trattato),Semi selezionati,EUR/t,1999-05-13,2007-09-26,406,154
+86,Girasole ibridi (a dose),Semi selezionati,EUR/pz,1999-05-13,2011-02-02,566,101
+87,Girasole oleico (a dose),Semi selezionati,EUR/pz,1999-05-13,2026-12-23,1320,110
+88,Ginestrino,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,0
+89,Colza da seme,Semi selezionati,EUR/t,1999-05-13,2009-09-30,503,86
+90,Colza da foraggio,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,38
+91,Patata tonda di Berlino naz. (prima riproduzione),Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,18
+92,Patata majestic naz. (prima riproduzione),Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,18
+93,Patata estera (comunitaria),Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,31
+94,Avena nazionale di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,18
+95,Avena estera di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,33
+96,Erba medica estera ibrida qualità superiore,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,10
+97,Erba medica naz. di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,728
+98,Erba medica ecotipi,Semi selezionati,EUR/t,1999-05-13,2016-11-30,845,111
+99,Erba medica varietà estere (prima e seconda riproduzione),Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,40
+100,Trifoglio squarroso,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,825
+101,Trifoglio violetto di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,545
+102,"Trifoglio incarnato""precoci"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,481
+103,"Trifoglio incarnato ""tardivi"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,790
+104,Trifoglio alessandrino di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,896
+105,Trifoglio resupinato di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,272
+106,"Lojetto italico naz. ""tetraploide"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,778
+107,"Lojetto italico naz. ""diploide"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,587
+108,"Lojetto italico estero ""tetraploide"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,218
+109,"Lojetto italico estero ""diploide"" di varietà",Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,40
+110,Lojetto Rugidum,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,0
+111,Sulla sgusciata,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,458
+112,Lupinella in guscio,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,508
+113,Lupinella sgusciata,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,451
+114,Veccia vellutata,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,137
+115,Veccia comune estera di varietà,Semi selezionati,EUR/t,1999-05-13,2018-09-12,927,373
+116,Favino di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,259
+117,Pisello da foraggio naz. di varietà,Semi selezionati,EUR/t,1999-05-13,2026-12-23,1321,242
+118,Pisello da foraggio estero di varietà,Semi selezionati,EUR/t,1999-05-13,2019-11-13,983,58
+119,Favino palombino nazionale impurità max 10%,Fave,EUR/t,1999-05-13,2024-07-10,1203,843
+120,Fava estera,Fave,EUR/t,1999-05-13,2006-06-21,347,0
+121,Favetta estera,Fave,EUR/t,1999-05-13,2026-12-23,1321,22
+122,Favino estero,Fave,EUR/t,1999-05-13,2005-10-19,312,80
+123,Patata Avezzano (confezionata),Patate,EUR/t,1999-05-13,2026-12-23,1321,241
+124,Patata provenienza Viterbo (confezionata),Patate,EUR/t,1999-05-13,2026-12-23,1321,1047
+125,Patata provenienze varie (estere),Patate,EUR/t,1999-05-13,2009-04-29,483,2
+126,Patata novella provenienza nazionale (confezionata),Patate,EUR/t,1999-05-13,2006-07-12,350,100
+127,Fagioli Borlotti Vigevano o Lamon,Legumi secchi,EUR/t,1999-05-13,2024-09-25,1212,553
+128,Fagioli Corona,Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,35
+129,"Fagioli Cannellini, prod. Argentina",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,1094
+130,Ceci provenienze diverse cal. 31 e oltre,Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,161
+131,"Ceci cal. 31 e oltre, Turchia",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,30
+132,Ceci cal. Messico giganti,Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,945
+133,"Piselli spezzati, brillanti, nazionali",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,0
+134,"Piselli interi, olandesi, medi",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,0
+135,Lenticchie varie provenienze,Legumi secchi,EUR/t,1999-05-13,2005-10-12,311,279
+136,"Lupini alimentari, grossi",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,338
+137,"Lupini alimentari, medi",Legumi secchi,EUR/t,1999-05-13,2026-12-23,1321,0
+138,Extra vergine d'oliva - Prod. Lazio,Oli > Di oliva,EUR/t,1999-05-13,2026-12-23,1321,1236
+139,Extra vergine d'oliva (prod. Umbria),Oli > Di oliva,EUR/t,1999-05-13,2022-01-19,1085,650
+140,Extra vergine d'oliva (altre provenienze nazionali),Oli > Di oliva,EUR/t,1999-05-13,2026-12-23,1321,1299
+141,Extra vergine d'oliva (provenienza UE),Oli > Di oliva,EUR/t,1999-05-13,2026-12-23,1321,1295
+142,Olio vergine fino a 2 gradi,Oli > Di oliva,EUR/t,1999-05-13,2025-06-11,1247,909
+143,Olio d'oliva,Oli > Di oliva,EUR/t,1999-05-13,2026-12-23,1321,1307
+144,Olio di sansa,Oli > Di oliva,EUR/t,1999-05-13,2026-12-23,1321,1299
+145,Extra vergine d'oliva D.O.P. Sabina,"Oli > Di oliva, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1145
+146,Extra vergine d'oliva,"Oli > Di oliva, confezionato",EUR/L,1999-05-13,2022-02-23,1090,1089
+147,Vergine d'oliva,"Oli > Di oliva, confezionato",EUR/L,1999-05-13,2024-02-07,1182,0
+148,Di oliva,"Oli > Di oliva, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1124
+149,Di sansa d'oliva,"Oli > Di oliva, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1117
+150,Arachide,Oli > Di semi,EUR/t,1999-05-13,2026-12-23,1321,1298
+151,Semi vari,Oli > Di semi,EUR/t,1999-05-13,2025-06-11,1247,1055
+152,Soja,Oli > Di semi,EUR/t,1999-05-13,2026-12-23,1321,1309
+153,Mais,Oli > Di semi,EUR/t,1999-05-13,2026-12-23,1321,1105
+154,Girasole,Oli > Di semi,EUR/t,1999-05-13,2026-12-23,1321,1309
+155,Semi vari o soja,"Oli > Di semi, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1087
+156,Arachide,"Oli > Di semi, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1087
+157,Mais,"Oli > Di semi, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1066
+158,Girasole,"Oli > Di semi, confezionato",EUR/L,1999-05-13,2024-02-07,1182,1087
+159,Frascati,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1318
+160,Colli Albani,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1319
+161,Colli Lanuvini,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1320
+162,Montecompatri - Colonna,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+163,Marino,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+164,Velletri bianco,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+165,Velletri rosso,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+166,Cesanese di Olevano Romano,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+167,Castelli Romani bianco,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+168,Castelli Romani rosso,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+169,Castelli Romani rosato,Vini > DOC e DOP,EUR/1000L,1999-05-13,2026-12-23,1321,1321
+170,Vino bianco del Lazio,Vini > Da tavola,EUR/grado-hL,1999-05-13,2026-12-23,1321,1321
+171,Vino rosso del Lazio,Vini > Da tavola,EUR/grado-hL,1999-05-13,2026-12-23,1321,1321
+172,Vino bianco Abruzzo,Vini > Da tavola,EUR/grado-hL,1999-05-13,2016-03-09,810,265
+173,Vino rosso Abruzzo,Vini > Da tavola,EUR/grado-hL,1999-05-13,2016-03-09,810,265
+174,Vino rosso Puglia,Vini > Da tavola,EUR/grado-hL,1999-05-13,2016-03-09,810,265
+175,Filettoni di Cod 4/7 Norvegia,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,1289
+176,Filettoni di Cod 7 Up Norvegia,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,1289
+177,Filettoni di Ling 4/7 Norvegia,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,949
+178,Filettoni di Ling 7 Up Norvegia,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,866
+179,Filettoni di Brosmer 4/7 Norvegia,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,879
+180,Filettoni di Brosmer 4/7 varie provenienze,Pesce conservato > Baccalà morbidi salinati,EUR/kg,1999-05-13,2026-12-23,1321,624
+181,Gaspe standard choice medium,Pesce conservato > Baccalà secchi,EUR/kg,1999-05-13,2026-12-23,1321,793
+182,Gaspe standard choice small - regular,Pesce conservato > Baccalà secchi,EUR/kg,1999-05-13,2026-12-23,1321,563
+183,Gaspe choice extra large,Pesce conservato > Baccalà secchi,EUR/kg,1999-05-13,2026-12-23,1321,682
+184,Gaspe choice large,Pesce conservato > Baccalà secchi,EUR/kg,1999-05-13,2026-12-23,1321,807
+185,"Norvegiano, A.N. kg. 25, pezz. 41-50",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,87
+186,"Norvegiano, A.N. kg. 25, pezz. 31-40",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,227
+187,"Norvegiano, A.B. kg. 25, pezz. 21-30",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,929
+188,"Norvegiano, A.B. kg. 25, pezz. 16-20",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,1226
+189,"Norvegiano, A.B. kg. 25, pezz. 13-15",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,1242
+190,"Norvegiano, A.B. kg. 25, pezz. 10-12",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,1264
+191,"Spagnolo, A.N. kg. 25, pezz. 30-40",Pesce conservato > Baccalà semisecchi,EUR/kg,1999-05-13,2026-12-23,1321,59
+192,"Tonno estero, kg. 5 lordo 1ªq. (olio d'oliva) - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,472
+193,"Tonno estero, kg. 2,5 lordo 1ª q. - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,445
+194,"Tonno estero, kg.1,730 netto (olio d'oliva) - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,1147
+195,"Tonno lav. Italia, kg. 2,5 lordo 1ª q. - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,100
+196,"Tonno nazionale ed estero, gr. 80 (olio di oliva)",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,1213
+197,"Tonno nazionale ed estero, gr. 160 (olio di oliva)",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,1213
+198,"Sgombri, kg. 3 lordo, prod. Portogallo - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,813
+199,Salmone canadese da ½ lbs,Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,100
+200,Salmone canadese da 1 lbs,Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,100
+201,"Alici salate Sicilia, 11, 5-2 barre - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,151
+202,"Alici salate Sicilia, 11, 5-3 barre - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,7
+203,"Alici salate Sicilia, 11, 5-4 barre - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,0
+204,"Alici salate Spagna, 11, 5-2 AA - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,492
+205,"Alici salate Spagna, 11, 5-3 A - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2025-03-05,1233,306
+206,"Alici salate Spagna, 5, 5-4 B - latta",Pesce conservato > In scatola,EUR/pz,1999-05-13,2026-12-23,1321,669
+207,"Prosciutti Parma, stag. mesi 12-13, da 11-12 ½ kg., marchiato",Salumi,EUR/kg,1999-05-13,2023-01-18,1132,884
+208,"Prosciutti Parma, stag. mesi 12-13, da 9,5 -10,5 kg., marchiato",Salumi,EUR/kg,1999-05-13,2023-01-18,1132,879
+209,"Prosciutti S. Daniele, stag. mesi 12-13, da 9-10 kg.",Salumi,EUR/kg,1999-05-13,2023-01-18,1132,884
+210,"Prosciutti produzione nostrana, stag. mesi 8-9, da 8-9 kg.",Salumi,EUR/kg,1999-05-13,2026-12-23,1321,964
+211,"Prosciutti esteri, stag. mesi 11, da 5-7 kg.",Salumi,EUR/kg,1999-05-13,2026-12-23,1321,1071
+212,"Prosciutti esteri, stag. mesi 6, da 5-6 Kg., sgambati",Salumi,EUR/kg,1999-05-13,2026-12-23,1321,1033
+213,Capocollo stagionato tipo Parma,Salumi,EUR/kg,1999-05-13,2026-12-23,1321,735
+214,Capocollo semistagionato,Salumi,EUR/kg,1999-05-13,2026-12-23,1321,516
+215,"Mortadella Bologna P.S., 1ª qualità",Salumi,EUR/kg,1999-05-13,2026-12-23,1321,735
+216,Mortadella tipo Bologna P.S.,Salumi,EUR/kg,1999-05-13,2011-03-23,573,322
+217,"Salami tipo Fabriano P.S., 1ª qualità",Salumi,EUR/kg,1999-05-13,2008-04-09,432,181
+218,Salami tipo Milano P.S.,Salumi,EUR/kg,1999-05-13,2026-12-23,1321,735
+219,"Salsiccia Napoli, dolce e piccante P.S.",Salumi,EUR/kg,1999-05-13,2026-12-23,1321,697
+220,Parmigiano Reggiano scelto 2003,Formaggi,EUR/kg,1999-05-13,2005-12-28,322,322
+221,Parmigiano Reggiano scelto 2004,Formaggi,EUR/kg,1999-05-13,2007-01-03,371,335
+222,"Grana padano, 12 mesi e oltre, scelto",Formaggi,EUR/kg,1999-05-13,2009-10-21,506,506
+223,"Grana padano, 9-10 mesi, scelto",Formaggi,EUR/kg,1999-05-13,2009-10-21,506,440
+224,"Grana padano, 9-10 mesi, sottoscelto 04",Formaggi,EUR/kg,1999-05-13,2009-10-21,506,61
+225,Provolone (da 2 a 3 mesi) piccante,Formaggi,EUR/kg,1999-05-13,2026-12-23,1321,519
+226,Provolone (da 2 a 3 mesi) dolce,Formaggi,EUR/kg,1999-05-13,2026-12-23,1321,519
+227,"Pecorino romano DOP, prod. Lazio",Formaggi,EUR/kg,1999-05-13,2026-12-23,1321,1068
+228,"Pecorino romano, prod. Lazio, latte pecora, stag. 12 mesi, Italia",Formaggi,EUR/kg,1999-05-13,2009-10-21,506,74
+229,"Pecorino romano, prod. Lazio, latte pecora, stag. 12 mesi 2ª scelta",Formaggi,EUR/kg,1999-05-13,2008-04-23,434,0
+230,"Pecorino romano sardo, esportazione kg. 30-35",Formaggi,EUR/kg,1999-05-13,2013-02-06,661,587
+231,"Pecorino sardo romano, stag. 12 mesi, 1ª scelta 22/25 kg",Formaggi,EUR/kg,1999-05-13,2025-04-09,1238,984
+232,"Pecorino sardo romano, stag. 12 mesi, Italia",Formaggi,EUR/kg,1999-05-13,2011-03-23,573,0
+233,"Pecorino sardo romano, stag. 12 mesi, 2ª scelta",Formaggi,EUR/kg,1999-05-13,2011-03-23,573,551
+234,Caciotta latte di pecora,Formaggi,EUR/kg,1999-05-13,2022-02-09,1088,847
+235,Caciottine latte di vacca importazione,Formaggi,EUR/kg,1999-05-13,2026-12-23,1321,770
+236,Caciotta latte di vacca,Formaggi,EUR/kg,1999-05-13,2026-12-23,1321,988
+237,Caciotta latte di vacca/pecora,Formaggi,EUR/kg,1999-05-13,2022-02-09,1088,811
+238,Polpa in barattolo da gr. 500 (per 24 barattoli),Conserve di pomodoro,EUR/pz,1999-05-13,2026-12-23,1321,1314
+239,"Passata di pomodoro da kg. 0,700 (per 12 bottiglie)",Conserve di pomodoro,EUR/pz,1999-05-13,2026-12-23,1321,1315
+240,"Pomodori pelati, in casse da kg. 1 (per 12 barattoli)",Conserve di pomodoro,EUR/pz,1999-05-13,2026-12-23,1321,1314
+241,"Pomodori pelati, in casse da gr. 500 (per 24 barattoli)",Conserve di pomodoro,EUR/pz,1999-05-13,2026-12-23,1321,1314
+242,"Pomodori pelati, in casse da kg. 3 (per 6 barattoli)",Conserve di pomodoro,EUR/pz,1999-05-13,2026-12-23,1321,1315
+243,"Pepe nero, varie provenienze",Spezie,EUR/t,1999-05-13,2026-12-23,1321,610
+244,"Pepe Tellicherry, extra bold",Spezie,EUR/t,1999-05-13,2026-12-23,1321,677
+245,"Urea 46% (Prilled), comprensivo contributo per la sicurezza alimentare 2%",Fertilizzanti,EUR/t,1999-05-13,2008-11-12,461,454
+246,Nitrato ammonico 26%,Fertilizzanti,EUR/t,1999-05-13,2024-08-07,1207,1200
+247,Perfosfato minerale triplo 46%,Fertilizzanti,EUR/t,1999-05-13,2024-08-07,1207,1056
+248,Fosfato biammonico 18/46%,Fertilizzanti,EUR/t,1999-05-13,2024-08-07,1207,1183
+249,"Concime C.E.E. 11-22-16 ""S"", con potassio da solfato",Fertilizzanti,EUR/t,1999-05-13,2024-08-07,1207,1138
+250,Solfato potassico granulare 50% K2O,Fertilizzanti,EUR/t,1999-05-13,2024-08-07,1207,1101
+251,Solfato di rame 98/99 in confezioni da Kg. 10 - kg. 25,Anticrittogamici,EUR/t,1999-05-13,2024-08-28,1208,376
+252,"Zolfo doppio ventilato - semplice 99,5/100 kg. 25",Anticrittogamici,EUR/t,1999-05-13,2013-02-06,661,266
+253,"Zolfo doppio ventilato-scorrevole 99,5/100 kg.25",Anticrittogamici,EUR/t,1999-05-13,2024-08-28,1208,308
+254,Zolfo ramato 3% kg. 25,Anticrittogamici,EUR/t,1999-05-13,2024-08-28,1208,308
+255,"Tipo 00 (W 300 - P/L 0,55 max.)",Sfarinati,EUR/t,1999-05-20,2026-12-23,1320,1320
+256,"Tipo 00 (W 250 - P/L 0,55 max.)",Sfarinati,EUR/t,1999-05-20,2026-12-23,1320,1320
+257,Extra vergine d'oliva D.O.P. Colli Martani dell'Umbria,"Oli > Di oliva, confezionato",EUR/L,1999-12-30,2022-02-16,1058,1047
+258,Crusca e cruschello di grano tenero,Agricoltura biologica,EUR/t,2000-01-27,2026-12-23,1287,16
+259,Farinaccio di grano tenero,Agricoltura biologica,EUR/t,2000-01-27,2026-12-23,1287,16
+260,Crusca e cruschello di grano duro,Agricoltura biologica,EUR/t,2000-01-27,2026-12-23,1287,28
+261,Farinaccio di grano duro,Agricoltura biologica,EUR/t,2000-01-27,2026-12-23,1287,16
+262,Olio extra vergine di oliva (prod. Lazio) - merce sfusa,Agricoltura biologica,EUR/t,2000-01-27,2026-12-23,1287,599
+263,Olio extra vergine di oliva confezionato bottiglia 1 l,Agricoltura biologica,EUR/L,2000-01-27,2022-02-16,1055,618
+264,Caciotta di latte di pecora - kg.,Agricoltura biologica,EUR/kg,2000-01-27,2026-12-23,1287,679
+265,Caciotta di latte di vacca - kg.,Agricoltura biologica,EUR/kg,2000-01-27,2026-12-23,1287,530
+266,Caciotta di latte vacca/pecora - kg.,Agricoltura biologica,EUR/kg,2000-01-27,2026-12-23,1287,681
+267,Ricotta romana - kg.,Agricoltura biologica,EUR/kg,2000-01-27,2026-12-23,1287,89
+268,"Grano Tenero, p.s. 78/80, umidità 13%",Agricoltura biologica,EUR/t,2000-02-10,2014-07-16,695,217
+269,"Grano Duro, fino, p.s. 80 e oltre, bianc. 35% max, impurità max 4%",Agricoltura biologica,EUR/t,2000-02-10,2006-07-05,313,255
+270,Latte di vacca - 100 litri,Agricoltura biologica,EUR/hL,2000-02-10,2026-12-23,1285,553
+271,Latte ovino - 100 litri,Agricoltura biologica,EUR/hL,2000-02-10,2026-12-23,1285,416
+272,Farina 0 sfusa,Agricoltura biologica,EUR/t,2000-02-17,2026-12-23,1284,14
+273,Farina 00 sfusa,Agricoltura biologica,EUR/t,2000-02-17,2026-12-23,1284,14
+274,Semola sfusa con caratteristiche di legge,Agricoltura biologica,EUR/t,2000-02-17,2026-12-23,1284,27
+275,"Fieno di erba medica 1° taglio asciutto, pressato, stipato",Agricoltura biologica,EUR/t,2000-02-17,2026-12-23,1284,240
+276,"Canadian western red spring n° 1/2, proteine oltre 14% (c.w.r.s.)",Frumenti > Estero,EUR/t,2001-01-25,2026-01-14,1191,1157
+277,Cerveteri bianco,Vini > DOC e DOP,EUR/1000L,2001-02-08,2026-12-23,1236,239
+278,Cerveteri rosso,Vini > DOC e DOP,EUR/1000L,2001-02-08,2026-12-23,1236,239
+279,Ricotta romana DOP,Formaggi,EUR/kg,2001-02-08,2026-12-23,1236,968
+280,Pecorino romano - kg.,Agricoltura biologica,EUR/kg,2001-02-22,2026-12-23,1234,628
+281,Categoria XL - Grandissime: 75 g. e più,Uova > Fresche,EUR/100pz,2001-12-13,2018-10-10,805,674
+282,Categoria L - Grandi: da 63 a 73 g.,Uova > Fresche,EUR/100pz,2001-12-13,2018-10-10,805,674
+283,Categoria M - Medie: da 53 a 63 g.,Uova > Fresche,EUR/100pz,2001-12-13,2018-10-10,805,674
+284,Categoria S - Piccole: meno di 53 g.,Uova > Fresche,EUR/100pz,2001-12-13,2018-10-10,805,674
+285,Uova intere sgusciate in bag 20 Kg. (normali/alta pigmentazione),Uova > Ovoprodotti,EUR/kg,2001-12-13,2018-10-10,805,675
+286,Tuorlo in bag 20 Kg. (normale/alta pigmentazione),Uova > Ovoprodotti,EUR/kg,2001-12-13,2018-10-10,805,675
+287,Albume in bag 20 Kg.,Uova > Ovoprodotti,EUR/kg,2001-12-13,2018-10-10,805,675
+288,Uova intere sgusciate in brick 1 Kg.,Uova > Ovoprodotti,EUR/kg,2001-12-13,2014-01-08,578,0
+289,Tuorlo in brick 1 Kg.,Uova > Ovoprodotti,EUR/kg,2001-12-13,2014-01-08,578,0
+290,Albume in brick 1 Kg.,Uova > Ovoprodotti,EUR/kg,2001-12-13,2014-01-08,578,0
+291,"Solfato ammonico cristallino 20,5%",Fertilizzanti,EUR/t,2002-06-20,2024-08-07,1056,1053
+292,Grano tenero da seme seconda riproduzione,Agricoltura biologica,EUR/t,2002-11-07,2026-12-23,1152,12
+293,Grano duro da seme seconda riproduzione,Agricoltura biologica,EUR/t,2002-11-07,2026-12-23,1151,50
+294,"Grano Duro, mercantile, p.s. inf. 79, bianc. oltre 40%, impurità superiore a 4%",Agricoltura biologica,EUR/t,2003-07-11,2008-07-16,244,94
+295,"Fieno di erba medica 2° taglio asciutto, pressato, sparso sul campo",Agricoltura biologica,EUR/t,2004-07-07,2005-08-10,55,46
+296,Frascati Superiore,Vini > DOC e DOP,EUR/1000L,2004-12-01,2026-12-23,1052,1035
+297,Soja tostata nazionale non OGM,Farine di estrazione,EUR/t,2004-12-22,2026-12-23,1051,407
+298,Soja tostata estera non OGM (prot. 44%),Farine di estrazione,EUR/t,2004-12-22,2020-11-25,763,407
+299,"Duro, proteico, p.s. 80 e oltre, proteine min. 13%, umidità max 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2005-07-13,2009-07-01,193,83
+300,"Duro, proteico, p.s. 80 e oltre, proteine min. 13%, umidità max 12%",Frumenti > Nazionale > Provenienza Centro,EUR/t,2005-07-13,2010-07-07,240,0
+301,"Fieno di erba medica, 2° taglio, sano, asciutto, pressato, stipato e tagli successivi",Foraggi e mangimi,EUR/t,2005-08-31,2006-06-14,42,32
+302,"Paglia di grano da mietitrebbia, pressata, stipata",Foraggi e mangimi,EUR/t,2005-08-31,2018-07-11,199,137
+303,"Fieno di erba medica 2° taglio asciutto, pressato, stipato",Agricoltura biologica,EUR/t,2005-08-31,2026-12-23,1017,70
+304,"Tenero, mercantile p.s. inf. 74/76, umid. 13% (non panificabile)",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2005-09-07,2009-07-15,189,83
+305,"Tenero, mercantile, p.s. inf. 74/76, umid. 13% (non panificabile)",Frumenti > Nazionale > Provenienza Centro,EUR/t,2005-09-07,2009-07-15,189,83
+306,Lenticchie canadesi,Legumi secchi,EUR/t,2005-10-19,2026-12-23,1010,815
+307,Favino estero bianco,Fave,EUR/t,2005-10-26,2026-12-23,1009,45
+308,Parmigiano Reggiano scelto 2005,Formaggi,EUR/kg,2006-01-04,2008-04-09,110,92
+309,"Fieno di prato naturale, sano, asciutto, pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2006-05-24,2020-08-26,187,162
+310,"Fieno di erbaio pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2006-05-24,2020-08-26,138,122
+311,"Fieno di erba medica, 1° taglio, sano, asciutto, pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2006-05-24,2007-06-27,14,14
+312,"Fieno di erba medica, 2° taglio, sano, asciutto, pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2006-06-21,2007-08-01,11,11
+313,"Paglia di grano da mietitrebbia, sparsa sul campo",Foraggi e mangimi,EUR/t,2006-07-05,2020-08-26,9,7
+314,"Favino nazionale bianco, impurità max 10%",Fave,EUR/t,2006-07-05,2024-07-10,855,586
+315,"Duro, fino, p.s. 80 ed oltre, bianc. fino a 25%, volpati 5%, spezzati 5%, c.e. 1+1, umidità 12%, proteine min. 11,5%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2006-07-12,2007-06-20,45,41
+316,"Grano Duro, fino, p.s. 80 e oltre, bianc. 30% max, impurità max 4%",Agricoltura biologica,EUR/t,2006-07-12,2008-07-16,97,25
+317,"Fieno di erba medica, 2° taglio, sano, asciutto, pressato, stipato",Foraggi e mangimi,EUR/t,2006-07-19,2007-10-10,51,42
+318,Patata provenienza nazionale (confezionata),Patate,EUR/t,2006-07-19,2010-04-28,180,129
+319,"Orzo, umidità 13-14%",Agricoltura biologica,EUR/t,2006-07-26,2010-07-14,189,135
+320,"Favino Nazionale, impurità max. 18%",Agricoltura biologica,EUR/t,2006-07-26,2006-11-08,13,13
+321,Granoturco ibrido nazionale non OGM,Agricoltura biologica,EUR/t,2006-08-02,2026-12-23,969,111
+322,Grano duro (seconda riproduzione) (trattato C3),Semi selezionati,EUR/t,2006-10-04,2026-10-28,954,255
+323,Grano tenero (seconda riproduzione) (trattato C3),Semi selezionati,EUR/t,2006-10-11,2026-10-28,953,256
+324,"Prod. Lazio, leggero, p.s. 55/60, umid. 13-14%",Orzo,EUR/t,2006-10-25,2007-06-13,31,24
+325,"Prod. Lazio, pesante, p.s. 62/66, umid. 13-14%",Orzo,EUR/t,2006-10-25,2007-06-13,31,24
+326,"Favino Palombino, impurità max. 18%",Agricoltura biologica,EUR/t,2006-11-15,2023-07-12,793,41
+327,Parmigiano Reggiano scelto 2006,Formaggi,EUR/kg,2007-01-10,2008-10-22,87,87
+328,"Prod. Centro Italia, leggero, p.s. 54/60, umid. 13-14%",Orzo,EUR/t,2007-06-20,2008-06-18,49,43
+329,"Prod. Centro Italia, pesante, p.s. 62/66, umid. 13-14%",Orzo,EUR/t,2007-06-20,2008-06-18,49,43
+330,"Duro, fino, p.s. 80 ed oltre, bianc. fino a 35%, volpati 5%, spezzati 5%, c.e. 1+1, umidità 12%, proteine min. 11%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2007-06-27,2008-06-25,49,46
+331,"Duro, buono mercantile, p.s. 77/79, bianc. fino a 40% max, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2007-06-27,2012-06-27,240,215
+332,"Duro, mercantile, p.s. 74/76, bianc. oltre 50%, volpato oltre 7%, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2007-06-27,2009-07-01,98,39
+333,"Fieno di erba medica, 3° taglio, sano, asciutto, pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2007-08-08,2007-10-10,8,8
+334,Orzo (seconda riproduzione) (trattato C4),Semi selezionati,EUR/t,2007-10-03,2026-10-28,716,263
+335,"Fieno di erba medica, 2° taglio e successivi, sano, asciutto, pressato, stipato",Foraggi e mangimi,EUR/t,2007-10-17,2009-10-14,83,63
+336,"Salami tipo Ungherese P.S., 1ª qualità",Salumi,EUR/kg,2008-04-16,2026-12-23,889,554
+337,Parmigiano Reggiano scelto 2007,Formaggi,EUR/kg,2008-04-16,2010-02-24,89,87
+338,Prosciutto di Norcia DOP 9/10 kg.,Salumi,EUR/kg,2008-05-07,2025-03-26,801,412
+339,Prosciutto Toscano DOP 9/10 kg.,Salumi,EUR/kg,2008-05-07,2026-12-23,886,450
+340,Fiore Sardo DOP,Formaggi,EUR/kg,2008-05-07,2026-12-23,886,408
+341,"Fieno di erba medica, 1° taglio, sano, asciutto, pressato",Foraggi e mangimi,EUR/t,2008-05-28,2009-05-20,48,44
+342,"Prod. Centro Italia, leggero, p.s. 59/64, umid. 13-14%",Orzo,EUR/t,2008-06-25,2009-06-17,48,15
+343,"Prod. Centro Italia, pesante, p.s. 67/69, umid. 13-14%",Orzo,EUR/t,2008-06-25,2009-06-17,48,43
+344,"Duro, fino, p.s. 79/80, bianc. fino a 30%, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2008-07-02,2010-07-07,96,52
+345,"Duro, altri usi",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2008-07-23,2009-07-15,48,5
+346,"Grano Duro, fino, p.s. 80 e oltre, bianc. 30% max, impurità max 4%, spezzati max 6%",Agricoltura biologica,EUR/t,2008-07-23,2010-07-14,94,35
+347,"Grano Duro, mercantile, p.s. inf. 79, bianc. oltre 50%, impurità superiore a 4%, spezzati superiore a 6%",Agricoltura biologica,EUR/t,2008-07-23,2009-07-08,47,35
+348,Olio extra vergine di oliva confezionato (prod. Centro) bottiglia 1 l,Agricoltura biologica,EUR/L,2008-10-01,2022-02-16,635,108
+349,Orzo (seconda riproduzione) (trattato C3),Semi selezionati,EUR/t,2008-10-15,2012-10-17,191,86
+350,Parmigiano Reggiano scelto 2008,Formaggi,EUR/kg,2008-10-29,2011-03-16,114,114
+351,"Urea 46%, granulare, comprensivo contributo per la sicurezza alimentare 2%",Fertilizzanti,EUR/t,2008-11-19,2024-08-07,746,742
+352,Patata provenienze varie,Patate,EUR/t,2009-05-06,2026-12-23,838,499
+353,"Fieno di erba medica, 1° taglio, sano, asciutto, sparso sul campo",Foraggi e mangimi,EUR/t,2009-05-27,2015-09-09,78,71
+354,"Prod. Centro Italia, leggero, p.s. 58/62, umid. 13-14%",Orzo,EUR/t,2009-06-24,2015-06-17,96,87
+355,"Prod. Centro Italia, pesante, p.s. 65/67, umid. 13-14%",Orzo,EUR/t,2009-06-24,2010-06-30,48,44
+356,"Fieno di erba medica, 2° taglio e successivi, sano, asciutto, pressato, sparso sul campo",Foraggi e mangimi,EUR/t,2009-06-24,2009-10-07,14,14
+357,"Duro, mercantile, slavato, p.s. 74/76, umidità 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-07-08,2010-07-07,47,42
+358,"Duro, fino, p.s. 80 e oltre, umidità max 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-07-15,2009-08-26,5,0
+359,"Grano Duro, mercantile, p.s. 74/76, bianc. oltre 50%, impurità superiore a 4%, spezzati superiore a 6%",Agricoltura biologica,EUR/t,2009-07-15,2011-06-22,93,82
+360,"Tenero, mercantile p.s. 74/76, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-07-22,2010-07-07,45,42
+361,"Duro, p.s. fino a 73, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-07-22,2011-07-06,93,33
+362,"Tenero, mercantile, p.s. 74/76, umid. 13%",Frumenti > Nazionale > Provenienza Centro,EUR/t,2009-07-22,2010-07-07,45,0
+363,"Tenero, non panificabile, p.s. inf. 73",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-07-29,2010-07-07,44,0
+364,"Tenero, non panificabile, p.s. inf. a 73",Frumenti > Nazionale > Provenienza Centro,EUR/t,2009-07-29,2010-07-07,44,0
+365,"Duro, fino, p.s. 79/80, bianc. fino a 30%, umidità max 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2009-09-02,2010-07-07,41,37
+366,Colza da seme (confezione 1.500.000 semi),Semi selezionati,EUR/pz,2009-10-07,2026-12-23,818,41
+367,"Fieno di erba medica, 1° taglio, sano, asciutto, stipato",Foraggi e mangimi,EUR/t,2009-10-14,2014-06-04,74,51
+368,Extra vergine d'oliva (provenienza extra UE),Oli > Di oliva,EUR/t,2009-10-14,2025-06-11,743,175
+369,"Fieno di erba medica, 2° taglio e successivi, sano, asciutto, stipato",Foraggi e mangimi,EUR/t,2009-10-21,2012-06-13,105,80
+370,"Grana padano, 16 mesi e oltre, scelto",Formaggi,EUR/kg,2009-10-28,2023-01-18,626,378
+371,"Grana padano, 10-12 mesi, scelto",Formaggi,EUR/kg,2009-10-28,2023-01-18,626,378
+372,"Grana padano, 20 mesi, riserva",Formaggi,EUR/kg,2009-10-28,2026-12-23,815,504
+373,"Parmigiano Reggiano scelto, 30 mesi",Formaggi,EUR/kg,2009-11-04,2022-02-09,581,340
+374,Parmigiano Reggiano scelto 2009,Formaggi,EUR/kg,2010-03-03,2012-02-29,97,97
+375,Patata provenienza Sicilia (confezionata),Patate,EUR/t,2010-05-05,2026-04-29,759,11
+376,Fieno di erbaio pressato,Foraggi e mangimi,EUR/t,2010-06-09,2026-09-30,137,118
+377,"Fieno di erba medica, 1° taglio, sano, asciutto",Foraggi e mangimi,EUR/t,2010-06-09,2015-09-23,95,82
+378,"Prod. Centro Italia, leggero, p.s. 60/63, umid. 13-14%",Orzo,EUR/t,2010-07-07,2013-06-26,142,110
+379,"Prod. Centro Italia, pesante, p.s. 65/68, umid. 13-14%",Orzo,EUR/t,2010-07-07,2013-06-26,142,111
+380,"Tenero, mercantile p.s. 75/77, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2010-07-14,2019-07-03,94,89
+381,"Tenero, non panificabile, p.s. inf. 74",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2010-07-14,2013-07-03,142,46
+382,"Duro, fino, p.s. min. 80, bianc. fino a 35%, umidità max 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2010-07-14,2012-06-27,95,90
+383,"Duro, mercantile, p.s. 74/76, bianc. fino a 50%, umidità 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2010-07-14,2011-07-06,48,39
+384,"Grano Duro, fino, p.s. 78 e oltre, bianc. 40% max, impurità max 4%, spezzati max 6%",Agricoltura biologica,EUR/t,2010-07-21,2014-07-16,93,70
+385,"Orzo, p.s. 64/68, umidità 13-14%",Agricoltura biologica,EUR/t,2010-07-21,2013-07-24,144,126
+386,Superfino Carnaroli,Riso,EUR/t,2010-09-08,2026-12-23,776,766
+387,Girasole alto oleico (a dose),Semi selezionati,EUR/pz,2011-02-16,2026-12-23,754,23
+388,Parmigiano Reggiano scelto 2010,Formaggi,EUR/kg,2011-03-23,2012-02-29,46,46
+389,Bresaola punta d'anca,Salumi,EUR/kg,2011-04-06,2026-12-23,747,412
+390,Asiago mezzano,Formaggi,EUR/kg,2011-04-06,2026-12-23,747,414
+391,Fiordilatte di vacca - provenienza Lazio,Formaggi,EUR/kg,2011-04-06,2026-12-23,747,414
+392,Mozzarella di bufala campana - provenienza Lazio,Formaggi,EUR/kg,2011-04-06,2022-02-09,514,273
+393,"Prosciutti esteri. stag. mesi 6, da 5-6 kg, squadrati",Salumi,EUR/kg,2011-05-04,2026-12-23,743,453
+394,"Tenero, buono mercantile, p.s. 79/80, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2011-07-06,2014-07-02,143,132
+395,"Tenero, mercantile p.s. 77/78, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2011-07-06,2018-07-04,190,131
+396,"Fieno di erba medica, 2° taglio e successivi, sano, asciutto, sul campo",Foraggi e mangimi,EUR/t,2011-07-06,2011-12-14,22,22
+397,"Paglia di grano da mietitrebbia, pressata, sul campo",Foraggi e mangimi,EUR/t,2011-07-06,2013-03-20,81,55
+398,"Grano Duro, fino, p.s. 80 e oltre, bianc. 40% max, impurità max 4%, spezzati max 6%",Agricoltura biologica,EUR/t,2011-07-06,2013-07-24,98,83
+399,"Grano Duro, mercantile, p.s. 77/79, bianc. oltre 50%, impurità superiore a 4%, spezzati superiore a 6%",Agricoltura biologica,EUR/t,2011-07-06,2013-07-24,98,42
+400,"Duro, mercantile, p.s. 77/79, umidità 13%, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2011-07-13,2013-07-03,94,11
+401,Parmigiano Reggiano oltre 18 mesi,Formaggi,EUR/kg,2012-03-07,2026-12-23,703,370
+402,Parmigiano Reggiano oltre 24 mesi,Formaggi,EUR/kg,2012-03-07,2026-12-23,703,454
+403,"Fieno di prato naturale, sano, asciutto, pressato, sul campo",Foraggi e mangimi,EUR/t,2012-05-16,2024-09-25,154,122
+404,"Fieno di erbaio pressato, sul campo",Foraggi e mangimi,EUR/t,2012-05-16,2024-09-25,126,126
+405,"Fieno di erba medica, 1° taglio, sano, asciutto, sul campo",Foraggi e mangimi,EUR/t,2012-05-16,2013-09-11,54,54
+406,"Fieno di erba medica, 2° taglio, sano, asciutto, sparso sul campo",Foraggi e mangimi,EUR/t,2012-06-20,2015-09-09,92,80
+407,"Duro, fino, p.s. min. 80, bianc. fino a 30%, umidità max 12%, proteine min. 12",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2012-07-04,2013-07-03,47,43
+408,"Duro, buono mercantile, p.s. 77/79, bianc. fino a 35% max, umidità 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2012-07-04,2013-07-03,47,43
+409,Girasole integrale (proteine 28% min.),Farine di estrazione,EUR/t,2012-09-26,2013-07-03,38,35
+410,"Urea 46%, prilled, comprensivo contributo per la sicurezza alimentare 2%",Fertilizzanti,EUR/t,2013-02-13,2024-08-07,546,119
+411,"Fieno di erba medica, 2° taglio, sano, asciutto, stipato",Foraggi e mangimi,EUR/t,2013-03-27,2014-06-25,52,36
+412,"Prod. Centro Italia, leggero, p.s. 59/63, umid. 13-14%",Orzo,EUR/t,2013-07-03,2014-06-18,47,44
+413,"Prod. Centro Italia, pesante, p.s. 64/66, umid. 13-14%",Orzo,EUR/t,2013-07-03,2014-06-18,47,44
+414,"Fieno di erba medica, 2° taglio, sano, asciutto, sul campo",Foraggi e mangimi,EUR/t,2013-07-03,2013-09-11,9,9
+415,"Tenero, non panificabile",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-10,2014-07-02,48,44
+416,"Duro, fino, p.s. min. 80, bianc. fino a 30%, umidità max 12%, proteine min. 12, pre pioggia",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-10,2015-07-01,96,43
+417,"Duro, buono mercantile, p.s. 77/79, umidità 12%, volpato max 5%, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-10,2013-07-17,2,0
+418,"Duro, mercantile, p.s. 74/76, umidità 13%, slavato, volpato oltre 5%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-10,2013-07-17,2,0
+419,Girasole integrale (proteine 28% min.) pellet,Farine di estrazione,EUR/t,2013-07-10,2026-12-23,640,636
+420,"Paglia di grano da mietitrebbia, pressata",Foraggi e mangimi,EUR/t,2013-07-17,2019-07-03,151,66
+421,"Duro, buono mercantile, p.s. 76/78, umidità 12%, volpato max 8%, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-24,2014-07-02,46,41
+422,"Duro, mercantile, p.s. 73/75, umidità 13%, slavato, volpato oltre 8%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-24,2014-07-02,46,0
+423,"Duro, p.s. inferiore a 73 (altri usi)",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2013-07-24,2014-07-02,46,0
+424,"Triticale, p.s. 65/70",Avena e triticale,EUR/t,2013-07-31,2026-12-23,637,115
+425,"Grano Duro, mercantile, p.s. 75/78, bianc. oltre 50%, impurità superiore a 4%, spezzati superiore a 6%",Agricoltura biologica,EUR/t,2013-07-31,2014-07-16,47,27
+426,"Orzo, p.s. 60/64, umidità 13-14%",Agricoltura biologica,EUR/t,2013-07-31,2014-07-16,47,27
+427,Ibrido nazionale aflatossine max 5,Granturco,EUR/t,2013-08-28,2026-12-23,635,635
+428,Patata dell'Alto Viterbese I.G.P.,Patate,EUR/t,2013-11-06,2016-11-16,147,36
+429,"Prod. Centro Italia, pesante, p.s. 63/65, umid. 13-14%",Orzo,EUR/t,2014-06-25,2015-06-17,48,43
+430,"Tenero, buono mercantile, p.s. 78/80, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2015-07-01,48,43
+431,"Tenero, mercantile p.s. 76/77, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2017-06-21,95,87
+432,"Tenero, non panificabile, p.s. min. 70",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2015-07-01,48,43
+433,"Duro, buono mercantile, p.s. 77/78, umidità 13%, prot. min. 11, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2015-07-01,48,42
+434,"Duro, mercantile, p.s. 74/76, umidità 13%, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2015-07-01,48,42
+435,"Duro, p.s. min. 70, slavato",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2014-07-09,2015-07-01,48,26
+436,"Grano Tenero, p.s. 75/77, umidità 13%",Agricoltura biologica,EUR/t,2014-07-23,2015-07-01,46,26
+437,"Grano Duro, fino, p.s. 76/77, slavato",Agricoltura biologica,EUR/t,2014-07-23,2015-07-01,46,29
+438,"Grano Duro, mercantile, p.s. 73/75, slavato",Agricoltura biologica,EUR/t,2014-07-23,2015-07-01,46,29
+439,"Orzo, p.s. 60/62, umidità 13-14%",Agricoltura biologica,EUR/t,2014-07-23,2026-12-23,590,188
+440,"Fieno di prato naturale, sano, asciutto, pressato",Foraggi e mangimi,EUR/t,2015-05-27,2026-09-30,58,52
+441,"Prod. Centro Italia, leggero, p.s. 59/63, umid. max 13%",Orzo,EUR/t,2015-06-24,2016-06-22,50,44
+442,"Prod. Centro Italia, pesante, p.s. 64 e oltre, umid. max 13%",Orzo,EUR/t,2015-06-24,2026-12-23,409,378
+443,"Tenero, fino, p.s. 80 e oltre, umid. min. 12%, prot. 13, p/l max 0,7",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2024-06-26,424,91
+444,"Tenero, buono mercantile, p.s. min 80, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2016-06-22,48,45
+445,"Tenero, mercantile p.s. 78/80, umid. 13%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2016-06-22,48,45
+446,"Tenero, non panificabile, p.s. min. 75",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2018-07-04,142,45
+447,"Duro, fino, p.s. min. 80, bianc. max 25%, umidità max 12%, proteine 12 e oltre",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2016-06-22,48,44
+448,"Duro, buono mercantile, p.s. 78/80, umidità 13%, prot. min. 10/11",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2016-06-22,48,44
+449,"Duro, mercantile, p.s. 77/80, umidità 13%, prot. 9/10",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2016-06-22,48,13
+450,"Duro, p.s. min. 70",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2015-07-08,2018-07-04,142,0
+451,"Grano Tenero, p.s. oltre 77, umidità 13%",Agricoltura biologica,EUR/t,2015-07-08,2018-07-25,145,68
+452,"Grano Duro, fino, p.s. 78/80",Agricoltura biologica,EUR/t,2015-07-08,2018-07-25,145,114
+453,"Grano Duro, mercantile, p.s. 77/78",Agricoltura biologica,EUR/t,2015-07-08,2018-07-25,145,29
+454,"Fieno di erba medica, 2° taglio, sano, asciutto",Foraggi e mangimi,EUR/t,2015-09-16,2015-09-23,2,2
+455,"Fieno di erba medica, 1° taglio, sano, stipato",Foraggi e mangimi,EUR/t,2015-09-30,2026-12-23,252,178
+456,"Fieno di erba medica, 2° taglio, sano, stipato",Foraggi e mangimi,EUR/t,2015-09-30,2026-12-23,275,220
+457,Roma bianco,Vini > DOC e DOP,EUR/1000L,2016-03-16,2026-12-23,511,511
+458,Roma rosso,Vini > DOC e DOP,EUR/1000L,2016-03-16,2026-12-23,511,511
+459,"Fieno di prato naturale, sano, asciutto, pressato, in campo",Foraggi e mangimi,EUR/t,2016-05-18,2025-09-17,37,37
+460,"Fieno di erba medica, 1° taglio, sano, in campo",Foraggi e mangimi,EUR/t,2016-05-18,2017-08-30,23,23
+461,"Fieno di erbaio pressato, in campo",Foraggi e mangimi,EUR/t,2016-06-01,2025-09-17,35,35
+462,"Tenero, buono mercantile, p.s. min 80, umid. 13%, prot. 12 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2016-07-06,2018-07-04,94,86
+463,"Duro, fino, p.s. min. 80, bianc. max 35%, umidità max 12%, proteine 12 e oltre",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2016-07-06,2017-06-21,47,44
+464,"Duro, buono mercantile, p.s. 79/80, umidità 13%, prot. 11, bianc. 40% max",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2016-07-06,2018-07-04,94,44
+465,"Duro, mercantile, p.s. 77/80, umidità 13%, prot. 9/10, bianc. 50% e oltre",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2016-07-06,2018-07-04,94,0
+466,"Prod. Centro Italia, leggero, p.s. 60/64, umid. max 13%",Orzo,EUR/t,2016-07-06,2017-06-14,46,44
+467,"Prod. Centro Italia, pesante, p.s. 65 e oltre, umid. max 13%",Orzo,EUR/t,2016-07-06,2017-06-14,46,44
+468,"Fieno di erba medica, 2° taglio, sano, in campo",Foraggi e mangimi,EUR/t,2016-07-06,2017-08-30,17,13
+469,"Paglia di grano da mietitrebbia, pressata, in campo",Foraggi e mangimi,EUR/t,2016-07-06,2017-08-30,13,13
+470,Veccia sativa nazionale - calo 10%,Semi in natura,EUR/t,2016-07-20,2018-08-08,97,53
+471,Patata dell'Alto Viterbese I.G.P. (confezionata),Patate,EUR/t,2016-11-23,2026-12-23,478,326
+472,Erba medica uso esportazione,Semi selezionati,EUR/t,2016-12-07,2026-12-23,476,51
+473,"Prod. Centro Italia, leggero, p.s. 60/65, umid. max 13%",Orzo,EUR/t,2017-06-21,2018-06-27,47,43
+474,"Prod. Centro Italia, pesante, p.s. 66 e oltre, umid. max 13%",Orzo,EUR/t,2017-06-21,2018-06-27,47,43
+475,"Duro, fino, p.s. min. 80, bianc. max 25%, umidità max 12%, proteine 12/13",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2017-06-28,2018-07-04,47,42
+476,"Duro proteico, p.s. min. 80, bianc. max 20%, umidità 12%, prot. min. 14",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2017-07-12,2026-03-25,410,39
+477,"Fieno di erba medica, 1° taglio, sano",Foraggi e mangimi,EUR/t,2018-05-30,2018-10-17,19,19
+478,"Prod. Centro Italia, leggero, p.s. fino a 59, umid. max 13%",Orzo,EUR/t,2018-07-04,2026-12-23,359,42
+479,"Prod. Centro Italia, leggero, p.s. 60/63, umid. max 13%",Orzo,EUR/t,2018-07-04,2026-12-23,359,287
+480,"Tenero, buono mercantile, p.s. 78/80, umid. 13%, prot. 12 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2019-07-10,48,43
+481,"Tenero, non panificabile, p.s. 70/74",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2024-06-26,282,181
+482,"Duro, fino, p.s. min. 78, bianc. max 35%, umidità max 12%, proteine min. 12, volpato max 8%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2019-07-03,47,42
+483,"Duro, buono mercantile, p.s. 75/77, umidità 13%, prot. 12, bianc. 40% max, volpato max 10%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2019-07-10,48,42
+484,"Duro, mercantile, p.s. 74/75, umidità 13%, volpato max 12%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2020-07-08,96,67
+485,"Duro, p.s. 68/73",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2018-07-11,2019-07-10,48,16
+486,"Fieno di erba medica, 2° taglio, sano",Foraggi e mangimi,EUR/t,2018-07-18,2020-06-24,14,12
+487,"Grano Tenero, panificabile, p.s. min. 77, umidità 13%",Agricoltura biologica,EUR/t,2018-08-01,2019-07-24,47,40
+488,"Grano Duro, fino, p.s. min. 78, prot. 12",Agricoltura biologica,EUR/t,2018-08-01,2020-07-08,93,76
+489,"Grano Duro, mercantile, p.s. min. 76, prot. 11",Agricoltura biologica,EUR/t,2018-08-01,2023-07-05,234,76
+490,"Erba medica, uso esportazione - calo 15%",Semi in natura,EUR/t,2018-08-29,2026-12-23,397,199
+491,Veccia sativa nazionale - calo 10%,Semi in natura certificati,EUR/t,2018-08-29,2026-12-23,397,259
+492,Trifoglio squarroso produzione nazionale - calo 10-15%,Semi in natura certificati,EUR/t,2018-08-29,2019-07-10,43,28
+493,Veccia comune nazionale di varietà,Semi selezionati,EUR/t,2018-09-19,2026-12-23,394,279
+494,Olio vergine (provenienza nazionale),Oli > Di oliva,EUR/t,2019-05-29,2026-12-23,361,95
+495,"Fieno di erba medica, 1° taglio, sano, sparso sul campo",Foraggi e mangimi,EUR/t,2019-06-19,2020-08-26,21,21
+496,"Tenero, mercantile p.s. 77/79, umid. 13%, prot. 11 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2019-07-10,2023-06-28,189,157
+497,"Duro, fino, p.s. min. 80, bianc. max 25%, umidità max 12%, proteine min. 12, volpato 4-5%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2019-07-10,2022-06-15,140,128
+498,"Paglia di grano da mietitrebbia, in campo",Foraggi e mangimi,EUR/t,2019-07-10,2019-08-28,6,6
+499,"Tenero, buono mercantile, p.s. 80 e oltre, umid. 13%, prot. 12,5 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2019-07-17,2026-12-23,354,246
+500,"Duro, buono mercantile, p.s. 77/79, umidità 13%, prot. 12, bianc. 30% max, volpato 6-7",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2019-07-17,2020-07-01,47,42
+501,"Duro, p.s. 68/73, volpato oltre 15",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2019-07-17,2022-06-15,139,24
+502,"Fieno di erba medica, 2° taglio, sano, sparso sul campo",Foraggi e mangimi,EUR/t,2019-07-17,2020-08-26,12,12
+503,Trifoglio squarroso produzione nazionale - calo 10%,Semi in natura certificati,EUR/t,2019-07-17,2026-12-23,354,250
+504,"Trifoglio incarnato, ""precoci"" di varietà - calo 10%",Semi in natura certificati,EUR/t,2019-07-24,2026-12-23,353,245
+505,"Trifoglio incarnato, ""tardivi"" di varietà - calo 10%",Semi in natura certificati,EUR/t,2019-07-24,2026-12-23,353,214
+506,"Grano Tenero, p.s. min. 76, umidità 13%",Agricoltura biologica,EUR/t,2019-07-31,2024-06-26,232,138
+507,"Grano Tenero, p.s. 73-75, umidità 13%",Agricoltura biologica,EUR/t,2019-07-31,2024-06-26,232,79
+508,Lupinella in guscio - calo 10%,Semi in natura certificati,EUR/t,2019-11-20,2026-12-23,338,220
+509,Pisello da foraggio di varietà - calo 10%,Semi in natura certificati,EUR/t,2019-11-20,2026-12-23,338,218
+510,Pisello proteico di varietà - calo 10%,Semi in natura certificati,EUR/t,2019-11-20,2026-12-23,338,218
+511,Pisello proteico di varietà,Semi selezionati,EUR/t,2019-11-20,2026-12-23,338,242
+512,Paglia di grano da mietitrebbia,Foraggi e mangimi,EUR/t,2020-06-17,2020-06-24,2,0
+513,"Duro, buono mercantile, p.s. 78/80, umidità 13%, prot. 11,5, bianc. 30% max, volpato 6-7",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2020-07-08,2021-06-30,47,39
+514,"Duro, mercantile, p.s. 74/76, umidità 13%, volpato max 6-7, prot. 11,5-12, bianc. max 40%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2020-07-15,2022-06-15,91,8
+515,"Grano Duro, fino, p.s. min. 78, prot. 11,5",Agricoltura biologica,EUR/t,2020-07-15,2023-07-05,141,110
+516,Ibrido estero aflatossine max 5,Granturco,EUR/t,2020-09-02,2026-12-23,301,301
+517,"Seme di erba medica in natura di varietà norma UE, calo 15%",Agricoltura biologica,EUR/t,2020-09-23,2024-08-28,185,112
+518,Soja tostata estera decorticata (prot. min. 46%),Farine di estrazione,EUR/t,2020-12-02,2026-12-23,288,288
+519,"Fieno di erba medica, 1° taglio, sano, sul campo",Foraggi e mangimi,EUR/t,2021-06-09,2021-09-01,11,11
+520,"Fieno di erba medica, 2° taglio, sano, sul campo",Foraggi e mangimi,EUR/t,2021-06-30,2021-09-01,8,8
+521,"Duro, buono mercantile, p.s. min. 80, umidità 13%, prot. min. 11, bianc. 30%, volpato 4-5",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2021-07-07,2022-06-15,45,34
+522,"Paglia di grano pressata, sul campo",Foraggi e mangimi,EUR/t,2021-07-07,2021-09-01,7,7
+523,"Paglia di grano, stipata",Foraggi e mangimi,EUR/t,2021-07-07,2026-12-23,260,154
+524,Semola rimacinata per panificazione in sacchi,Sfarinati,EUR/t,2021-09-15,2026-12-23,252,252
+525,Extra vergine d'oliva I.G.P. Roma,Oli > Di oliva,EUR/t,2021-09-22,2026-12-23,251,204
+526,Olio extra vergine di oliva I.G.P. Roma - merce sfusa,Agricoltura biologica,EUR/t,2021-10-13,2026-12-23,248,154
+527,Extra vergine d'oliva D.O.P. Sabina,Oli > Di oliva,EUR/t,2022-01-26,2026-12-23,236,191
+528,"Parmigiano Reggiano scelto, 36 mesi",Formaggi,EUR/kg,2022-02-16,2023-01-18,44,37
+529,"Caciotta latte di pecora, stag. 30 - 60 gg",Formaggi,EUR/kg,2022-02-16,2026-12-23,233,141
+530,"Caciotta latte di vacca/pecora, stag. 30 - 45 gg",Formaggi,EUR/kg,2022-02-16,2026-12-23,233,141
+531,Mozzarella di bufala campana DOP - provenienza Lazio,Formaggi,EUR/kg,2022-02-16,2026-12-23,233,141
+532,Extra vergine d'oliva I.G.P. Roma,"Oli > Di oliva, confezionato",EUR/L,2022-02-23,2024-02-07,93,67
+533,Olio extra vergine di oliva I.G.P. Roma e D.O.P. Sabina confezionato bottiglia 1 l,Agricoltura biologica,EUR/L,2022-02-23,2024-02-14,94,67
+534,Olio extra vergine di oliva confezionato (prod. Lazio) bottiglia 1 l,Agricoltura biologica,EUR/L,2022-02-23,2024-02-14,94,67
+535,Extra vergine d'oliva - Prod. Lazio,"Oli > Di oliva, confezionato",EUR/L,2022-03-02,2024-02-07,92,66
+536,"Fieno di erba medica, 1° taglio, sano, pressato, sul campo",Foraggi e mangimi,EUR/t,2022-05-18,2024-09-25,61,61
+537,"Fieno di erba medica, 2° taglio, sano, pressato, sul campo",Foraggi e mangimi,EUR/t,2022-05-18,2024-09-25,55,47
+538,"Duro, fino, p.s. min. 80, bianc. max 20%, umidità max 12%, proteine min. 12",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2022-06-22,2023-06-28,49,44
+539,"Duro, buono mercantile, p.s. min. 77/79, umidità 12%, prot. min. 12, bianc. 30%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2022-06-22,2023-06-28,49,45
+540,"Duro, mercantile, p.s. 74/76, umidità 12%, bianc. max 40%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2022-06-22,2023-06-28,49,18
+541,"Duro, p.s. 70/73",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2022-06-22,2023-06-28,49,0
+542,"Paglia di grano pressata, in campo",Foraggi e mangimi,EUR/t,2022-07-06,2023-09-27,59,36
+543,Seme di erba medica selezionata norma UE,Agricoltura biologica,EUR/t,2022-09-14,2024-08-28,93,72
+544,"Fieno di erba medica, 1° taglio, sano, pressato, stipato",Foraggi e mangimi,EUR/t,2023-01-25,2026-04-08,110,85
+545,"Fieno di erba medica, 2° taglio, sano, pressato, stipato",Foraggi e mangimi,EUR/t,2023-01-25,2026-06-10,125,100
+546,"Prosciutti Parma, stag. oltre 12 mesi, da 11-12 ½ kg., marchiato",Salumi,EUR/kg,2023-01-25,2026-12-23,189,101
+547,"Prosciutti Parma, stag. oltre 12 mesi, da 9,5 -10,5 kg., marchiato",Salumi,EUR/kg,2023-01-25,2026-12-23,189,186
+548,"Prosciutti S. Daniele, stag. 16 mesi, da 9-10 kg.",Salumi,EUR/kg,2023-01-25,2026-12-23,189,186
+549,"Parmigiano Reggiano scelto, oltre 30 mesi",Formaggi,EUR/kg,2023-01-25,2026-12-23,189,188
+550,"Grana padano, 14-16 mesi, scelto",Formaggi,EUR/kg,2023-01-25,2026-12-23,189,188
+551,"Grana padano, 10 mesi, scelto",Formaggi,EUR/kg,2023-01-25,2026-12-23,189,188
+552,"Tenero, mercantile p.s. 76/78, umid. 13%, prot. 11 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-05,2024-06-26,46,40
+553,"Duro, fino, p.s. min. 80, bianc. max 30%, umidità max 12%, proteine min. 12, volp. 6%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-05,2024-06-26,46,42
+554,"Duro, buono mercantile, p.s. min. 77/78, umidità 12%, prot. min. 12, slavato, volp. 8%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-05,2023-07-05,1,0
+555,"Duro, mercantile, p.s. 74/76, umidità 12%, slavato, volp. 8%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-05,2023-07-05,1,0
+556,"Duro, p.s. 68/72",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-05,2025-06-25,94,42
+557,"Duro, buono mercantile, p.s. min. 77/78, umidità 12%, prot. min. 12, slavato, volp. 6%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-12,2024-06-26,45,42
+558,"Duro, mercantile, p.s. 74/76, umidità 12%, slavato, volp. 6%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2023-07-12,2024-06-26,45,42
+559,"Prod. Centro Italia, leggero, p.s. fino a 57, umid. max 13%",Orzo,EUR/t,2023-07-12,2024-06-19,44,41
+560,"Prod. Centro Italia, leggero, p.s. 58/62, umid. max 13%",Orzo,EUR/t,2023-07-12,2024-06-19,44,41
+561,"Prod. Centro Italia, pesante, p.s. 63 e oltre, umid. max 13%",Orzo,EUR/t,2023-07-12,2024-06-19,44,41
+562,"Grano Duro, fino, p.s. 76/78, prot. 11,5",Agricoltura biologica,EUR/t,2023-07-12,2023-07-12,1,0
+563,"Grano Duro, mercantile, p.s. 74/76, prot. 11",Agricoltura biologica,EUR/t,2023-07-12,2023-07-12,1,0
+564,"Grano Duro, fino, p.s. 75/76, prot. 11,5",Agricoltura biologica,EUR/t,2023-07-19,2024-06-26,44,40
+565,"Grano Duro, mercantile, p.s. 73/74, prot. 11",Agricoltura biologica,EUR/t,2023-07-19,2024-06-26,44,41
+566,"Favino, impurità max. 18%",Agricoltura biologica,EUR/t,2023-07-19,2026-12-23,164,24
+567,"Paglia di grano, sparsa su campo",Foraggi e mangimi,EUR/t,2023-10-04,2026-12-23,155,29
+568,"Tenero, fino, p.s. 80 e oltre, umid. min. 12%, prot. 13,5, p/l max 0,7",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2026-12-23,120,20
+569,"Tenero, mercantile p.s. 78/80, umid. 13%, prot. 11,5 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2026-12-23,120,111
+570,"Tenero, non panificabile, p.s. 72/76",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2025-06-25,48,43
+571,"Duro, fino, p.s. min. 80, bianc. max 30%, umidità max 12%, proteine min. 12, volp. 4%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2026-03-25,83,79
+572,"Duro, buono mercantile, p.s. min. 80, bianc. max 30% umidità 12%, prot. min. 11, volp. 4%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2026-03-25,83,79
+573,"Duro, mercantile, p.s. min. 80, bianc. max 40%, umidità 12%, prot. min. 10, volp. 4%",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2024-07-03,2026-03-25,83,50
+574,"Grano Tenero, p.s. min. 78, umidità 13%",Agricoltura biologica,EUR/t,2024-07-03,2026-12-23,120,0
+575,"Grano Tenero, p.s. 76-77, umidità 13%",Agricoltura biologica,EUR/t,2024-07-03,2026-12-23,120,0
+576,"Grano Duro, fino, p.s. 78/80, prot. 12",Agricoltura biologica,EUR/t,2024-07-03,2024-07-10,2,0
+577,"Grano Duro, mercantile, p.s. 77/78, prot. 11",Agricoltura biologica,EUR/t,2024-07-03,2024-07-10,2,0
+578,Favino palombino nazionale impurità max 4%,Fave,EUR/t,2024-07-17,2026-12-23,118,100
+579,"Favino nazionale bianco, impurità max 4%",Fave,EUR/t,2024-07-17,2026-12-23,118,104
+580,"Grano Duro, fino, p.s. 78/80, prot. 12, bianc. max 40%",Agricoltura biologica,EUR/t,2024-07-17,2025-06-25,46,37
+581,"Grano Duro, mercantile, p.s. 77/78, prot. 11, bianc. max 40%",Agricoltura biologica,EUR/t,2024-07-17,2025-06-25,46,35
+582,"Solfato ammonico cristallino 20,5%, in sacchi da Kg 25",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,114
+583,"Urea 46%, granulare, comprensivo contributo per la sicurezza alimentare 2%, in sacconi",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,113
+584,"Urea 46%, prilled, comprensivo contributo per la sicurezza alimentare 2%, in sacconi",Fertilizzanti,EUR/t,2024-08-28,2025-06-11,40,0
+585,"Nitrato ammonico 26%, in sacconi",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,114
+586,"Perfosfato minerale triplo 46%, in sacconi",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,46
+587,"Fosfato biammonico 18/46%, in sacconi",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,108
+588,"Concime C.E.E. 12-12-17 ""S"", con potassio da solfato, in sacchi da Kg 25",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,114
+589,"Solfato potassico granulare 50% K2O, in sacchi da Kg 25",Fertilizzanti,EUR/t,2024-08-28,2026-12-23,114,107
+590,Veccia sativa nazionale - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,66
+591,Trifoglio squarroso produzione nazionale - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,85
+592,"Erba medica, di varietà - calo 15%",Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,80
+593,Trifoglio violetto di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+594,"Trifoglio incarnato, \""precoci\"" di varietà - calo 10%",Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,30
+595,"Trifoglio incarnato, \""tardivi\"" di varietà - calo 10%",Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+596,Trifoglio alessandrino di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,85
+597,Trifoglio resupinato di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,30
+598,"Lojetto italico \""tetraploide\"" di varietà - calo 10%",Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+599,"Lojetto italico \""diploide\"" di varietà - calo 10%",Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+600,Sulla sgusciata - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+601,Lupinella in guscio - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+602,Favino di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+603,Pisello da foraggio di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+604,Pisello proteico di varietà - calo 10%,Semi in natura biologici,EUR/t,2024-09-04,2026-12-23,113,0
+605,Grano tenero (seconda riproduzione) (trattato C3),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+606,Grano duro (seconda riproduzione) (trattato C3),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+607,"Mais ibrido, 2 vie (a dose per 25.000 semi) (trattamento tradizionale) non OGM",Semi selezionati biologici,EUR/pz,2024-09-04,2026-12-23,113,0
+608,Orzo (seconda riproduzione) (trattato C4),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+609,Girasole oleico (a dose),Semi selezionati biologici,EUR/pz,2024-09-04,2026-12-23,113,0
+610,Girasole alto oleico (a dose),Semi selezionati biologici,EUR/pz,2024-09-04,2026-12-23,113,0
+611,Ginestrino,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+612,Colza da seme (confezione 1.500.000 semi),Semi selezionati biologici,EUR/pz,2024-09-04,2026-12-23,113,0
+613,Colza da foraggio,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+614,Patata tonda di Berlino naz. (prima riproduzione),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+615,Patata majestic naz. (prima riproduzione),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+616,Patata estera (comunitaria),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+617,Avena nazionale di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+618,Avena estera di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+619,Erba medica estera ibrida qualità superiore,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+620,Erba medica naz. di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,50
+621,Erba medica uso esportazione,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+622,Erba medica varietà estere (prima e seconda riproduzione),Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+623,Trifoglio squarroso,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,50
+624,Trifoglio violetto di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+625,"Trifoglio incarnato \""precoci\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+626,"Trifoglio incarnato \""tardivi\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+627,Trifoglio alessandrino di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,50
+628,Trifoglio resupinato di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+629,"Lojetto italico naz. \""tetraploide\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+630,"Lojetto italico naz. \""diploide\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+631,"Lojetto italico estero \""tetraploide\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+632,"Lojetto italico estero \""diploide\"" di varietà",Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+633,Lojetto Rugidum,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+634,Sulla sgusciata,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+635,Lupinella in guscio,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+636,Lupinella sgusciata,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+637,Veccia vellutata,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+638,Veccia comune nazionale di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,36
+639,Favino di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+640,Pisello da foraggio naz. di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+641,Pisello proteico di varietà,Semi selezionati biologici,EUR/t,2024-09-04,2026-12-23,113,0
+642,"Fagioli Borlotti, origine non UE",Legumi secchi,EUR/t,2024-10-02,2026-12-23,109,109
+643,"Alici salate Spagna, 13, 5-3 A - latta",Pesce conservato > In scatola,EUR/pz,2025-03-12,2026-12-23,88,88
+644,"Prosciutto di Norcia IGP, stag. 12 mesi, da 9-10 kg.",Salumi,EUR/kg,2025-04-02,2026-12-23,85,85
+645,"Pecorino sardo, stag. 12 mesi, 1ª scelta 22/25 kg",Formaggi,EUR/kg,2025-04-16,2026-10-28,75,0
+646,"Fieno di erba medica, 1° taglio, sano, pressato, in campo",Foraggi e mangimi,EUR/t,2025-06-04,2025-09-17,14,14
+647,"Fieno di erba medica, 2° taglio, sano, pressato, in campo",Foraggi e mangimi,EUR/t,2025-06-04,2025-09-17,14,11
+648,"Tenero, p.s. 76/77, prot. 10 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2025-07-02,2025-07-02,1,0
+649,"Duro, sotto mercantile, p.s. 78/80, prot. inferiore a 10",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2025-07-02,2026-12-23,72,10
+650,"Grano Duro, fino, p.s. 78/80, prot. 11, bianc. max 40%",Agricoltura biologica,EUR/t,2025-07-02,2026-12-23,72,64
+651,"Grano Duro, mercantile, p.s. 77/78, prot. 10, bianc. max 40%",Agricoltura biologica,EUR/t,2025-07-02,2026-12-23,72,53
+652,"Tenero, p.s. 78/79, prot. 10 min.",Frumenti > Nazionale > Provenienza Lazio,EUR/t,2025-07-09,2026-12-23,71,67
+653,"Canadian western red spring n° 1/2, proteine oltre 15,30% (c.w.r.s.)",Frumenti > Estero,EUR/t,2026-01-21,2026-12-23,47,47
+654,"Tenero northern spring proteine superiori 15,30%",Frumenti > Estero,EUR/t,2026-01-21,2026-12-23,47,47
+655,"Fieno di erba medica, 1° taglio, sano, pressato",Foraggi e mangimi,EUR/t,2026-04-15,2026-09-30,23,17
+656,Patata provenienza Sicilia (sfusa),Patate,EUR/t,2026-05-06,2026-12-23,32,18
+657,"Fieno di erba medica, 2° taglio, sano, pressato",Foraggi e mangimi,EUR/t,2026-06-17,2026-09-30,14,14
+658,"Fieno di prato naturale, sano, asciutto, stipato",Foraggi e mangimi,EUR/t,2026-10-07,2026-12-23,12,12
+659,Fieno di erbaio stipato,Foraggi e mangimi,EUR/t,2026-10-07,2026-12-23,12,12
+660,"Grano tenero (R2, trattato C3)",Semi selezionati,EUR/t,2026-11-04,2026-12-23,8,8
+661,"Grano tenero, var. di forza (R2, trattato C3)",Semi selezionati,EUR/t,2026-11-04,2026-12-23,8,8
+662,"Grano duro (R2, trattato C3)",Semi selezionati,EUR/t,2026-11-04,2026-12-23,8,8
+663,"Orzo (R2, trattato C4)",Semi selezionati,EUR/t,2026-11-04,2026-12-23,8,8
+664,"Pecorino sardo, stag. 6 mesi, 1ª scelta 22/25 kg",Formaggi,EUR/kg,2026-11-04,2026-12-23,8,8

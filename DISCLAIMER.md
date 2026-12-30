@@ -15,7 +15,8 @@ quelli di Treviso in [`dataset/treviso/README.md`](dataset/treviso/README.md), q
 Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavia in
 [`dataset/pavia/README.md`](dataset/pavia/README.md), quelli di Cuneo in
 [`dataset/cuneo/README.md`](dataset/cuneo/README.md), quelli di Mantova in
-[`dataset/mantova/README.md`](dataset/mantova/README.md), quelli di Parma in
+[`dataset/mantova/README.md`](dataset/mantova/README.md), quelli di Roma in
+[`dataset/roma/README.md`](dataset/roma/README.md), quelli di Parma in
 [`dataset/parma/README.md`](dataset/parma/README.md), quelli di Piacenza in
 [`dataset/piacenza/README.md`](dataset/piacenza/README.md), quelli di Reggio Emilia in
 [`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md), quelli di Bari in

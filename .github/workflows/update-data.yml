@@ -110,6 +110,18 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange milano
 
+      # Il certificato del sito e' scaduto il 2026-12-30.  Finche' non lo rinnovano Roma
+      # resta ferma con un avviso: niente nuovi tentativi (17 minuti a giro) e niente
+      # issue, che coprirebbe i guasti delle altre.  Ogni altro errore vale come guasto.
+      - name: Scarica i listini nuovi di Roma
+        id: roma
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m pipeline.update --exchange roma 2>&1 | tee "$RUNNER_TEMP/roma.log" && exit 0
+          grep -q "certificate has expired" "$RUNNER_TEMP/roma.log" || exit 1
+          echo "::warning::Roma non aggiornata: il certificato di www.borsamerciroma.com e' scaduto."
+
       - name: Scarica i listini nuovi di Mantova
         id: mantova
         continue-on-error: true
@@ -162,7 +174,7 @@ jobs:
       # ritentano solo le fonti fallite, prima di chiamarlo guasto.
       - name: Riprova le fonti fallite
         id: riprova
-        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.parma.outcome == 'failure' || steps.piacenza.outcome == 'failure' || steps.reggio.outcome == 'failure' || steps.bari.outcome == 'failure' || steps.perugia.outcome == 'failure' || steps.energia.outcome == 'failure')
+        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.roma.outcome == 'failure' || steps.mantova.outcome == 'failure' || steps.pavia.outcome == 'failure' || steps.cuneo.outcome == 'failure' || steps.parma.outcome == 'failure' || steps.piacenza.outcome == 'failure' || steps.reggio.outcome == 'failure' || steps.bari.outcome == 'failure' || steps.perugia.outcome == 'failure' || steps.energia.outcome == 'failure')
         continue-on-error: true
         env:
           FALLITE: >-
@@ -174,6 +186,7 @@ jobs:
             ${{ steps.cun.outcome == 'failure' && 'cun-grano-duro' || '' }}
             ${{ steps.treviso.outcome == 'failure' && 'treviso' || '' }}
             ${{ steps.milano.outcome == 'failure' && 'milano' || '' }}
+            ${{ steps.roma.outcome == 'failure' && 'roma' || '' }}
             ${{ steps.mantova.outcome == 'failure' && 'mantova' || '' }}
             ${{ steps.pavia.outcome == 'failure' && 'pavia' || '' }}
             ${{ steps.cuneo.outcome == 'failure' && 'cuneo' || '' }}
@@ -225,7 +238,7 @@ jobs:
       - name: Fa valere i guasti delle fonti
         if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, Parma: ${{ steps.parma.outcome }}, Piacenza: ${{ steps.piacenza.outcome }}, Reggio Emilia: ${{ steps.reggio.outcome }}, Bari: ${{ steps.bari.outcome }}, Perugia: ${{ steps.perugia.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, Roma: ${{ steps.roma.outcome }}, Mantova: ${{ steps.mantova.outcome }}, Pavia: ${{ steps.pavia.outcome }}, Cuneo: ${{ steps.cuneo.outcome }}, Parma: ${{ steps.parma.outcome }}, Piacenza: ${{ steps.piacenza.outcome }}, Reggio Emilia: ${{ steps.reggio.outcome }}, Bari: ${{ steps.bari.outcome }}, Perugia: ${{ steps.perugia.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

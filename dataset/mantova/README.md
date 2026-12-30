@@ -2,7 +2,7 @@
 
 Prezzi all'ingrosso della [Borsa Merci di Mantova](http://www.borsamerci.mn.it/), della
 Camera di Commercio di Cremona - Mantova - Pavia, letti dalle pagine HTML del listino.
-Dal 22 novembre 2001: è la serie più lunga di SPAI.
+Dal 22 novembre 2001.
 
 **Condizioni d'uso.** I listini sono pubblici e di libera consultazione; sul sito non
 abbiamo trovato una licenza dichiarata. Si usano citando la fonte, la Borsa Merci di

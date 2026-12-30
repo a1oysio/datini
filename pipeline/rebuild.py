@@ -88,7 +88,7 @@ def rebuild(src_dir: Path, dataset: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "torino", "cun-grano-duro",
-                                           "treviso", "milano", "mantova", "pavia", "cuneo",
+                                           "treviso", "milano", "roma", "mantova", "pavia", "cuneo",
                                            "parma", "piacenza", "reggio-emilia", "bari", "perugia", "verona-energia"],
                     default="verona")
     ap.add_argument("--src", type=Path, default=None)
@@ -116,6 +116,9 @@ def main() -> int:
     if args.exchange == "milano":
         from pipeline import milano
         return milano.main_rebuild(args)
+    if args.exchange == "roma":
+        from pipeline import roma
+        return roma.main_rebuild(args)
     if args.exchange == "mantova":
         from pipeline import mantova
         return mantova.main_rebuild(args)

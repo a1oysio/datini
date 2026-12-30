@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Roma",
+  "place": "Roma",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "section": "Prodotti agricoli",
+  "publisher": "Agro Camera, azienda speciale della Camera di Commercio di Roma",
+  "source_url": "https://www.borsamerciroma.com/archivio-listini",
+  "license": "Copyright Agro Camera, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati ogni settimana alla Borsa Merci di Roma: frumenti, sfarinati, cereali minori, foraggi, sementi, patate, legumi, oli, vini del Lazio, pesce conservato, salumi, formaggi, fertilizzanti e prodotti biologici. Dal 13 maggio 1999.",
+  "notes": [
+    "I listini fino al gennaio 2002 sono al quintale: qui sono riportati alla tonnellata.",
+    "Le specifiche dei cereali cambiano quasi a ogni raccolto: ogni specifica è una voce, quindi molte serie durano un anno o due.",
+    "Il grano duro della CUN, che il listino riporta, è in un dataset a parte.",
+    "Ricostruzione automatica dei listini PDF: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}
