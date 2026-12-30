@@ -32,6 +32,9 @@ trifoglio il listino non scrive l'unità, e in alcuni anni passa alla tonnellata
 
 ## Cose da sapere
 
+- **Non è una borsa merci.** I dati vengono dalla «Rilevazione dei prezzi indicativi materie prime
+  agricole, produzione Regione Marche», fatta da un gruppo di lavoro di soci dell'AGER, che ha
+  sede a Bologna. Valgono per la regione: sulla mappa il punto è al centro delle Marche.
 - **Un prezzo solo.** Quando il listino stampa solo il massimo o solo il minimo, come per la
   farina di soia convenzionale, i due valori qui sono uguali.
 - **Favino.** Dal luglio 2020 il minimo è del favino nero e il massimo del bianco: non è una forbice.

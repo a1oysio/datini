@@ -1,15 +1,15 @@
 {
   "name": "Prezzi agricoli delle Marche",
   "place": "Marche",
-  "lat": 43.6158,
-  "lon": 13.5189,
-  "label": "left",
+  "lat": 43.36,
+  "lon": 13.12,
   "section": "Prodotti agricoli",
   "publisher": "AGER Borsa Merci",
   "source_url": "https://www.agerborsamerci.it/listino-borsa/rilevazione-prezzi-regione-marche/",
   "license": "Listini pubblici, citare la fonte",
-  "description": "Prezzi all'ingrosso rilevati nelle Marche dall'AGER di Bologna, ogni settimana: frumento tenero e duro, orzo, sorgo, granoturco, cruscami, farine di soia, favino, ceci, piselli, sementi, olive, uve, fieno e paglia. Dal marzo 2019.",
+  "description": "Prezzi indicativi della rilevazione regionale dell'AGER di Bologna, ogni settimana: frumento tenero e duro, orzo, sorgo, granoturco, cruscami, farine di soia, favino, ceci, piselli, sementi, olive, uve, fieno e paglia. Dal marzo 2019. Non è il listino di una borsa merci locale.",
   "notes": [
+    "Dati dalla «Rilevazione dei prezzi indicativi materie prime agricole, produzione Regione Marche» dell'AGER di Bologna: valgono per la regione, non per una borsa merci locale.",
     "Il grano duro in gran parte non è più quotato dall'aprile 2026: il listino rimanda alla Commissione Unica Nazionale.",
     "Olive, uve e sementi sono riportate al quintale; in alcuni anni il listino le stampa a tonnellata senza scriverlo.",
     "Lettura automatica dei PDF: il riferimento ufficiale resta il listino dell'AGER."
