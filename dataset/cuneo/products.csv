@@ -1,0 +1,1083 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Nebbiolo per vino BAROLO,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2026-11-11,13,10
+2,Nebbiolo per vino BAROLO con menzione,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2026-11-11,10,3
+3,Nebbiolo per vino BARBARESCO,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2026-11-11,13,8
+4,Nebbiolo per vino BARBARESCO con menzione,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2022-11-11,9,1
+5,Dolcetto per vino DOLCETTO DI DOGLIANI SUPERIORE,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2022-11-11,9,1
+6,Nebbiolo per vino ROERO,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2022-11-11,9,1
+7,Arneis per vino ROERO ARNEIS,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2026-11-11,13,10
+8,Moscato per vino ASTI,Uve da vino > Vini DOCG,EUR/kg,2010-11-05,2017-11-10,4,1
+9,Barbera per vino BARBERA D'ALBA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,11
+10,Barbera per vino BARBERA D'ALBA SUPERIORE,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,12,8
+11,Dolcetto per vino DOLCETTO D'ALBA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,11
+12,Dolcetto per vino DOLCETTO DI DIANO D'ALBA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+13,Dolcetto per vino DOLCETTO DI DOGLIANI,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+14,Dolcetto per vino DOLCETTO L. MONREGALESI,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+15,Nebbiolo per vino NEBBIOLO D'ALBA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,10
+16,Nebbiolo per vino LANGHE NEBBIOLO,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,11
+17,Arneis per vino LANGHE ARNEIS,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,9
+18,Freisa per vino LANGHE FREISA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+19,Favorita per vino LANGHE FAVORITA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,2
+20,Chardonnay per vino LANGHE CHARDONNAY,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2026-11-11,13,7
+21,Dolcetto per vino LANGHE DOLCETTO,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+22,Barbera per vino PIEMONTE BARBERA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+23,Pelaverga per vino VERDUNO PELAVERGA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+24,Pelaverga per vino COLLINE SALUZZESI PELAVERGA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2022-11-11,9,1
+25,Pinot Nero e Chardonnay per vino ALTA LANGA,Uve da vino > Vini DOC,EUR/kg,2010-11-05,2021-11-11,8,1
+26,Golden Delicious 65/70,Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+27,Golden Delicious 70/80,Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+28,Golden Delicious 80 e oltre,Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+29,"R. Delicious 65/70, colore 35/69%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+30,"R. Delicious 70/80, colore 35/69%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+31,"R. Delicious 80 e oltre, colore 35/69%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+32,"R. Delicious 65/70, colore 70/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+33,"R. Delicious 70/80, colore 70/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+34,"R. Delicious 80 e oltre, colore 70/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+35,"R. Delicious 65/70, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+36,"R. Delicious 70/80, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+37,"R. Delicious 80 e oltre, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+38,"Gala 65/70, colore 35/59%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+39,"Gala 70/80, colore 35/59%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+40,"Gala 80 e oltre, colore 35/59%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+41,"Gala 65/70, colore 60/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+42,"Gala 70/80, colore 60/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+43,"Gala 80 e oltre, colore 60/79%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+44,"Gala 65/70, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+45,"Gala 70/80, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+46,"Gala 80 e oltre, colore 80% e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2010-12-24,6,6
+47,"Fuji 70/80, colore 30/59%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2019-10-29,460,30
+48,"Fuji 80 e oltre, colore 30/59%",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2019-10-29,460,30
+49,"Fuji 70/80, colore 60 e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2019-10-29,460,30
+50,"Fuji 80 e oltre, colore 60 e oltre",Frutta all'ingrosso > Mele,EUR/kg,2010-11-19,2019-10-29,460,30
+51,Gala 75/80 (gr. 160 min.),Frutta all'ingrosso > Mele Rosse Cuneo IGP,EUR/kg,2010-11-19,2010-12-24,6,0
+52,Gala 80 e oltre (gr. 200 min.),Frutta all'ingrosso > Mele Rosse Cuneo IGP,EUR/kg,2010-11-19,2010-12-24,6,0
+53,R. Delicious 75/80 (gr. 160 min.),Frutta all'ingrosso > Mele Rosse Cuneo IGP,EUR/kg,2010-11-19,2010-12-24,6,0
+54,R. Delicious 80 e oltre (gr. 200 min.),Frutta all'ingrosso > Mele Rosse Cuneo IGP,EUR/kg,2010-11-19,2010-12-24,6,0
+55,Fuji 80 e oltre (gr. 200 min.),Frutta all'ingrosso > Mele Rosse Cuneo IGP,EUR/kg,2010-11-19,2010-12-24,6,0
+56,Abate Fetel 60/65,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,149
+57,Abate Fetel 65/70,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,149
+58,Abate Fetel 70/75,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,149
+59,Abate Fetel 75 e oltre,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,147
+60,Conference 60/65,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,73
+61,Conference 65 e oltre,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,76
+62,Madernassa,Frutta all'ingrosso > Pere,EUR/kg,2010-11-19,2023-10-31,516,133
+63,Gialle a maturazione precoce C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+64,Gialle a maturazione precoce B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+65,Gialle a maturazione precoce A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+66,Gialle a maturazione precoce AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+67,Gialle a maturazione media C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+68,Gialle a maturazione media B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+69,Gialle a maturazione media A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+70,Gialle a maturazione media AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+71,Gialle a maturazione tardiva C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+72,Gialle a maturazione tardiva B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+73,Gialle a maturazione tardiva A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+74,Gialle a maturazione tardiva AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+75,Bianche a maturazione media B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+76,Bianche a maturazione media A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+77,Bianche a maturazione media AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+78,Bianche a maturazione tardiva B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+79,Bianche a maturazione tardiva A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+80,Bianche a maturazione tardiva AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+81,Nettarine gialle a maturazione precoce C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+82,Nettarine gialle a maturazione precoce B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+83,Nettarine gialle a maturazione precoce A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+84,Nettarine gialle a maturazione precoce AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+85,Nettarine gialle a maturazione media C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+86,Nettarine gialle a maturazione media B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+87,Nettarine gialle a maturazione media A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+88,Nettarine gialle a maturazione media AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+89,Nettarine gialle a maturazione tardiva C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+90,Nettarine gialle a maturazione tardiva B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+91,Nettarine gialle a maturazione tardiva A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+92,Nettarine gialle a maturazione tardiva AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+93,Nettarine bianche a maturazione precoce C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+94,Nettarine bianche a maturazione precoce B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+95,Nettarine bianche a maturazione precoce A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+96,Nettarine bianche a maturazione precoce AA,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+97,Nettarine bianche a maturazione media C,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+98,Nettarine bianche a maturazione media B,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+99,Nettarine bianche a maturazione media A,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+100,Nettarine bianche a maturazione media AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-11-19,2010-12-24,6,0
+101,Angeleno 40/50,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,6
+102,Angeleno 50/60,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,6
+103,Angeleno 60 e oltre,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,6
+104,Tc Sun 40/50,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,2
+105,Tc Sun 50/60,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,2
+106,Tc Sun 60 e oltre,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,2
+107,Ramassin,Frutta all'ingrosso > Susine,EUR/kg,2010-11-19,2010-12-24,6,0
+108,Hayward 42,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2026-12-15,557,249
+109,Hayward 39,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2010-12-24,6,6
+110,Hayward 36,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2026-12-15,557,247
+111,Hayward 33,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2010-12-24,6,6
+112,Hayward 30,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2026-12-15,557,249
+113,Hayward 27,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2010-12-24,6,6
+114,Hayward 25,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2026-12-15,557,247
+115,Hayward 23,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2010-12-24,6,6
+116,Hayward 20,Frutta all'ingrosso > Kiwi,EUR/kg,2010-11-19,2010-12-24,6,6
+117,Tonda di Costigliole 38 e oltre,Frutta all'ingrosso > Albicocche,EUR/kg,2010-11-19,2026-12-15,557,58
+118,HW 409 40/50,Frutta all'ingrosso > Albicocche,EUR/kg,2010-11-19,2021-07-05,480,48
+119,HW 409 50/60,Frutta all'ingrosso > Albicocche,EUR/kg,2010-11-19,2021-07-05,480,47
+120,Albicocca confezione da 1 Kg.,Frutta all'ingrosso > Albicocche,EUR/kg,2010-11-19,2012-06-15,83,5
+121,Roero,Frutta all'ingrosso > Fragole,EUR/kg,2010-11-19,2026-12-15,556,71
+122,Cuneese,Frutta all'ingrosso > Fragole,EUR/kg,2010-11-19,2026-12-15,556,167
+123,Mirtilli,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2010-11-19,2021-06-14,479,111
+124,Lamponi,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2010-11-19,2026-12-15,557,197
+125,Ribes,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2010-11-19,2026-12-15,557,99
+126,More,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2010-11-19,2026-12-15,557,133
+127,"Castagna, curata e sterilizzata 80/85",Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,69
+128,"Castagna, curata e sterilizzata 90/95",Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,69
+129,"Castagna, curata e sterilizzata 100/110",Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,67
+130,Castagna Cuneo IGP,Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,18
+131,Castagna secca selezionata e confezionata,Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,72
+132,Castagna secca Cuneo IGP,Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,9
+133,Nocciole Piemonte I.G.P.,Nocciole > IVA compresa,EUR/kg,2010-11-19,2020-02-21,466,377
+134,Nocciole Piemonte I.G.P. - punto resa,Nocciole > IVA compresa,EUR/punto-100kg,2010-11-19,2021-06-20,487,406
+135,Nocciole Tonda Gentile Trilobata,Nocciole > IVA compresa,EUR/kg,2010-11-19,2020-02-21,466,377
+136,Nocciole Tonda Gentile Trilobata - punto resa,Nocciole > IVA compresa,EUR/punto-100kg,2010-11-19,2021-06-20,487,406
+137,Noci,Frutta all'ingrosso > Altra Frutta,EUR/kg,2010-11-19,2022-06-06,492,0
+138,Peperone di Cuneo,Ortaggi all'ingrosso,EUR/kg,2010-11-19,2019-06-14,448,108
+139,Peperone Corno,Ortaggi all'ingrosso,EUR/kg,2010-11-19,2019-06-14,448,90
+140,Di centrifuga di latte,Lattiero-caseari > Burro in pani da Kg. 25 e oltre non confezionato,EUR/100kg,2010-11-19,2021-10-31,408,368
+141,Di siero centrifugato,Lattiero-caseari > Burro in pani da Kg. 25 e oltre non confezionato,EUR/100kg,2010-11-19,2021-10-31,408,368
+142,Grana padano: con 1 anno di stagion.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+143,Robiola delle Langhe,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+144,Robiola comune,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+145,Gorgonzola fresco,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+146,Gorgonzola maturo con 2 mesi di stagion.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+147,Italico fresco,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+148,Italico maturo (con un mese di stagion.),"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+149,Crescenza,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+150,Fontal: fuori sale,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+151,Fontal: maturo,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,334
+152,Bra Duro D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+153,Bra Tenero D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+154,Raschera D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+155,Toma Piemontese D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+156,Castelmagno D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+157,Murazzano D.O.P.,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2010-11-19,2021-10-31,408,408
+158,S1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,1
+159,S2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,165
+160,S3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+161,S4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+162,E1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,16
+163,E2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,168
+164,E3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,10
+165,E4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+166,U1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,129
+167,U2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,798
+168,U3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,158
+169,U4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,3
+170,U5,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,5
+171,R1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,93
+172,R2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,781
+173,R3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,47
+174,R4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,3
+175,O1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,56
+176,O2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,719
+177,O3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,40
+178,O4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+179,O5,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+180,P1,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,107
+181,P2,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,112
+182,P3,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,4
+183,P4,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,0
+184,P5,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2010-11-20,2026-12-13,798,4
+185,S1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,0
+186,S2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,108
+187,S3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,13
+188,S4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,0
+189,E1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,7
+190,E2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,160
+191,E3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,111
+192,E4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,2
+193,U1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,97
+194,U2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,745
+195,U3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,438
+196,U4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,26
+197,U5,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,0
+198,R1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,314
+199,R2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,755
+200,R3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,770
+201,R4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,267
+202,O1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,527
+203,O2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,794
+204,O3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,785
+205,O4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,216
+206,O5,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,2
+207,P1,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,574
+208,P2,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,790
+209,P3,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,713
+210,P4,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,8
+211,P5,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2010-11-20,2026-12-13,798,318
+212,S1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,1
+213,S2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,117
+214,S3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,4
+215,S4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,0
+216,E1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,2
+217,E2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,167
+218,E3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,21
+219,E4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,0
+220,U1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,32
+221,U2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,795
+222,U3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,533
+223,U4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,96
+224,U5,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,6
+225,R1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,82
+226,R2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,745
+227,R3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,400
+228,R4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,154
+229,O1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,121
+230,O2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,738
+231,O3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,429
+232,O4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,46
+233,O5,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,37
+234,P1,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,412
+235,P2,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,474
+236,P3,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,213
+237,P4,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,1
+238,P5,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2010-11-20,2026-12-13,798,205
+239,Nazionale tenero panificabile peso sp. 76/78,Cereali e derivati > Frumento,EUR/t,2010-11-23,2021-06-21,473,435
+240,Nazionale tenero biscottiero peso sp. 73/75,Cereali e derivati > Frumento,EUR/t,2010-11-23,2021-06-21,473,394
+241,Nazionale tenero buono merc. peso sp. 71/73,Cereali e derivati > Frumento,EUR/t,2010-11-23,2023-12-04,530,78
+242,Nazionale altri usi peso sp. 65/70,Cereali e derivati > Frumento,EUR/t,2010-11-23,2026-12-14,603,182
+243,Estero francese 76/77 sano leale merc.,Cereali e derivati > Frumento,EUR/t,2010-11-23,2026-12-14,603,521
+244,Estero francese 72/73 sano mercantile,Cereali e derivati > Frumento,EUR/t,2010-11-23,2012-07-03,81,0
+245,Estero statunitense Northern Spring,Cereali e derivati > Frumento,EUR/t,2010-11-23,2026-12-14,603,584
+246,Western Red Spring n.2 c.e. 1% prot. 15% Utility c.e.2%,Cereali e derivati > Frumento,EUR/t,2010-11-23,2026-12-14,603,551
+247,Orzo nazionale pesante peso sp. 61/64,Cereali e derivati > Orzo,EUR/t,2010-11-23,2021-06-21,466,314
+248,Orzo nazionale leggero peso sp. 55/60,Cereali e derivati > Orzo,EUR/t,2010-11-23,2021-06-21,473,98
+249,Orzo estero peso sp. 64/65,Cereali e derivati > Orzo,EUR/t,2010-11-23,2026-12-14,603,538
+250,"Nazionale, comune, ibrido",Cereali e derivati > Granoturco,EUR/t,2010-11-23,2026-12-14,603,602
+251,Base 30% umid.,Cereali e derivati > Granoturco,EUR/t,2010-11-23,2026-12-14,603,3
+252,Tipo 00 W 300 prot.13,Cereali e derivati > Farine di Frumento,EUR/t,2010-11-23,2015-01-26,202,199
+253,Tipo 00 W 250 prot.12,Cereali e derivati > Farine di Frumento,EUR/t,2010-11-23,2015-01-26,202,199
+254,Tipo 00 W 180 prot.11,Cereali e derivati > Farine di Frumento,EUR/t,2010-11-23,2015-01-26,202,199
+255,Semola con carat. di legge,Cereali e derivati > Semolati di grano duro,EUR/t,2010-11-23,2026-12-14,603,603
+256,Farinaccio,Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2026-12-14,603,602
+257,Tritello,Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2026-12-14,603,602
+258,Cruschello,Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2012-04-24,71,71
+259,Crusca (in sacchi),Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2026-12-14,603,603
+260,Cruscami nazionali,Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2026-12-14,603,603
+261,Cruscami esteri,Cereali e derivati > Cascami di frumento tenero,EUR/t,2010-11-23,2012-04-17,70,0
+262,"Fagioli freschi, cassette",Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2010-11-23,2019-07-22,415,96
+263,"Fagioli freschi, sacchi",Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2010-11-23,2015-07-13,225,39
+264,Fagiolo Cuneo IGP - Sel.Billò (conf. da 25 Kg.),Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2010-11-23,2026-12-14,603,334
+265,Fagiolo Borlotto Billò (conf. da 25 Kg.),Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2010-11-23,2026-12-14,603,376
+266,Fagiolo Borlotto Lamon (conf. da 25 Kg.),Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2010-11-23,2026-05-11,588,312
+267,Favino e favette comunitarie,Cereali e derivati > Legumi secchi e derivati,EUR/t,2010-11-23,2023-12-04,530,528
+268,Semi di Soia Nazionali,Cereali e derivati > Legumi secchi e derivati,EUR/t,2010-11-23,2026-12-14,603,504
+269,"Nazionale, prot. 44% s.t.q.",Cereali e derivati > Farina di estrazione di soia tostata,EUR/t,2010-11-23,2012-01-03,55,54
+270,"Estera, prot. 44% s.t.q.",Cereali e derivati > Farina di estrazione di soia tostata,EUR/t,2010-11-23,2026-12-14,603,603
+271,Comune,Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,533
+272,Semifino (Padano),Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,461
+273,Roma,Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,533
+274,Ribe,Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,533
+275,Arborio,Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,533
+276,Lungo B,Cereali e derivati > Risi,EUR/t,2010-11-23,2024-04-29,539,533
+277,Fieno maggengo,Cereali e derivati > Foraggi,EUR/t,2010-11-23,2026-12-14,603,542
+278,Fieno agostano,Cereali e derivati > Foraggi,EUR/t,2010-11-23,2026-12-14,603,519
+279,Fieno terzuolo,Cereali e derivati > Foraggi,EUR/t,2010-11-23,2026-12-14,603,434
+280,Fieno francese,Cereali e derivati > Foraggi,EUR/t,2010-11-23,2019-05-27,407,0
+281,Paglia di grano,Cereali e derivati > Foraggi,EUR/t,2010-11-23,2026-12-14,603,591
+282,Trifoglio pratense,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2026-12-14,603,594
+283,Loietto italico diploide,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2026-12-14,603,594
+284,Loietto italico tetraploide,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2026-12-14,603,594
+285,Loietto italico perenne,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2026-12-14,603,594
+286,Trifoglio ladino,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2026-12-14,603,594
+287,Erba medica,Cereali e derivati > Semi da prato,EUR/t,2010-11-23,2014-03-03,161,161
+288,Acacia (quantitativi > 20 q.li),Miele,EUR/kg,2010-11-23,2021-08-31,295,249
+289,Millefiori (quantitativi > 20 q.li),Miele,EUR/kg,2010-11-23,2021-08-31,295,272
+290,Castagno (quantitativi > 20 q.li),Miele,EUR/kg,2010-11-23,2021-08-31,295,268
+291,Melata di Bosco (quantitativi > 20 q.li),Miele,EUR/kg,2010-11-23,2021-08-31,295,245
+292,Galline di allevamento tradizionale,"Avicoli, conigli e uova > Volatili e conigli vivi",EUR/kg,2010-11-23,2012-05-18,77,77
+293,"Taglia media (da Kg. 1,8 a 2,7)","Avicoli, conigli e uova > Galline di allevamento intensivo a terra",EUR/kg,2010-11-23,2016-02-05,260,260
+294,"Taglia pesante (oltre Kg. 2,7)","Avicoli, conigli e uova > Galline di allevamento intensivo a terra",EUR/kg,2010-11-23,2016-02-05,260,260
+295,Taglia leggera,"Avicoli, conigli e uova > Galline di allevamento in batteria",EUR/kg,2010-11-23,2016-02-05,260,260
+296,Taglia media,"Avicoli, conigli e uova > Galline di allevamento in batteria",EUR/kg,2010-11-23,2016-02-05,260,260
+297,A pigmentazione gialla leggeri,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2026-12-14,617,617
+298,A pigmentazione gialla pesanti,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2026-12-14,617,617
+299,Galli tipo Livornesi,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2026-12-14,617,617
+300,Galli Golden Comet,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2026-12-14,617,617
+301,Anatre maschi (mute di Berberia),"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2021-11-22,497,497
+302,Anatre femmine (mute di Berberia),"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2021-11-22,497,497
+303,Faraone di allevamento tradizionale,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2010-11-23,2026-12-14,617,617
+304,"Leggeri: da Kg. 2,3 a 2,5","Avicoli, conigli e uova > Conigli da macello",EUR/kg,2010-11-23,2018-05-25,372,307
+305,"Medi: da Kg. 2,5 a Kg. 2,7","Avicoli, conigli e uova > Conigli da macello",EUR/kg,2010-11-23,2018-05-25,372,307
+306,"Pesanti: oltre Kg. 2,7","Avicoli, conigli e uova > Conigli da macello",EUR/kg,2010-11-23,2018-05-25,372,307
+307,Piccioni,"Avicoli, conigli e uova > Altri volatili",EUR/kg,2010-11-23,2018-05-25,372,256
+308,Capponi,"Avicoli, conigli e uova > Altri volatili",EUR/kg,2010-11-23,2026-12-14,617,85
+309,XL oltre 73 gr.,"Avicoli, conigli e uova > Uova fresche di gallina",EUR/100pz,2010-11-23,2019-09-20,434,394
+310,L da 63 fino a 73 gr.,"Avicoli, conigli e uova > Uova fresche di gallina",EUR/100pz,2010-11-23,2019-09-20,434,394
+311,M da 53 fino a 63 gr.,"Avicoli, conigli e uova > Uova fresche di gallina",EUR/100pz,2010-11-23,2019-09-20,434,394
+312,S meno di 53 gr.,"Avicoli, conigli e uova > Uova fresche di gallina",EUR/100pz,2010-11-23,2019-09-20,434,394
+313,Maschi (fino a 40 gg),Bestiame > Bovini da allevamento > Razza Piemontese > Tendente alla coscia,EUR/pz,2010-11-23,2022-10-15,469,469
+314,Femmine (fino a 40 gg),Bestiame > Bovini da allevamento > Razza Piemontese > Tendente alla coscia,EUR/pz,2010-11-23,2022-10-15,469,469
+315,Maschi (fino a 40gg),Bestiame > Bovini da allevamento > Razza Piemontese > Della coscia,EUR/pz,2010-11-23,2026-12-14,571,571
+316,Femmine (fino a 40 gg),Bestiame > Bovini da allevamento > Razza Piemontese > Della coscia,EUR/pz,2010-11-23,2026-12-14,571,571
+317,Maschi da Kg.160 a Kg. 220,Bestiame > Bovini da allevamento > Razza Piemontese > Slattati tendenti alla coscia,EUR/pz,2010-11-23,2022-10-15,469,469
+318,Femmine da Kg. 140 a Kg. 200,Bestiame > Bovini da allevamento > Razza Piemontese > Slattati tendenti alla coscia,EUR/pz,2010-11-23,2022-10-15,469,469
+319,Maschi da Kg. 180 a Kg. 220,Bestiame > Bovini da allevamento > Razza Piemontese > Slattati della coscia,EUR/pz,2010-11-23,2026-12-14,571,571
+320,Femmine da Kg. 180 a Kg. 220,Bestiame > Bovini da allevamento > Razza Piemontese > Slattati della coscia,EUR/pz,2010-11-23,2026-12-14,571,571
+321,Vitello (fino a 48 Kg),Bestiame > Bovini da allevamento > Razza Frisona,EUR/pz,2010-11-23,2024-04-29,507,0
+322,Vitello (oltre 48 Kg),Bestiame > Bovini da allevamento > Razza Frisona,EUR/pz,2010-11-23,2026-12-14,571,571
+323,Vitello incrocio 1^ categoria,Bestiame > Bovini da allevamento > Razza Frisona,EUR/pz,2010-11-23,2026-12-14,571,571
+324,Vitello incrocio 2^ categoria,Bestiame > Bovini da allevamento > Razza Frisona,EUR/pz,2010-11-23,2026-12-14,571,571
+325,Maschi,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+326,Femmine,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+327,Maschi,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Della coscia,EUR/kg,2010-11-23,2026-12-14,571,571
+328,Femmine,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Della coscia,EUR/kg,2010-11-23,2026-12-14,571,571
+329,1^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Incrocio,EUR/kg,2010-11-23,2026-12-14,571,571
+330,2^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Vitello da latte o sanato > Incrocio,EUR/kg,2010-11-23,2026-12-14,571,571
+331,Maschi (da Kg. 500 a Kg. 600),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+332,Maschi (oltre Kg. 600),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+333,Femmine (da Kg. 350 a Kg. 430),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+334,Femmine (da Kg. 430 a Kg. 520),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Tendente alla coscia,EUR/kg,2010-11-23,2022-10-15,469,469
+335,Maschi (oltre 550 kg.),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2010-11-23,2024-02-12,502,502
+336,Maschi (oltre 650 Kg.),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2010-11-23,2021-05-15,435,435
+337,Femmine (da Kg. 400 a Kg. 450),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2010-11-23,2026-12-14,571,571
+338,Femmine (da Kg. 450 a Kg. 550),Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2010-11-23,2026-12-14,571,571
+339,Tendente alla coscia,Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Castrato,EUR/kg,2010-11-23,2026-12-14,571,571
+340,Della coscia,Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Castrato,EUR/kg,2010-11-23,2026-12-14,571,571
+341,1^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Incrocio > Maschio,EUR/kg,2010-11-23,2026-12-14,571,571
+342,2^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Incrocio > Maschio,EUR/kg,2010-11-23,2026-12-14,571,571
+343,1^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Incrocio > Femmina,EUR/kg,2010-11-23,2026-12-14,571,571
+344,2^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Incrocio > Femmina,EUR/kg,2010-11-23,2026-12-14,571,571
+345,Da 4 a 6 denti,Bestiame > Bovini da macello > Razza Piemontese > Manza,EUR/kg,2010-11-23,2025-09-22,541,541
+346,1^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Vacca > Grassa,EUR/kg,2010-11-23,2026-12-14,571,571
+347,2^ qualità,Bestiame > Bovini da macello > Razza Piemontese > Vacca > Grassa,EUR/kg,2010-11-23,2026-12-14,571,571
+348,Uso industriale,Bestiame > Bovini da macello > Razza Piemontese > Vacca > Grassa,EUR/kg,2010-11-23,2026-12-14,571,571
+349,Della coscia,Bestiame > Bovini da macello > Razza Piemontese > Toro,EUR/kg,2010-11-23,2026-12-14,571,571
+350,Maschi (leggeri fino a 650 Kg.),Bestiame > Bovini da macello > Razza Blonde d'Aquitaine (Garonnese),EUR/kg,2010-11-23,2026-12-14,571,571
+351,Maschi (pesanti fino a 750 Kg.),Bestiame > Bovini da macello > Razza Blonde d'Aquitaine (Garonnese),EUR/kg,2010-11-23,2026-12-14,571,571
+352,Femmine (da 480 a 530 Kg.),Bestiame > Bovini da macello > Razza Blonde d'Aquitaine (Garonnese),EUR/kg,2010-11-23,2026-12-14,571,571
+353,Maschi (leggeri fino a 620 Kg.),Bestiame > Bovini da macello > Limousine,EUR/kg,2010-11-23,2026-12-14,571,571
+354,Maschi (pesanti fino a 720 Kg.),Bestiame > Bovini da macello > Limousine,EUR/kg,2010-11-23,2026-12-14,571,571
+355,Femmine (da 480 a 520 Kg.),Bestiame > Bovini da macello > Limousine,EUR/kg,2010-11-23,2026-12-14,571,571
+356,Maschi (leggeri fino a 700 Kg.),Bestiame > Bovini da macello > Charolaise,EUR/kg,2010-11-23,2026-12-14,571,571
+357,Maschi (pesanti fino a 780 Kg.),Bestiame > Bovini da macello > Charolaise,EUR/kg,2010-11-23,2026-12-14,571,571
+358,1^ qualità,Bestiame > Bovini da macello > Blu Belga > Maschi,EUR/kg,2010-11-23,2026-12-14,571,571
+359,2^ qualità,Bestiame > Bovini da macello > Blu Belga > Maschi,EUR/kg,2010-11-23,2026-12-14,571,571
+360,1^ qualità,Bestiame > Bovini da macello > Blu Belga > Femmine,EUR/kg,2010-11-23,2026-12-14,571,571
+361,2^ qualità,Bestiame > Bovini da macello > Blu Belga > Femmine,EUR/kg,2010-11-23,2026-12-14,571,571
+362,Maschi,Bestiame > Bovini da macello > Razza Frisona > Vitelloni,EUR/kg,2010-11-23,2026-12-14,571,571
+363,1^ qualità (oltre 300 kg. peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2010-11-23,2025-02-10,526,526
+364,2^ qualità (da 250 a 300 kg. peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2010-11-23,2025-02-10,526,526
+365,3^ qualità (inferiore a 250 kg. peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2010-11-23,2025-02-10,526,526
+366,1^ qualità,Bestiame > Bovini da macello > Incroci di razze francesi > Maschi,EUR/kg,2010-11-23,2026-12-14,571,571
+367,2^ qualità,Bestiame > Bovini da macello > Incroci di razze francesi > Maschi,EUR/kg,2010-11-23,2026-12-14,571,571
+368,1^ qualità,Bestiame > Bovini da macello > Incroci di razze francesi > Femmine,EUR/kg,2010-11-23,2026-12-14,571,571
+369,2^ qualità,Bestiame > Bovini da macello > Incroci di razze francesi > Femmine,EUR/kg,2010-11-23,2026-12-14,571,571
+370,1^ qualità,Bestiame > Bovini da macello > Incroci di razze francesi > Vitello ( Sanato ),EUR/kg,2010-11-23,2021-05-15,435,365
+371,2^ qualità (incroci di razze da latte),Bestiame > Bovini da macello > Incroci di razze francesi > Vitello ( Sanato ),EUR/kg,2010-11-23,2021-05-15,435,365
+372,Agnello da latte fino a 22 kg,Bestiame > Ovini e caprini,EUR/kg,2010-11-23,2026-12-14,571,571
+373,Capretto,Bestiame > Ovini e caprini,EUR/kg,2010-11-23,2017-12-01,352,274
+374,Agnellone superiore ai 22 kg,Bestiame > Ovini e caprini,EUR/kg,2010-11-23,2026-12-14,571,571
+375,Montone,Bestiame > Ovini e caprini,EUR/pz,2010-11-23,2026-12-14,571,571
+376,Pecora da 60 a 80 kg,Bestiame > Ovini e caprini,EUR/pz,2010-11-23,2026-12-14,571,571
+377,Capra,Bestiame > Ovini e caprini,EUR/pz,2010-11-23,2026-12-14,571,571
+378,Kg. 8,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,189
+379,Kg. 15,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+380,Kg. 25,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+381,Kg. 30,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+382,Kg. 40,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+383,Kg. 50,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+384,Kg. 65,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+385,Kg. 80,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+386,Kg. 100,Suini > Suini da allevamento,EUR/kg,2010-11-23,2018-06-01,390,390
+387,Kg. 115,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,390
+388,Kg. 130,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,390
+389,Kg. 144,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,390
+390,Kg. 156,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,390
+391,Kg. 176,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,390
+392,Kg. 180,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,0
+393,Kg. 185,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,0
+394,Oltre Kg. 185,Suini > Capi da macello,EUR/kg,2010-11-23,2018-06-01,390,0
+395,Categoria 1^,Suini > Scrofe fine carriera,EUR/kg,2010-11-23,2018-06-01,390,388
+396,Categoria 2^,Suini > Scrofe fine carriera,EUR/kg,2010-11-23,2018-06-01,390,388
+397,Categoria 3^,Suini > Scrofe fine carriera,EUR/kg,2010-11-23,2018-06-01,390,0
+398,Aglio,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+399,Asparagi,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,45
+400,Barbabietole (cotte),"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,17
+401,Biete da costa,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+402,Cardi,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,65
+403,Carote,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+404,Cavolfiori,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+405,Cavoli,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+406,Cetrioli,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,68
+407,Cipolle,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,143
+408,Fagioli da sgusciare,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,29
+409,Fagiolini,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,102
+410,Finocchi,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+411,Insalata indivia,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+412,Insalata lattuga,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+413,Melanzane,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,140
+414,Patate nostrane,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+415,Peperoni gialli e rossi,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,132
+416,Piselli,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,50
+417,Pomodori,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,140
+418,Rape,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,61
+419,Porri,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,137
+420,Sedani,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,145
+421,Spinaci,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,127
+422,Zucche,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,126
+423,Zucchini,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2010-11-30,2022-10-31,145,136
+424,Actinidia,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,144
+425,Albicocche,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,44
+426,Susine,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,51
+427,Uva da tavola,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,62
+428,Pere varietà diverse,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,145
+429,Mele varietà diverse,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,145
+430,Pesche varietà diverse,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,55
+431,Fragole varietà diverse,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,52
+432,Loti (cachi),"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,36
+433,Ciliegie,"Ortofrutta all'ingrosso, media mensile > Frutta",EUR/100kg,2010-11-30,2022-10-31,145,36
+434,Funghi freschi,"Ortofrutta all'ingrosso, media mensile > Funghi e tartufi",EUR/100kg,2010-11-30,2011-06-28,8,0
+435,Tartufi,"Ortofrutta all'ingrosso, media mensile > Funghi e tartufi",EUR/kg,2010-11-30,2011-06-28,8,4
+436,BAROLO D.O.C.G. 2006,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,7
+437,BAROLO D.O.C.G. 2007,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-02-07,14,12
+438,BARBARESCO D.O.C.G. 2007,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,13
+439,BARBARESCO D.O.C.G. 2008,Vini DOC e DOCG,EUR/hL,2010-12-03,2013-01-07,24,22
+440,ROERO D.O.C.G. 2008,Vini DOC e DOCG,EUR/hL,2010-12-03,2011-11-07,11,0
+441,ROERO ARNEIS D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-02-07,14,14
+442,NEBBIOLO D'ALBA D.O.C. 2009,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-04-03,16,14
+443,BARBERA D'ALBA D.O.C. 2009,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,13
+444,NEBBIOLO D'ALBA D.O.C. 2008,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,13
+445,BARBERA D'ALBA D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-04-03,16,14
+446,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,0
+447,DOLCETTO DI DOGLIANI D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,11
+448,DOLCETTO LANGHE MONREGALESI D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,0
+449,LANGHE DOLCETTO D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,11
+450,PIEMONTE BARBERA D.O.C. 2009,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,10
+451,DOLCETTO D'ALBA D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-01-11,13,11
+452,PIEMONTE BARBERA D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2010-12-03,2012-02-07,14,12
+453,DOGLIANI D.O.C.G. 2009,Vini DOC e DOCG,EUR/hL,2010-12-03,2011-11-07,11,0
+454,Golden Delicious 70/75 - borse,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,74
+455,Golden Delicious 70/80 - rinfusa,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2026-12-15,551,192
+456,Golden Delicious 80/90 - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,116
+457,"R. Delicious 65/75, Fancy - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,18
+458,R. Delicious 75/80 Fancy - rinfusa,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,60
+459,"R. Delicious 80/90, Fancy - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,68
+460,R. Delicious 65/75 Extra Fancy - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,213
+461,R. Delicious 65/75 Premium - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2026-12-15,551,269
+462,R. Delicious 75/80 Extra Fancy - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,142
+463,R. Delicious 75/80 Premium - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2026-12-15,551,199
+464,R. Delicious 80/90 Extra Fancy - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2013-12-06,154,18
+465,R. Delicious 80/90 Premium - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2013-12-06,154,18
+466,R. Delicious 75/80 Extra Fancy - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,221
+467,R. Delicious 75/80 Premium - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,221
+468,"R. Delicious 80/90, Extra Fancy - mono strato",Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,195
+469,"R. Delicious 80/90, Premium - mono strato",Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2022-09-26,492,221
+470,Gala 65/75 - A - borse,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2026-12-15,551,207
+471,Gala 65/75 - A - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,186
+472,Gala 65/75 - AA - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,247
+473,Gala 65/75 - AAA - Try pack,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,247
+474,Gala 75/80 - A - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,134
+475,Gala 75/80 - AA - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,250
+476,Gala 75/80 - AAA - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,255
+477,Gala 80/90 - A - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,133
+478,Gala 80/90 - AA - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,225
+479,Gala 80/90 - AAA - mono strato,Frutta all'ingrosso > Mele,EUR/kg,2010-12-31,2023-08-08,506,251
+480,Gialle C e B,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,23
+481,Gialle A,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,23
+482,Gialle AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,23
+483,Bianche A,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,0
+484,Nettarine gialle C e B,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,24
+485,Nettarine gialle A,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,24
+486,Nettarine gialle AA e oltre,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,24
+487,Nettarine bianche A,Frutta all'ingrosso > Pesche,EUR/kg,2010-12-31,2014-06-27,183,0
+488,Angeleno 40/50 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2022-09-26,492,92
+489,Angeleno 50/55 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2023-10-31,510,94
+490,Angeleno 55/60 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2023-10-31,510,91
+491,Angeleno 60 e oltre - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2023-10-31,510,95
+492,Tc Sun 50/60 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2026-12-15,551,23
+493,Tc Sun 40/50 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2026-12-15,551,12
+494,Tc Sun 60 e oltre - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2026-12-15,551,21
+495,Ramassin - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2010-12-31,2026-12-15,551,23
+496,Hayward 46 cat. IIª,Frutta all'ingrosso > Kiwi,EUR/kg,2010-12-31,2019-09-15,452,186
+497,Peperoni verdi,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2011-07-26,2012-05-31,11,0
+498,ROERO D.O.C.G. 2009,Vini DOC e DOCG,EUR/hL,2011-12-05,2012-05-03,6,0
+499,ROERO ARNEIS D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2011-12-05,2012-10-08,10,10
+500,DOGLIANI D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2011-12-05,2012-01-11,2,0
+501,"Estera, prot. 48% s.t.q.",Cereali e derivati > Farina di estrazione di soia tostata,EUR/t,2012-01-03,2014-12-29,145,144
+502,BAROLO D.O.C.G. 2008,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-04-04,14,14
+503,BARBARESCO D.O.C.G. 2009,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-04-04,14,14
+504,NEBBIOLO D'ALBA D.O.C. 2010,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,11
+505,BARBERA D'ALBA D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,11
+506,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-04-04,14,0
+507,DOLCETTO D'ALBA D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,11
+508,DOGLIANI D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,11
+509,DOGLIANI D.O.C.G. SUPERIORE 2010,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,0
+510,LANGHE DOLCETTO D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,11
+511,PIEMONTE BARBERA D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2012-02-07,2013-01-07,11,10
+512,Crusca (rinfusa),Cereali e derivati > Cascami di frumento tenero,EUR/t,2012-05-01,2026-12-14,532,531
+513,LANGHE NEBBIOLO D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2012-05-03,2013-01-07,8,8
+514,ROERO D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2012-06-12,2013-04-04,10,0
+515,Pinkot in cestini da 1 kg,Frutta all'ingrosso > Albicocche,EUR/kg,2012-06-15,2026-12-15,475,37
+516,Polli pesanti bianchi eviscerati,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+517,Polli pesanti gialli eviscerati,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+518,Polli a busto rosticceria,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+519,Faraone tradizionali,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+520,Anatre femmine,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+521,Anatre maschi da taglio,Avicunicoli macellati,EUR/kg,2012-06-29,2012-06-29,1,0
+522,Conigli macellati freschi,Avicunicoli macellati,EUR/kg,2012-06-29,2026-12-13,715,715
+523,Prosciutto Crudo Cuneo con osso,Salumi,EUR/kg,2012-06-29,2015-01-02,132,79
+524,Prosciutto Crudo Cuneo senza osso,Salumi,EUR/kg,2012-06-29,2015-01-02,132,79
+525,Prosciutto Cotto - coscia nazionale (senza polifosfati aggiunti),Salumi,EUR/kg,2012-06-29,2022-09-30,226,226
+526,Prosciutto Cotto - coscia nazionale (senza glutine),Salumi,EUR/kg,2012-06-29,2022-09-30,226,226
+527,Salame crudo Cuneo,Salumi,EUR/kg,2012-06-29,2022-09-30,226,226
+528,Salame cotto Cuneo,Salumi,EUR/kg,2012-06-29,2022-09-30,226,226
+529,Salsiccia fresca,Salumi,EUR/kg,2012-06-29,2022-09-30,226,226
+530,Galline tradizionali pesanti,Avicunicoli macellati,EUR/kg,2012-07-06,2026-12-13,714,714
+531,Aglio,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,575
+532,Asparagi,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,144
+533,Cardi,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,250
+534,Carote,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,622
+535,Cavolfiori bianchi,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,447
+536,Cavoli verza,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,483
+537,Cavolo cappuccio,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,175
+538,Cetrioli,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,249
+539,Fagioli a raccolta cerosa,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,184
+540,Insalata lattuga e simili,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,682
+541,Melanzana viola,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,251
+542,Patate nostrane,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,660
+543,Peperoni gialli e rossi ibridi,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,229
+544,Peperone cuneo,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,258
+545,Piselli,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,91
+546,Pomodoro allungato,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,230
+547,Pomodoro cuore di bue,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,332
+548,Porri,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,365
+549,Rape,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,337
+550,Zucche,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,316
+551,Zucchini scuri,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,312
+552,Zucchini chiari,Ortaggi alla produzione,EUR/kg,2012-07-13,2026-11-30,688,387
+553,Sedano,Ortaggi alla produzione,EUR/kg,2012-07-27,2026-11-30,686,650
+554,ROERO ARNEIS D.O.C.G. 2012,Vini DOC e DOCG,EUR/hL,2012-11-06,2013-04-04,6,6
+555,Spinaci,Ortaggi alla produzione,EUR/kg,2012-11-16,2026-11-30,670,450
+556,Valeriana,Ortaggi alla produzione,EUR/kg,2012-11-16,2026-11-30,670,411
+557,BAROLO D.O.C.G. 2009,Vini DOC e DOCG,EUR/hL,2013-02-05,2015-01-26,9,5
+558,BARBARESCO D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2013-02-05,2015-01-26,9,4
+559,NEBBIOLO D'ALBA D.O.C. 2011,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+560,BARBERA D'ALBA D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+561,DOLCETTO D'ALBA D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+562,DOGLIANI D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+563,DOGLIANI D.O.C. SUPERIORE 2011,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,0
+564,LANGHE DOLCETTO D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+565,LANGHE NEBBIOLO D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,3,3
+566,PIEMONTE BARBERA D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2013-02-05,2013-04-04,2,2
+567,S1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+568,S2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,31
+569,S3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+570,S4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+571,S5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+572,E1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+573,E2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,49
+574,E3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+575,E4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+576,E5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+577,U1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,37
+578,U2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,589
+579,U3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,32
+580,U4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+581,U5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,4
+582,R1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,58
+583,R2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,343
+584,R3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,16
+585,R4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,15
+586,R5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+587,O1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,84
+588,O2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,210
+589,O3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,9
+590,O4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+591,O5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+592,P1,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,73
+593,P2,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,62
+594,P3,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,3
+595,P4,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+596,P5,Carcasse bovine > Cat. B - Animali maschi non castrati,EUR/100kg,2013-02-24,2026-12-13,680,6
+597,S1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+598,S2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+599,S3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+600,S4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+601,S5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+602,E1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+603,E2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,11
+604,E3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,3
+605,E4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+606,E5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+607,U1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,6
+608,U2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,329
+609,U3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,67
+610,U4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,35
+611,U5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+612,R1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+613,R2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,67
+614,R3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,5
+615,R4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,2
+616,R5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+617,O1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+618,O2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,1
+619,O3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,2
+620,O4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+621,O5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+622,P1,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+623,P2,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+624,P3,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+625,P4,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+626,P5,Carcasse bovine > Cat. C - Animali maschi castrati,EUR/100kg,2013-02-24,2026-12-13,680,0
+627,PIEMONTE BARBERA D.O.C.,Vini DOC e DOCG,EUR/hL,2013-03-05,2013-03-05,1,1
+628,Polline deumidificato (sacchi da 5 kg),Miele,EUR/kg,2013-06-03,2026-11-30,213,208
+629,Tartufi bianchi,Tartufi,EUR/kg,2013-10-31,2022-05-31,38,36
+630,Tartufi neri,Tartufi,EUR/kg,2013-10-31,2022-05-31,38,25
+631,"R. Delicious 65/75, Extra Fancy - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2022-09-26,338,121
+632,"R. Delicious 65/75, Premium - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2026-12-15,397,175
+633,"R. Delicious 75/80, Extra Fancy - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2022-09-26,338,149
+634,"R. Delicious 75/80, Premium - rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2026-12-15,397,204
+635,R. Delicious 80/90 Extra Fancy - rinfusa,Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2022-09-26,338,122
+636,R. Delicious 80/90 Premium - rinfusa,Frutta all'ingrosso > Mele,EUR/kg,2013-12-13,2022-09-26,338,144
+637,Tiglio (quantitativi > 20 q.li),Miele,EUR/kg,2013-12-16,2021-08-31,135,87
+638,S1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+639,S2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,123
+640,S3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+641,S4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+642,S5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+643,E1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,44
+644,E2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,549
+645,E3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,10
+646,E4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+647,E5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+648,U1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,91
+649,U2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,598
+650,U3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,16
+651,U4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+652,U5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,1
+653,R1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,37
+654,R2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,161
+655,R3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,4
+656,R4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+657,R5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+658,O1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,18
+659,O2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,22
+660,O3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+661,O4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+662,O5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+663,P1,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,71
+664,P2,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,37
+665,P3,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+666,P4,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,0
+667,P5,Carcasse bovine > Cat. Z - Vitelloni,EUR/100kg,2014-01-17,2026-12-13,633,3
+668,Erba medica bella campagnola,Cereali e derivati > Semi da prato,EUR/t,2014-03-10,2026-12-14,442,433
+669,BAROLO D.O.C.G. 2010,Vini DOC e DOCG,EUR/hL,2014-03-21,2016-02-01,12,10
+670,BARBARESCO D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2014-03-21,2016-02-01,12,7
+671,ROERO D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,0
+672,ROERO ARNEIS D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,2
+673,NEBBIOLO D'ALBA D.O.C. 2012,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,5
+674,BARBERA D'ALBA D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,4
+675,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,0
+676,DOLCETTO D'ALBA D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,4
+677,DOGLIANI D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,0
+678,DOGLIANI D.O.C.G. SUPERIORE 2012,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,0
+679,LANGHE DOLCETTO D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,0
+680,LANGHE NEBBIOLO D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2016-02-01,12,3
+681,PIEMONTE BARBERA D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2014-03-21,2015-01-26,6,1
+682,Gialle C e B - cestini,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,74
+683,Gialle A - mono strato,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,75
+684,Gialle AA e oltre - mono strato,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,74
+685,Nettarine gialle C e B - cestini,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,75
+686,Nettarine gialle A - mono strato,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,76
+687,Nettarine gialle AA e oltre - mono strato,Frutta all'ingrosso > Pesche,EUR/kg,2014-07-04,2026-12-15,368,74
+688,Prosciutto Crudo di Cuneo d.o.p. con osso,Salumi,EUR/kg,2014-12-31,2022-09-30,94,94
+689,Prosciutto Crudo di Cuneo d.o.p. disossato,Salumi,EUR/kg,2014-12-31,2022-09-30,94,94
+690,"Estera, prot. 47% s.t.q.",Cereali e derivati > Farina di estrazione di soia tostata,EUR/t,2015-01-12,2026-12-14,404,404
+691,Tipo 00 W 350/400 prot.14,Cereali e derivati > Farine di Frumento,EUR/t,2015-02-02,2026-12-14,401,393
+692,Tipo 00 W 280/300 prot.13,Cereali e derivati > Farine di Frumento,EUR/t,2015-02-02,2026-12-14,401,393
+693,Tipo 00 W 180/200 prot.12,Cereali e derivati > Farine di Frumento,EUR/t,2015-02-02,2026-12-14,401,393
+694,BAROLO D.O.C.G. 2011,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,9
+695,BARBARESCO D.O.C.G. 2012,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,6
+696,ROERO D.O.C.G. 2012,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,0
+697,ROERO ARNEIS D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,4
+698,NEBBIOLO D'ALBA D.O.C. 2013,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,6
+699,BARBERA D'ALBA D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,5
+700,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,0
+701,DOLCETTO D'ALBA D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-11-21,11,4
+702,DOGLIANI D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,0
+703,DOGLIANI D.O.C.G. SUPERIORE 2013,Vini DOC e DOCG,EUR/hL,2015-03-16,2017-01-23,12,0
+704,LANGHE DOLCETTO D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,0
+705,LANGHE NEBBIOLO D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,5
+706,PIEMONTE BARBERA D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2015-03-16,2016-02-01,6,4
+707,Tarassaco (quantitativi > 20 q.li),Miele,EUR/kg,2015-06-30,2021-08-31,75,29
+708,Broccoli,"Ortofrutta all'ingrosso, media mensile > Ortaggi",EUR/100kg,2016-01-31,2022-10-31,82,61
+709,ROERO ARNEIS D.O.C.G. 2015,Vini DOC e DOCG,EUR/hL,2016-02-01,2018-01-22,13,8
+710,LANGHE NEBBIOLO D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2016-02-01,2018-01-22,13,5
+711,Pesanti,"Avicoli, conigli e uova > Galline",EUR/kg,2016-02-12,2026-12-14,357,357
+712,Rosse,"Avicoli, conigli e uova > Galline",EUR/kg,2016-02-12,2026-12-14,357,357
+713,BAROLO D.O.C.G. 2012,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,7
+714,BARBARESCO D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,5
+715,ROERO D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2016-03-21,2017-01-23,6,0
+716,NEBBIOLO D'ALBA D.O.C. 2014,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,4
+717,BARBERA D'ALBA D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,10
+718,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2015,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,0
+719,DOLCETTO D'ALBA D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,5
+720,LANGHE DOLCETTO D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,0
+721,PIEMONTE BARBERA D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2016-03-21,2018-01-22,12,4
+722,Tsunami,Frutta all'ingrosso > Albicocche,EUR/kg,2016-06-10,2026-12-15,267,15
+723,Peperone corno,Ortaggi alla produzione,EUR/kg,2016-08-19,2026-11-30,475,118
+724,R5,Carcasse bovine > Cat. A - Animali maschi interi fino a 24 mesi,EUR/100kg,2017-01-13,2026-12-13,477,0
+725,R5,Carcasse bovine > Cat. D - Femmine che hanno partorito,EUR/100kg,2017-01-13,2026-12-13,477,3
+726,R5,Carcasse bovine > Cat. E - Giovenche,EUR/100kg,2017-01-13,2026-12-13,477,7
+727,DOLCETTO D'ALBA D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2017-01-23,2019-01-21,14,10
+728,BAROLO D.O.C.G. 2013,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,11
+729,BARBARESCO D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,4
+730,ROERO D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2017-03-13,2018-01-22,6,0
+731,ROERO ARNEIS D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,5
+732,NEBBIOLO D'ALBA D.O.C. 2015,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,2
+733,BARBERA D'ALBA D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2020-05-19,16,10
+734,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,0
+735,DOGLIANI D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2018-01-22,6,0
+736,DOGLIANI D.O.C.G. SUPERIORE 2015,Vini DOC e DOCG,EUR/hL,2017-03-13,2018-01-22,6,0
+737,LANGHE DOLCETTO D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,0
+738,LANGHE NEBBIOLO D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,3
+739,PIEMONTE BARBERA D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2017-03-13,2019-01-21,13,3
+740,Raschera d'Alpeggio D.O.P,"Lattiero-caseari > Formaggi 1^ qualità, in forme intere non confezionate",EUR/100kg,2017-05-31,2021-10-31,74,33
+741,Orzo nazionale pesante peso sp. 65/67,Cereali e derivati > Orzo,EUR/t,2017-07-03,2021-06-21,149,34
+742,Faralia,Frutta all'ingrosso > Albicocche,EUR/kg,2017-08-11,2026-12-15,206,11
+743,Farbaly,Frutta all'ingrosso > Albicocche,EUR/kg,2017-08-11,2026-12-15,206,24
+744,Capretto nostrano,Bestiame > Ovini e caprini,EUR/kg,2017-12-08,2026-12-14,219,201
+745,BAROLO D.O.C.G. 2014,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,13
+746,BARBARESCO D.O.C.G. 2015,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,13
+747,ROERO D.O.C.G. 2015,Vini DOC e DOCG,EUR/hL,2018-03-19,2019-01-21,7,0
+748,ROERO ARNEIS D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,13
+749,NEBBIOLO D'ALBA D.O.C. 2016,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,13
+750,BARBERA D'ALBA D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,12
+751,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,0
+752,DOLCETTO D'ALBA D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,1
+753,DOGLIANI D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2019-01-21,7,0
+754,DOGLIANI D.O.C.G. SUPERIORE 2016,Vini DOC e DOCG,EUR/hL,2018-03-19,2019-01-21,7,0
+755,LANGHE DOLCETTO D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2018-03-19,2021-05-20,21,0
+756,LANGHE NEBBIOLO D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,13
+757,PIEMONTE BARBERA D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2018-03-19,2020-05-19,15,0
+758,Moscato per vino MOSCATO D'ASTI,Uve da vino > Vini DOCG,EUR/kg,2018-11-13,2023-11-13,6,3
+759,BAROLO D.O.C.G. 2015,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,12
+760,BARBARESCO D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,14
+761,ROERO D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2019-03-25,2020-05-19,8,0
+762,ROERO ARNEIS D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,13
+763,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,0
+764,DOGLIANI D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2020-05-19,8,0
+765,DOGLIANI D.O.C.G. SUPERIORE 2017,Vini DOC e DOCG,EUR/hL,2019-03-25,2020-05-19,8,0
+766,NEBBIOLO D'ALBA D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,14
+767,BARBERA D'ALBA D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,9
+768,DOLCETTO D'ALBA D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,12
+769,LANGHE DOLCETTO D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2019-03-25,2020-01-13,6,0
+770,LANGHE NEBBIOLO D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,12
+771,PIEMONTE BARBERA D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2019-03-25,2021-05-20,14,1
+772,Ciliegie,Frutta all'ingrosso > Ciliegie,EUR/kg,2019-06-28,2026-12-15,108,5
+773,Orzo nazionale base,Cereali e derivati > Orzo,EUR/t,2019-07-01,2021-06-21,62,32
+774,Orzo nazionale pesante,Cereali e derivati > Orzo,EUR/t,2019-07-01,2026-12-14,192,145
+775,"Fagioli freschi, Mercato Boves",Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2019-07-29,2026-12-14,188,48
+776,"Fagioli freschi, Mercato Centallo",Cereali e derivati > Legumi secchi e derivati,EUR/100kg,2019-08-05,2025-12-15,163,23
+777,Giallo Soreli,Frutta all'ingrosso > Kiwi,EUR/kg,2019-09-30,2026-12-15,99,3
+778,Green Light 42,Frutta all'ingrosso > Kiwi,EUR/kg,2019-09-30,2023-10-31,58,5
+779,Green Light 36,Frutta all'ingrosso > Kiwi,EUR/kg,2019-09-30,2023-10-31,58,5
+780,Green Light 30,Frutta all'ingrosso > Kiwi,EUR/kg,2019-09-30,2023-10-31,58,5
+781,Green Light 25,Frutta all'ingrosso > Kiwi,EUR/kg,2019-09-30,2023-10-31,58,5
+782,Unifere,Frutta all'ingrosso > Fragole,EUR/kg,2019-09-30,2026-12-15,99,3
+783,Rifiorenti,Frutta all'ingrosso > Fragole,EUR/kg,2019-09-30,2026-12-15,99,30
+784,Golden Delicious 70/80 - rinfusa,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+785,R. Delicious 65/75 Extra Fancy - rinfusa,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+786,R. Delicious 75/80 Extra Fancy - rinfusa,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+787,R. Delicious 65/75 Extra Fancy - Try pack,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+788,R. Delicious 75/80 Extra Fancy - Try pack,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+789,Gala 65/75 A borse,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+790,Gala 65/75 - A - Try pack,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+791,Gala 65/75 - AA - Try pack,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+792,Gala 65/75 - AAA - Try pack,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+793,Gala 75/80 - A - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+794,Gala 75/80 - AA - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+795,Gala 75/80 - AAA - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+796,Gala 80/90 - A - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+797,Gala 80/90 - AA - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+798,Gala 80/90 - AAA - mono strato,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+799,Fuji 70/80 colore 30/59%,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,5
+800,Fuji 80 e oltre colore 30/59%,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+801,Fuji 70/80 colore 60 e oltre,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+802,Fuji 80 e oltre colore 60 e oltre,Frutta alla produzione > Mele,EUR/kg,2019-10-29,2022-12-19,43,0
+803,Abate Fetel 60/65,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+804,Abate Fetel 65/70,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+805,Abate Fetel 70/75,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+806,Abate Fetel 75 e oltre,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+807,Conference 60/65,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+808,Conference 65 e oltre,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+809,Madernassa,Frutta alla produzione > Pere,EUR/kg,2019-10-29,2022-12-19,43,0
+810,Gialle C e B - Cestini,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+811,Gialle A - mono strato,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+812,Gialle AA e oltre - mono strato,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+813,Nettarine gialle C e B - cestini,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+814,Nettarine gialle A - mono strato,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+815,Nettarine gialle AA e oltre - mono strato,Frutta alla produzione > Pesche,EUR/kg,2019-10-29,2019-10-29,1,0
+816,Angeleno 40/50 - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+817,Angeleno 50/55 - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+818,Angeleno 55/60 - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+819,Angeleno 60 e oltre - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+820,Tc Sun 40/50 - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+821,Tc Sun 50/60 - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+822,Tc Sun 60 e oltre - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+823,Ramassjn - rinfusa,Frutta alla produzione > Susine,EUR/kg,2019-10-29,2022-12-19,43,0
+824,Hayward 42,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+825,Hayward 36,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+826,Hayward 30,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+827,Hayward 25,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+828,Giallo Soreli,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+829,Green Light 42,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+830,Green Light 36,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+831,Green Light 30,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+832,Green Light 25,Frutta alla produzione > Kiwi,EUR/kg,2019-10-29,2022-12-19,43,0
+833,Unifere,Frutta alla produzione > Fragole,EUR/kg,2019-10-29,2019-10-29,1,0
+834,Rifiorenti,Frutta alla produzione > Fragole,EUR/kg,2019-10-29,2019-10-29,1,0
+835,Lamponi,Frutta alla produzione > Piccoli Frutti,EUR/kg,2019-10-29,2022-12-19,43,0
+836,Ribes,Frutta alla produzione > Piccoli Frutti,EUR/kg,2019-10-29,2022-12-19,43,0
+837,More,Frutta alla produzione > Piccoli Frutti,EUR/kg,2019-10-29,2022-12-19,43,0
+838,Mirtilli,Frutta alla produzione > Piccoli Frutti,EUR/kg,2019-10-29,2022-12-19,43,0
+839,"Fuji 70/80, colore 30/59% monostrato",Frutta all'ingrosso > Mele,EUR/kg,2019-11-30,2019-11-30,1,1
+840,"Fuji 80 e oltre, colore 30/59% monostrato",Frutta all'ingrosso > Mele,EUR/kg,2019-11-30,2019-11-30,1,1
+841,"Fuji 70/80, colore 60 e oltre monostrato",Frutta all'ingrosso > Mele,EUR/kg,2019-11-30,2026-12-15,97,24
+842,"Fuji 80 e oltre, colore 60 e oltre monostrato",Frutta all'ingrosso > Mele,EUR/kg,2019-11-30,2026-12-15,97,34
+843,Granny Smith 70/80,Frutta all'ingrosso > Mele,EUR/kg,2019-11-30,2023-10-31,56,11
+844,Braeburn,Frutta alla produzione > Mele,EUR/kg,2019-11-30,2022-12-19,42,4
+845,"Fuji 70/80, colore 30/59% rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2020-01-13,2026-12-15,96,30
+846,"Fuji 80 e oltre, colore 30/59% rinfusa",Frutta all'ingrosso > Mele,EUR/kg,2020-01-13,2023-10-31,55,18
+847,BAROLO D.O.C.G. 2016,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,13
+848,BARBARESCO D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,13
+849,ROERO D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2020-01-13,2021-05-20,9,0
+850,ROERO ARNEIS D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,14
+851,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,12,0
+852,DOGLIANI D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2021-05-20,7,0
+853,DOGLIANI D.O.C.G. SUPERIORE 2018,Vini DOC e DOCG,EUR/hL,2020-01-13,2021-05-20,7,0
+854,NEBBIOLO D'ALBA D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,9
+855,BARBERA D'ALBA SUPERIORE D.O.C. 2017,Vini DOC e DOCG,EUR/hL,2020-01-13,2021-05-20,8,6
+856,BARBERA D'ALBA SUPERIORE D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,9
+857,BARBERA D'ALBA D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,9
+858,DOLCETTO D'ALBA D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,13
+859,LANGHE DOLCETTO D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2020-01-13,1,0
+860,LANGHE NEBBIOLO D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,13,10
+861,PIEMONTE BARBERA D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2020-01-13,2022-03-21,14,13
+862,VINO ATTO A BAROLO D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2020-03-19,2021-05-20,8,3
+863,VINO ATTO A BAROLO D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2020-03-19,2023-04-06,16,5
+864,VINO ATTO A BAROLO D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2020-03-19,2023-04-06,19,3
+865,VINO ATTO A BARBARESCO D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2020-03-19,2022-03-21,12,0
+866,VINO ATTO A BARBARESCO D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2020-03-19,2022-05-18,14,0
+867,Millefiori di Alta Montagna,Miele,EUR/kg,2020-10-31,2021-08-31,11,8
+868,BAROLO D.O.C.G. 2017,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+869,VINO ATTO A BAROLO D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2025-03-27,24,18
+870,BARBARESCO D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+871,VINO ATTO A BARBARESCO D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,0
+872,ROERO D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2021-03-17,2022-03-21,7,0
+873,ROERO ARNEIS D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+874,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,0
+875,DOGLIANI D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2022-03-21,7,0
+876,DOGLIANI D.O.C.G. SUPERIORE 2019,Vini DOC e DOCG,EUR/hL,2021-03-17,2022-03-21,7,0
+877,NEBBIOLO D'ALBA D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2021-03-17,2022-03-21,7,7
+878,BARBERA D'ALBA SUPERIORE D.O.C. 2019,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,8
+879,BARBERA D'ALBA D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+880,DOLCETTO D'ALBA D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+881,LANGHE DOLCETTO D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,0
+882,LANGHE NEBBIOLO D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,12
+883,PIEMONTE BARBERA D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2021-03-17,2023-04-06,13,13
+884,Vitelli (Sanati),Bestiame > Bovini da macello > Razza Frisona > Vitelli,EUR/kg,2021-05-31,2025-02-10,91,91
+885,Calibro 24-26,Frutta all'ingrosso > Ciliegie,EUR/kg,2021-07-05,2026-12-15,78,12
+886,Calibro 26-30,Frutta all'ingrosso > Ciliegie,EUR/kg,2021-07-05,2026-12-15,78,9
+887,Calibro 30 e oltre,Frutta all'ingrosso > Ciliegie,EUR/kg,2021-07-05,2026-12-15,78,9
+888,Mirtillo biologico,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2021-07-05,2023-06-19,31,7
+889,Mirtillo convenzionale,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2021-07-05,2023-06-19,31,8
+890,Nazionale tenero panificabile,Cereali e derivati > Frumento,EUR/t,2021-07-12,2026-12-14,130,124
+891,Nazionale tenero biscottiero,Cereali e derivati > Frumento,EUR/t,2021-07-12,2026-12-14,130,124
+892,Orzo nazionale leggero,Cereali e derivati > Orzo,EUR/t,2021-07-12,2026-12-14,130,82
+893,Laycot 40/50,Frutta all'ingrosso > Albicocche,EUR/kg,2021-07-26,2026-12-15,77,12
+894,Laycot 50/60,Frutta all'ingrosso > Albicocche,EUR/kg,2021-07-26,2026-12-15,77,11
+895,Acacia (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2026-11-30,47,30
+896,Millefiori (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2026-11-30,47,47
+897,Castagno (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2026-11-30,47,42
+898,Melata di Bosco (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2025-08-31,35,7
+899,Tarassaco (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2025-08-31,35,9
+900,Tiglio (fusto da 3 q.li),Miele,EUR/kg,2021-09-30,2025-08-31,35,28
+901,Millefiori di Alta Montagna (secchio da 25 kg),Miele,EUR/kg,2021-09-30,2026-11-30,50,44
+902,Rododendro (secchio da 25 kg),Miele,EUR/kg,2021-09-30,2026-11-30,50,43
+903,Nocciole Piemonte I.G.P. - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2021-10-03,2026-12-22,59,54
+904,Nocciole Piemonte I.G.P. BIO - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2021-10-03,2026-12-22,59,9
+905,Nocciole Tonda Gentile Trilobata - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2021-10-03,2026-12-22,59,54
+906,Nocciole Tonda Gentile Trilobata BIO - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2021-10-03,2026-12-22,59,7
+907,Anitre mute,"Avicoli, conigli e uova > Polli di allevamento a terra",EUR/kg,2021-12-06,2026-12-14,120,120
+908,ROERO ARNEIS D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2022-01-26,2024-01-22,13,13
+909,NEBBIOLO D'ALBA D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2022-01-26,2024-01-22,13,13
+910,BAROLO D.O.C.G. 2018,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+911,VINO ATTO A BAROLO D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2025-03-27,19,16
+912,BARBARESCO D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+913,VINO ATTO A BARBARESCO D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,0
+914,ROERO D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2022-03-21,2023-04-06,7,0
+915,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,0
+916,DOGLIANI D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2023-04-06,7,0
+917,DOGLIANI D.O.C.G. SUPERIORE 2020,Vini DOC e DOCG,EUR/hL,2022-03-21,2023-04-06,7,0
+918,BARBERA D'ALBA SUPERIORE D.O.C. 2020,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,0
+919,BARBERA D'ALBA D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+920,VINO ATTO A BARBERA D'ALBA D.O.C. 2018,Vini DOC e DOCG,EUR/hL,2022-03-21,2022-03-21,1,1
+921,DOLCETTO D'ALBA D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+922,LANGHE DOLCETTO D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2023-04-06,7,0
+923,LANGHE NEBBIOLO D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+924,PIEMONTE BARBERA D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-03-21,2024-01-22,12,12
+925,Maschi (250 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Razza Blonde d'Aquitaine (Garonnese),EUR/pz,2022-04-15,2026-12-14,115,108
+926,Maschi (300 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Razza Blonde d'Aquitaine (Garonnese),EUR/pz,2022-04-15,2026-12-14,115,113
+927,Maschi (400 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Razza Blonde d'Aquitaine (Garonnese),EUR/pz,2022-04-15,2026-12-14,115,113
+928,Femmine (250 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Razza Blonde d'Aquitaine (Garonnese),EUR/pz,2022-04-15,2026-12-14,115,108
+929,Femmine (300 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Razza Blonde d'Aquitaine (Garonnese),EUR/pz,2022-04-15,2026-12-14,115,113
+930,Maschi (350 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Limousine,EUR/kg,2022-04-15,2026-12-14,115,114
+931,Maschi (400 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Limousine,EUR/kg,2022-04-15,2026-12-14,115,114
+932,Maschi (450 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Limousine,EUR/kg,2022-04-15,2026-12-14,115,114
+933,Femmine (300 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Limousine,EUR/kg,2022-04-15,2026-12-14,115,114
+934,Femmine (350 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Limousine,EUR/kg,2022-04-15,2026-12-14,115,114
+935,Maschi (400 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Charolaise,EUR/kg,2022-04-15,2026-12-14,115,114
+936,Maschi (450 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Charolaise,EUR/kg,2022-04-15,2026-12-14,115,114
+937,Femmine (350 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Charolaise,EUR/kg,2022-04-15,2026-12-14,115,114
+938,Femmine (400 kg.),Bestiame > Bovini da allevamento > Razze Francesi (Ristalli) > Charolaise,EUR/kg,2022-04-15,2026-12-14,115,114
+939,VINO ATTO A BARBERA D'ALBA D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2022-05-18,2023-04-06,6,6
+940,Ciliegio (secchielli da 20-25 kg),Miele,EUR/kg,2022-05-31,2026-11-30,42,8
+941,Fuji 75 e oltre colore 60 e oltre cassoni,Frutta all'ingrosso > Mele,EUR/kg,2022-10-17,2026-12-15,59,35
+942,Angeleno 40/45,Frutta all'ingrosso > Susine,EUR/kg,2022-10-17,2023-10-31,18,7
+943,Angeleno 45/50 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2022-10-17,2023-10-31,18,7
+944,Pinot e Chardonnay per vino Alta Langa,Uve da vino > Vini DOCG,EUR/kg,2022-11-11,2022-11-11,1,0
+945,BAROLO D.O.C.G. 2019,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,13
+946,VINO ATTO A BAROLO D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2026-01-20,18,0
+947,BARBARESCO D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,13
+948,VINO ATTO A BARBARESCO D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,0
+949,ROERO D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2023-04-06,2024-01-22,6,0
+950,ROERO ARNEIS D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,13
+951,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,0
+952,DOGLIANI D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2024-01-22,6,0
+953,DOGLIANI D.O.C.G. SUPERIORE 2021,Vini DOC e DOCG,EUR/hL,2023-04-06,2024-01-22,6,0
+954,NEBBIOLO D'ALBA D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,6
+955,BARBERA D'ALBA SUPERIORE D.O.C. 2021,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,0
+956,BARBERA D'ALBA D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,13
+957,DOLCETTO D'ALBA D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,13
+958,LANGHE DOLCETTO D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2024-01-22,6,0
+959,LANGHE NEBBIOLO D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,6
+960,PIEMONTE BARBERA D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-04-06,2025-03-27,13,6
+961,VINO ATTO A BARBERA D'ALBA D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2023-06-05,2024-01-22,5,4
+962,Mirtillo convenzionale - cestini 125 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-07-21,2026-12-15,47,13
+963,Mirtillo convenzionale - cestini 250 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-07-21,2026-12-15,47,8
+964,Mirtillo convenzionale - rinfusa,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-07-21,2023-10-31,6,1
+965,Williams 60 e oltre,Frutta all'ingrosso > Pere,EUR/kg,2023-08-08,2026-12-15,46,11
+966,Gala 65/75 Try pack fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2023-10-31,4,0
+967,Gala 65/75 Try pack extra fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,33
+968,Gala 65/75 Try pack premium,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,33
+969,Gala 75/80 mono strato fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2023-10-31,4,0
+970,Gala 75/80 mono strato extra fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,33
+971,Gala 75/80 mono strato premium,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,32
+972,Gala 80/90 mono strato fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2023-10-31,4,0
+973,Gala 80/90 mono strato extra fancy,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,23
+974,Gala 80/90 mono strato premium,Frutta all'ingrosso > Mele,EUR/kg,2023-08-29,2026-12-15,45,28
+975,Nocciole Piemonte I.G.P. delle Langhe - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2023-10-02,2026-12-22,33,31
+976,Nocciole Piemonte I.G.P. delle Langhe BIO - punto resa,Nocciole > IVA esclusa,EUR/punto-100kg,2023-11-13,2026-12-22,30,13
+977,Dolcetto per vino DOGLIANI e DOGLIANI SUPERIORE,Uve da vino > Vini DOCG,EUR/kg,2023-11-13,2023-11-13,1,1
+978,Granny Smith 65/70 monostrato,Frutta all'ingrosso > Mele,EUR/kg,2023-11-21,2026-12-15,41,17
+979,Granny Smith 70/80 monostrato,Frutta all'ingrosso > Mele,EUR/kg,2023-11-21,2026-12-15,41,23
+980,Braeburn,Frutta all'ingrosso > Mele,EUR/kg,2023-11-21,2026-12-15,41,0
+981,Story Inored 65/70 Try Pack,Frutta all'ingrosso > Mele,EUR/kg,2023-11-21,2026-12-15,41,15
+982,Story Inored 70/80 Try Pack,Frutta all'ingrosso > Mele,EUR/kg,2023-11-21,2026-12-15,41,13
+983,Abate Fetel 60/65 monostrato,Frutta all'ingrosso > Pere,EUR/kg,2023-11-21,2026-12-15,41,3
+984,Abate Fetel 65/70 monostrato,Frutta all'ingrosso > Pere,EUR/kg,2023-11-21,2026-12-15,41,4
+985,Abate Fetel 70/80 monostrato,Frutta all'ingrosso > Pere,EUR/kg,2023-11-21,2026-12-15,41,3
+986,Conference 60/65 monostrato,Frutta all'ingrosso > Pere,EUR/kg,2023-11-21,2026-12-15,41,1
+987,Conference 65 e oltre monostrato,Frutta all'ingrosso > Pere,EUR/kg,2023-11-21,2026-12-15,41,1
+988,Angeleno 40/45 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2023-11-21,2026-12-15,41,14
+989,Angeleno 45/55 - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2023-11-21,2026-12-15,41,15
+990,Angeleno 55 e oltre - rinfusa,Frutta all'ingrosso > Susine,EUR/kg,2023-11-21,2026-12-15,41,12
+991,Mirtillo convenzionale - cestini 500 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-11-21,2026-12-15,41,10
+992,Mirtillo biologico - cestini 125 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-11-21,2026-12-15,41,2
+993,Mirtillo biologico - cestini 250 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-11-21,2026-12-15,41,3
+994,Mirtillo biologico - cestini 500 g,Frutta all'ingrosso > Piccoli Frutti,EUR/kg,2023-11-21,2026-12-15,41,5
+995,Maschi fino a 19 mesi,Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2024-02-26,2026-12-14,69,69
+996,Maschi da 19 a 24 mesi,Bestiame > Bovini da macello > Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia,EUR/kg,2024-02-26,2026-12-14,69,69
+997,BAROLO D.O.C.G. 2020,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+998,VINO ATTO A BAROLO D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-11-20,17,0
+999,BARBARESCO D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+1000,VINO ATTO A BARBARESCO D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,0
+1001,ROERO D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,0
+1002,ROERO ARNEIS D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+1003,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,0
+1004,DOGLIANI D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,0
+1005,DOGLIANI D.O.C.G. SUPERIORE 2022,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,0
+1006,NEBBIOLO D'ALBA D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,0
+1007,BARBERA D'ALBA SUPERIORE D.O.C. 2022,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,0
+1008,BARBERA D'ALBA D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+1009,DOLCETTO D'ALBA D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+1010,LANGHE DOLCETTO D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,0
+1011,LANGHE NEBBIOLO D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,10
+1012,VINO ATTO A BARBERA D'ALBA D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2025-03-27,7,7
+1013,PIEMONTE BARBERA D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2024-04-04,2026-01-20,12,12
+1014,Moscato per vino ASTI e MOSCATO D'ASTI,Uve da vino > Vini DOCG,EUR/kg,2024-11-11,2026-11-11,3,3
+1015,LANGHE ROSSO,Uve da vino > Vini DOC,EUR/kg,2024-11-11,2024-11-11,1,1
+1016,LANGHE FAVORITA,Uve da vino > Vini DOC,EUR/kg,2024-11-11,2026-11-11,3,3
+1017,1^ qualità (oltre 350 kg. prezzo a peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2025-02-24,2026-12-14,45,45
+1018,2^ qualità (da 250 a 350 kg. prezzo a peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2025-02-24,2026-12-14,45,45
+1019,3^ qualità (inferiore a 250 kg. prezzo a peso morto),Bestiame > Bovini da macello > Razza Frisona > Vacche,EUR/kg,2025-02-24,2026-12-14,45,45
+1020,Vitelli (Sanati) prezzo a peso morto,Bestiame > Bovini da macello > Razza Frisona > Vitelli,EUR/kg,2025-02-24,2026-12-14,45,45
+1021,BARBERA D'ALBA D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-03-27,2026-11-20,11,6
+1022,DOLCETTO D'ALBA D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-03-27,2026-11-20,11,6
+1023,PIEMONTE BARBERA D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-03-27,2026-11-20,11,6
+1024,ROERO ARNEIS D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2025-03-27,2026-11-20,11,6
+1025,BAROLO D.O.C.G. 2021,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,4
+1026,VINO ATTO A BAROLO D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,0
+1027,BARBARESCO D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,4
+1028,VINO ATTO A BARBARESCO D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,0
+1029,ROERO D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1030,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1031,DOLCETTO DI DIANO D'ALBA SUPERIORE D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1032,DOLCETTO DI DIANO D'ALBA SUPERIORE D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,0
+1033,DOGLIANI D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1034,DOGLIANI D.O.C.G. SUPERIORE 2023,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1035,NEBBIOLO D'ALBA D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,0
+1036,BARBERA D'ALBA SUPERIORE D.O.C. 2023,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,0
+1037,VINO ATTO A BARBERA D'ALBA D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1038,LANGHE DOLCETTO D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-01-20,5,0
+1039,LANGHE NEBBIOLO D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2025-05-21,2026-11-20,10,7
+1040,Acacia (quantitativi >10 q.li),Miele,EUR/kg,2025-09-30,2025-11-30,3,3
+1041,Millefiori (quantitativi >10 q.li),Miele,EUR/kg,2025-09-30,2025-11-30,3,3
+1042,Castagno (quantitativi >10 q.li),Miele,EUR/kg,2025-09-30,2025-11-30,3,3
+1043,Melata di Bosco (secchio da 25 kg),Miele,EUR/kg,2025-09-30,2026-11-30,15,9
+1044,Tarassaco (secchio da 25 kg),Miele,EUR/kg,2025-09-30,2026-11-30,15,6
+1045,Tiglio (secchio da 25 kg),Miele,EUR/kg,2025-09-30,2026-11-30,15,14
+1046,Da 24 a 48 mesi,Bestiame > Bovini da macello > Razza Piemontese > Manza,EUR/kg,2025-10-06,2026-12-14,30,30
+1047,Melata d'abete (secchio da 25 kg),Miele,EUR/kg,2025-12-31,2026-11-30,12,2
+1048,Story Inored 70/80 monostrato Premium,Frutta all'ingrosso > Mele,EUR/kg,2026-03-03,2026-12-15,11,0
+1049,BAROLO D.O.C.G. 2022,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,5
+1050,VINO ATTO A BAROLO D.O.C.G. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1051,BARBARESCO D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,2
+1052,VINO ATTO A BARBARESCO D.O.C.G. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1053,DOLCETTO DI DIANO D'ALBA D.O.C.G. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1054,DOLCETTO DI DIANO D'ALBA SUPERIORE D.O.C.G. 2024,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1055,ROERO ARNEIS D.O.C.G. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,5
+1056,ROERO D.O.C.G. 2023,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1057,DOGLIANI D.O.C.G. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1058,DOGLIANI D.O.C.G. SUPERIORE 2024,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1059,BARBERA D'ALBA D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,4
+1060,BARBERA D'ALBA SUPERIORE D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1061,VINO ATTO A BARBERA D'ALBA D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,5
+1062,DOLCETTO D'ALBA D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1063,NEBBIOLO D'ALBA D.O.C. 2024,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1064,LANGHE NEBBIOLO D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,2
+1065,PIEMONTE BARBERA D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1066,LANGHE DOLCETTO D.O.C. 2025,Vini DOC e DOCG,EUR/hL,2026-03-16,2026-11-20,5,0
+1067,Fieno loietto,Cereali e derivati > Foraggi,EUR/t,2026-05-25,2026-12-14,15,6
+1068,Erba medica,Cereali e derivati > Foraggi,EUR/t,2026-05-25,2026-12-14,15,15
+1069,"Nazionale, comune, ibrido Max 2000 DON - 5 AFLA",Cereali e derivati > Granoturco,EUR/t,2026-08-31,2026-12-14,9,9
+1070,Castagne pezzatura media - 71 a 95 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,3
+1071,Castagne pezzatura grande - fino a 70 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,2
+1072,Castagne pezzatura piccola - oltre 95 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,3
+1073,Castagne IGP Cuneo pezzatura grande - fino a 70 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,0
+1074,Castagne IGP Cuneo pezzatura media - 71 a 95 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,0
+1075,Castagne IGP Cuneo pezzatura piccola - oltre 95 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,0
+1076,Marroni pezzatura grande - fino a 65 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,2
+1077,Marroni pezzatura media - da 66 a 80 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,0
+1078,Marroni pezzatura piccola - oltre 80 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,2
+1079,Ibridi Eurogiapponesi pezzatura grande - fino a 40 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,2
+1080,Ibridi Eurogiapponesi pezzatura media - 41-50 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,2
+1081,Ibridi Eurogiapponesi pezzatura piccola - oltre 50 frutti/kg,Frutta all'ingrosso > Castagne,EUR/kg,2026-09-30,2026-12-15,4,3
+1082,Alta Langa,Uve da vino > Vini DOCG,EUR/kg,2026-11-11,2026-11-11,1,1

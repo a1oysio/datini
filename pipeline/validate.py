@@ -26,7 +26,7 @@ from pipeline import csvstore, paths
 VALID_UNITS = {
     "EUR/t", "EUR/kg", "EUR/100kg", "EUR/L", "EUR/1000L",
     "EUR/grado-hL", "EUR/grado-100kg", "EUR/100pz", "EUR/pz", "unknown",
-    "EUR/m3", "EUR/bombola",                # prodotti petroliferi
+    "EUR/m3", "EUR/hL", "EUR/punto-100kg", "EUR/bombola",                # prodotti petroliferi
 }
 
 # Le colonne dopo date e code: un minimo e un massimo per le borse, i quattro

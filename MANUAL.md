@@ -566,12 +566,12 @@ python -m pipeline.rebuild --exchange milano
 python -m tests.test_milano
 ```
 
-### Pavia
+### Pavia e Cuneo
 
-Pavia passa per `pipeline/bologna.py`, via `pipeline/pavia.py`. I listini sono CSV di un
+Passano per `pipeline/bologna.py`, via `pipeline/pavia.py` e `pipeline/cuneo.py`. I listini sono CSV di un
 portale comune a più Camere di Commercio: indice, download e parser stanno in
-`exchanges/portale/`, in `exchanges/pavia/` ci sono le categorie, l'inizio del percorso di
-ognuna (`ROOTS`) e le diciture unite (`aliases.py`). Una categoria nuova va aggiunta a mano
+`exchanges/portale/`, in `exchanges/pavia/` e `exchanges/cuneo/` ci sono le categorie, l'inizio
+del percorso di ognuna (`ROOTS`) e le diciture unite (`aliases.py`). Una categoria nuova va aggiunta a mano
 a `CATEGORIES`: il numero è nell'indirizzo della pagina (`?category=…`).
 
 Ogni aggiornamento ricontrolla 30 listini e non 3, perché le categorie escono in giorni
@@ -580,6 +580,8 @@ diversi: una in ritardo ha una data già superata dalle altre.
 ```bash
 python -m exchanges.pavia.fetcher --dest data/pavia     # ~3100 CSV, meno di un'ora
 python -m pipeline.rebuild --exchange pavia
+python -m exchanges.cuneo.fetcher --dest data/cuneo     # ~6400 CSV, un'ora e mezza
+python -m pipeline.rebuild --exchange cuneo
 python -m tests.test_portale
 ```
 

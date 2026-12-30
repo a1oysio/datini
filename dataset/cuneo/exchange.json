@@ -1,0 +1,17 @@
+{
+  "name": "Prezzi all'ingrosso di Cuneo",
+  "place": "Cuneo",
+  "lat": 44.3845,
+  "lon": 7.5427,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di commercio di Cuneo",
+  "source_url": "https://www.cuneoprezzi.it/ingrosso/",
+  "license": "Listini pubblici della Camera di commercio di Cuneo, citare la fonte",
+  "description": "Prezzi all'ingrosso rilevati dalla Camera di commercio di Cuneo: bovini di razza piemontese e di altre razze, ovini, carcasse, cereali e foraggi, frutta, nocciole, ortaggi, vini e uve, formaggi, avicoli, salumi e miele. Dal novembre 2010.",
+  "notes": [
+    "Alcuni listini sono fermi: suini dal 2018, formaggi dal 2021, salumi, tartufi e media mensile dell'ortofrutta dal 2022.",
+    "Le nocciole «a punto resa» sono in euro al quintale per ogni punto di resa in sgusciato, per esempio 8,55 con una resa del 46% fa 393,30 euro al quintale.",
+    "I vini sono quotati per annata: ogni annata è una voce, e dura un paio d'anni.",
+    "Ricostruzione automatica dei CSV della Camera di commercio: il riferimento ufficiale resta il listino pubblicato."
+  ]
+}

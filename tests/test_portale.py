@@ -1,10 +1,12 @@
-"""Il portale prezzi delle Camere di commercio: indice, colonne e voci di Pavia, su CSV
-veri in tests/fixtures/pavia/.  ``python -m tests.test_portale``.
+"""Il portale prezzi delle Camere di commercio: indice, colonne e voci di Pavia e
+Cuneo, su CSV veri in tests/fixtures/.  ``python -m tests.test_portale``.
 """
 import tempfile
 from datetime import date
 from pathlib import Path
 
+from exchanges.cuneo import parser as cuneo
+from exchanges.cuneo.aliases import canonical as cuneo_canonical
 from exchanges.pavia import parser as pavia
 from exchanges.pavia.aliases import canonical
 from exchanges.portale import parser as portale
@@ -12,12 +14,13 @@ from exchanges.portale.fetcher import parse_index
 from pipeline import csvstore
 
 ROOT = Path(__file__).parent
-FIXTURES = ROOT / "fixtures" / "pavia"
-DATASET = ROOT.parent / "dataset" / "pavia"
+FIXTURES = ROOT / "fixtures"
+DATASET = ROOT.parent / "dataset"
 
 
-def _read(rel: str):
-    meta, entries = pavia.parse_file(FIXTURES / rel)
+def _read(rel: str, exchange=pavia):
+    slug = exchange.__name__.split(".")[1]
+    meta, entries = exchange.parse_file(FIXTURES / slug / rel)
     by = {(" > ".join(e.path), e.name): e for e in entries}
     assert len(by) == len(entries), "voci doppie"
     return meta, by
@@ -86,15 +89,47 @@ def test_columns_from_header():
             raise AssertionError("prezzo illeggibile accettato")
 
 
+def test_cuneo_breeds():
+    # Il titolo della razza, su una riga sola, vale per tutti i gruppi che seguono.
+    _, by = _read("14/2026-12-14_n20599.csv", cuneo)
+    cattle = "Bestiame > Bovini da macello > "
+    assert {k[0].removeprefix(cattle).split(" > ")[0] for k in by if k[0].startswith(cattle)} >= {
+        "Razza Piemontese", "Limousine", "Razza Frisona"}
+    # Il 30 ottobre 2015 cambia la fascia di peso, non il prezzo.
+    _, by = _read("14/2015-10-30_n5191.csv", cuneo)
+    e = by[cattle + "Razza Piemontese > Vitellone inferiore a 24 mesi > Della coscia", "Femmine (da Kg. 400 a Kg. 450)"]
+    assert (e.prev_low, e.prev_high, e.low, e.high) == (3.7, 3.85, 3.7, 3.85)
+
+
+def test_cuneo_unclosed_quote():
+    # Una riga del 2026 ha una virgoletta di troppo: le sette righe dopo non vanno perse.
+    _, by = _read("21/2026-11-11_n20468.csv", cuneo)
+    e = by["Uve da vino > Vini DOC", "LANGHE FAVORITA"]
+    assert (e.unit, e.low, e.high) == ("EUR/kg", 0.89, 1.0)
+
+
+def test_cuneo_names():
+    for raw, want in (
+        (("8", "FRUMENTO DON MAX 1.250", "Thai Bonnet"), ("Cereali e derivati > Frumento", "Lungo B")),
+        (("8", "CASCAMI", "Crusca", "Sacco merce"), ("Cereali e derivati > Cascami", "Crusca (in sacchi)")),
+        (("8", "LEGUMI SECCHI E DERIVATI", "Fagioli secchi:"), None),
+        (("22", "x", "BARBERA D'ALBAD.O.C.G. 2016"), ("Vini DOC e DOCG", "BARBERA D'ALBA D.O.C. 2016")),
+        (("12", "Conigli da macello:", "Capponi"), ("Avicoli, conigli e uova > Altri volatili", "Capponi")),
+    ):
+        assert cuneo_canonical(*raw) == want, (raw, cuneo_canonical(*raw))
+
+
 def test_matches_dataset():
-    prices = csvstore.read_prices(DATASET / "prices")
-    products = csvstore.read_products(DATASET / "products.csv")
-    codes = {(p.category_path, p.name): c for c, p in products.items()}
-    for path in sorted(FIXTURES.glob("*/*.csv")):
-        meta, by = _read(str(path.relative_to(FIXTURES)))
-        for key, e in by.items():
-            assert prices[meta.issue_date.isoformat(), codes[key]] == (e.low, e.high), key
-            assert products[codes[key]].unit == e.unit != "unknown", key
+    for exchange in (pavia, cuneo):
+        slug = exchange.__name__.split(".")[1]
+        prices = csvstore.read_prices(DATASET / slug / "prices")
+        products = csvstore.read_products(DATASET / slug / "products.csv")
+        codes = {(p.category_path, p.name): c for c, p in products.items()}
+        for path in sorted((FIXTURES / slug).glob("*/*.csv")):
+            meta, by = _read(str(path.relative_to(FIXTURES / slug)), exchange)
+            for key, e in by.items():
+                assert prices[meta.issue_date.isoformat(), codes[key]] == (e.low, e.high), key
+                assert products[codes[key]].unit == e.unit != "unknown", key
 
 
 if __name__ == "__main__":

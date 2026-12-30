@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import csv
 import html
-import io
 import re
 from datetime import date
 from pathlib import Path
@@ -34,7 +33,9 @@ _BRACKET = re.compile(r"(?:euro|€|\?)\s*/\s*(100 ?kg|cad|kg|t|l)\b", re.IGNORE
 
 _UNITS = {"t": "EUR/t", "al kg": "EUR/kg", "kg": "EUR/kg", "100 kg": "EUR/100kg",
           "100kg": "EUR/100kg", "capo": "EUR/pz", "cad": "EUR/pz", "l": "EUR/L",
-          "ettolitro": "EUR/hL", "100 pezzi": "EUR/100pz"}
+          "ettolitro": "EUR/hL", "100 pezzi": "EUR/100pz", "?/kg": "EUR/kg",
+          # Nocciole: euro al quintale per ogni punto di resa in sgusciato.
+          "punto resa": "EUR/punto-100kg"}
 
 
 def unit_of(text: str) -> str:
@@ -57,7 +58,10 @@ def _price(cell: str, where: str) -> Optional[float]:
 
 def read_rows(path: Path) -> list[list[str]]:
     text = path.read_bytes().decode("cp1252", "replace")
-    return [[_clean(c) for c in row] for row in csv.reader(io.StringIO(text), delimiter=";")]
+    # Una virgoletta mai chiusa (Cuneo, uve del 2026) si porterebbe via le righe seguenti:
+    # le celle non vanno mai a capo, quindi in quelle righe le virgolette si tolgono.
+    lines = [x.replace('"', "") if x.count('"') % 2 else x for x in text.splitlines()]
+    return [[_clean(c) for c in row] for row in csv.reader(lines, delimiter=";")]
 
 
 def _header(row: list[str]) -> Optional[tuple[int, Optional[int], list[int]]]:
@@ -83,6 +87,7 @@ def parse_file(path: Path, exchange: ModuleType, canonical) -> tuple[FileMetadat
 
     entries: list[Entry] = []
     group, sub, head = "", "", None
+    section = ""    # "BLU BELGA": vale per tutte le testate che seguono, solo in SECTIONS
     title = ""      # l'ultimo titolo senza prezzi, "Cat. A - Animali maschi interi"
     for row in rows[2:]:
         found = _header(row)
@@ -97,6 +102,10 @@ def parse_file(path: Path, exchange: ModuleType, canonical) -> tuple[FileMetadat
             continue
         if head is None or sum(map(bool, row)) == 1:
             title = next(filter(None, row), title)
+            # Tre celle (";LIMOUSINE;") invece delle sei di un titolo interno (";LIMOUSINE;;;;").
+            if len(row) == 3 and row[1] and category in getattr(exchange, "SECTIONS", ()):
+                section, head = row[1], None
+                continue
         if head is None:
             continue
         name_col, unit_col, cols = head
@@ -114,6 +123,8 @@ def parse_file(path: Path, exchange: ModuleType, canonical) -> tuple[FileMetadat
         low, high = prices[-2:]
         prev = prices[:2] if len(prices) == 4 else (None, None)
         unit = unit_of(row[unit_col]) if unit_col is not None else "unknown"
+        if "punto resa" in name.lower():
+            unit = "EUR/punto-100kg"
         if unit == "unknown":
             m = _BRACKET.search(group) or _BRACKET.search(rows[0][0])
             unit = unit_of(m[1]) if m else exchange.UNITS.get(category, "unknown")
@@ -122,10 +133,10 @@ def parse_file(path: Path, exchange: ModuleType, canonical) -> tuple[FileMetadat
         if re.fullmatch(r"(?:19|20)\d\d", after):
             name = f"{name} {after}"
         note = row[max(cols) + 2] if len(row) > max(cols) + 2 else ""
-        fixed = canonical(category, f"{group} > {sub}" if sub else group, name, note)
+        fixed = canonical(category, " > ".join(filter(None, (section, group, sub))), name, note)
         if fixed is None:
             continue
-        entries.append(Entry(0, tuple(f"{exchange.ROOTS[category]} > {fixed[0]}".split(" > ")),
+        entries.append(Entry(0, tuple(filter(None, (exchange.ROOTS.get(category, "") + " > " + fixed[0]).split(" > "))),
                              fixed[1], unit, day, low, high, prev_day, *prev))
     if not entries:
         raise ValueError(f"'{path.name}': nessun prodotto")
