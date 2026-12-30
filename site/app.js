@@ -135,7 +135,7 @@ async function bootHome(params) {
 
   $('#home').hidden = false;
   $('#pins').innerHTML = [...places.values()].map(([x]) => `
-    <a class="pin" href="${placeUrl(x.place)}" style="${pinPosition(x)}">${escapeHtml(x.place)}</a>`).join('');
+    <a class="pin ${x.label || ''}" href="${placeUrl(x.place)}" style="${pinPosition(x)}">${escapeHtml(x.place)}</a>`).join('');
 
   const show = () => showPlace(places);
   $('#pins').addEventListener('click', (e) => {

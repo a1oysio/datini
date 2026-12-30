@@ -75,6 +75,13 @@ header nav { margin-left: auto; display: flex; gap: 6px 22px; flex-wrap: wrap; }
   border-radius: 50%; background: var(--band); border: 2px solid var(--accent);
   transition: transform .15s;
 }
+/* Nome sopra o sotto il pallino ("label" in exchange.json), dove a destra ce n'è un altro. */
+.pin.above, .pin.below { width: 80px; margin-left: -40px; padding: 0; justify-content: center; }
+.pin.above { margin-top: -33px; align-items: flex-start; }
+.pin.below { margin-top: -11px; align-items: flex-end; }
+.pin.above::before, .pin.below::before { left: 32px; }
+.pin.above::before { top: 25px; }
+.pin.below::before { top: 3px; }
 .pin:hover { text-decoration: underline; }
 .pin:hover::before { transform: scale(1.2); }
 .pin[aria-current]::before { background: var(--accent); box-shadow: 0 0 0 3px #f8f1dc, 0 0 0 5px var(--accent); }

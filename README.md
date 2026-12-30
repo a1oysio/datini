@@ -37,6 +37,7 @@ li mantiene aggiornati.
 | Borsa Merci di Torino | Camera di commercio di Torino, listini PDF | 2011 | frumenti, farine, mais, semi oleosi, risi, legumi, sementi, foraggi, anticrittogamici, fertilizzanti | [`dataset/torino/`](dataset/torino/README.md) |
 | CUN Grano duro | Commissione Unica Nazionale, listini PDF | 2026 | grano duro per zona (Nord, Centro, Sud, Isole) e qualità | [`dataset/cun-grano-duro/`](dataset/cun-grano-duro/README.md) |
 | Borsa Merci di Treviso | Camera di Commercio di Treviso - Belluno, listini XML | 2018 | cereali, farine, mangimi, vini (Prosecco), uve, pollame vivo e macellato | [`dataset/treviso/`](dataset/treviso/README.md) |
+| Granaria di Milano | Associazione Granaria di Milano, listini PDF | 2023 | frumenti, sfarinati, mais, biologico, semi oleosi, oli vegetali e d'oliva, farine di estrazione, foraggi, risoni e risi | [`dataset/milano/`](dataset/milano/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -101,7 +102,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -123,7 +124,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino e CUN)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano e CUN)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -178,7 +179,9 @@ stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
 [`dataset/foggia/README.md`](dataset/foggia/README.md). I dati di Torino e Treviso
 hanno una licenza più restrittiva, CC BY-NC-ND 3.0 IT: vedi
 [`dataset/torino/README.md`](dataset/torino/README.md) e
-[`dataset/treviso/README.md`](dataset/treviso/README.md). I prezzi della
+[`dataset/treviso/README.md`](dataset/treviso/README.md). I dati di Milano sono di
+proprietà dell'Associazione Granaria di Milano: si citano e **non si rivendono**, vedi
+[`dataset/milano/README.md`](dataset/milano/README.md). I prezzi della
 CUN del grano duro sono pubblici: si usano citando la fonte, vedi
 [`dataset/cun-grano-duro/README.md`](dataset/cun-grano-duro/README.md).
 

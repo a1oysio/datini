@@ -55,7 +55,7 @@ jobs:
             ${{ inputs.from && format('--from {0}', inputs.from) || '' }} \
             ${{ inputs.recheck && format('--recheck {0}', inputs.recheck) || '' }}
 
-      # Bologna, Foggia, Torino e la CUN pubblicano PDF: per leggerli serve pdftotext.
+      # Bologna, Foggia, Torino, Milano e la CUN pubblicano PDF: per leggerli serve pdftotext.
       # Come i passi delle borse, anche questo non ferma il resto: se i server
       # dei pacchetti non rispondono (successo il 2026-12-21) Verona e
       # i petroliferi si pubblicano lo stesso, le borse in PDF falliscono senza
@@ -105,6 +105,11 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.update --exchange treviso
 
+      - name: Scarica i listini nuovi di Milano
+        id: milano
+        continue-on-error: true
+        run: python -m pipeline.update --exchange milano
+
       # Prodotti petroliferi di Verona: stessa regola di Bologna, un guasto qui
       # non ferma le borse ma fa fallire il workflow dopo il commit.
       - name: Scarica le rilevazioni nuove dei petroliferi
@@ -117,7 +122,7 @@ jobs:
       # ritentano solo le fonti fallite, prima di chiamarlo guasto.
       - name: Riprova le fonti fallite
         id: riprova
-        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.energia.outcome == 'failure')
+        if: steps.pdftotext.outcome == 'success' && (steps.verona.outcome == 'failure' || steps.bologna.outcome == 'failure' || steps.foggia.outcome == 'failure' || steps.olivicoli.outcome == 'failure' || steps.torino.outcome == 'failure' || steps.cun.outcome == 'failure' || steps.treviso.outcome == 'failure' || steps.milano.outcome == 'failure' || steps.energia.outcome == 'failure')
         continue-on-error: true
         env:
           FALLITE: >-
@@ -128,6 +133,7 @@ jobs:
             ${{ steps.torino.outcome == 'failure' && 'torino' || '' }}
             ${{ steps.cun.outcome == 'failure' && 'cun-grano-duro' || '' }}
             ${{ steps.treviso.outcome == 'failure' && 'treviso' || '' }}
+            ${{ steps.milano.outcome == 'failure' && 'milano' || '' }}
             ${{ steps.energia.outcome == 'failure' && 'verona-energia' || '' }}
         run: |
           for minuti in 2 5 10; do
@@ -171,7 +177,7 @@ jobs:
       - name: Fa valere i guasti delle fonti
         if: steps.pdftotext.outcome == 'failure' || steps.riprova.outcome == 'failure'
         run: |
-          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
+          echo "pdftotext: ${{ steps.pdftotext.outcome }}, Verona: ${{ steps.verona.outcome }}, Bologna: ${{ steps.bologna.outcome }}, Foggia: ${{ steps.foggia.outcome }}, olivicoli: ${{ steps.olivicoli.outcome }}, Torino: ${{ steps.torino.outcome }}, CUN: ${{ steps.cun.outcome }}, Treviso: ${{ steps.treviso.outcome }}, Milano: ${{ steps.milano.outcome }}, petroliferi: ${{ steps.energia.outcome }}, nuovi tentativi: ${{ steps.riprova.outcome }}. Vedi i passi sopra."
           exit 1
 
       - name: Segnala il guasto con una issue

@@ -1,0 +1,21 @@
+{
+  "exchange_code": "MI",
+  "exchange_name": "Associazione Granaria di Milano",
+  "source_url": "https://www.granariamilano.it/",
+  "license": "Dati di proprieta' dell'Associazione Granaria di Milano: citare la fonte, vietata la rivendita",
+  "generated_at": "2026-12-30T12:48:57+00:00",
+  "last_issue_number": 53,
+  "first_date": "2023-12-19",
+  "last_date": "2026-12-29",
+  "n_products": 227,
+  "n_observations": 26627,
+  "n_quoted": 22689,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2023": 186,
+    "2024": 9098,
+    "2025": 8897,
+    "2026": 8446
+  }
+}

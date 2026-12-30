@@ -552,6 +552,20 @@ python -m pipeline.rebuild --exchange treviso
 python -m tests.test_treviso
 ```
 
+### Milano
+
+Milano passa per `pipeline/bologna.py`, via `pipeline/milano.py`. L'elenco dei listini
+è l'interfaccia pubblica di WordPress del sito; il parser è una sottoclasse di `Layout`
+di Bologna. Le diciture diverse dello stesso prodotto si uniscono in
+`exchanges/milano/aliases.py`. Il sito limita chi fa molte richieste: se risponde 503 si
+aspettano un paio d'ore e si rilancia, riparte da dove era arrivato.
+
+```bash
+python -m exchanges.milano.fetcher --dest data/milano     # ~150 PDF, ~15 minuti
+python -m pipeline.rebuild --exchange milano
+python -m tests.test_milano
+```
+
 ### Un'altra borsa ancora
 
 Perché un'altra borsa arrivi fino ai CSV serve:
@@ -565,5 +579,6 @@ Perché un'altra borsa arrivi fino ai CSV serve:
 3. un passo nel workflow `update-data.yml`;
 4. scrivere `dataset/<nome>/exchange.json` sul modello di quello di Verona: il
    sito e `pipeline.publish` sono già multi-borsa, il pallino compare da solo
-   sulla mappa. Servono `place`, `lat`, `lon` e `section`: li controlla
+   sulla mappa. Se il nome finisce su un pallino vicino, `"label": "above"` o `"below"` lo
+   sposta sopra o sotto. Servono `place`, `lat`, `lon` e `section`: li controlla
    `python -m tests.test_publish`.

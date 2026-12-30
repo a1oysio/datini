@@ -1,0 +1,18 @@
+{
+  "name": "Granaria di Milano",
+  "place": "Milano",
+  "lat": 45.4642,
+  "lon": 9.19,
+  "label": "above",
+  "section": "Prodotti agricoli",
+  "publisher": "Associazione Granaria di Milano",
+  "source_url": "https://www.granariamilano.it/",
+  "license": "Dati di proprietà dell'Associazione Granaria di Milano: citare la fonte, vietata la rivendita",
+  "description": "Listino settimanale dei prezzi all'ingrosso rilevati il martedì dall'Associazione Granaria di Milano: frumenti, sfarinati e cascami, granoturco e derivati, cereali minori, prodotti biologici, semi oleosi, oli vegetali e d'oliva, farine di estrazione, grassi, foraggi, risoni e risi. Dal dicembre 2023.",
+  "notes": [
+    "I dati sono di proprietà dell'Associazione Granaria di Milano: si cita sempre la fonte ed è vietato rivenderli.",
+    "Tutti i prezzi sono in euro per tonnellata. Le lettere fra parentesi dicono l'origine: (A) Italia, (B) Unione Europea, (C) resto del mondo.",
+    "La resa del riso, che cambia a ogni raccolto, non è riportata: la serie di un risone continua da un anno all'altro.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino pubblicato dall'Associazione."
+  ]
+}
