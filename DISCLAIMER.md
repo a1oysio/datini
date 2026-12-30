@@ -10,7 +10,8 @@ Le sezioni che seguono descrivono la Borsa Merci di Verona. Le particolarità de
 listini PDF di Bologna sono in
 [`dataset/bologna/README.md`](dataset/bologna/README.md). I listini di Torino
 sono in [`dataset/torino/README.md`](dataset/torino/README.md), quelli della CUN del
-grano duro in [`dataset/cun-grano-duro/README.md`](dataset/cun-grano-duro/README.md).
+grano duro in [`dataset/cun-grano-duro/README.md`](dataset/cun-grano-duro/README.md),
+quelli di Treviso in [`dataset/treviso/README.md`](dataset/treviso/README.md).
 
 ## Cosa il progetto modifica rispetto alla fonte
 

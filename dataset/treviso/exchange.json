@@ -1,0 +1,17 @@
+{
+  "name": "Borsa Merci di Treviso",
+  "place": "Treviso",
+  "lat": 45.6669,
+  "lon": 12.243,
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di Commercio di Treviso - Belluno",
+  "source_url": "https://portaleprezzitrevisobelluno.it/it/borsa-merci/borsa-merci",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di Commercio di Treviso - Belluno",
+  "description": "Prezzi all'ingrosso rilevati dalla Borsa Merci di Treviso: cereali, semi oleosi, farine e mangimi il mercoledì; vini convenzionali e biologici (Prosecco DOCG e DOC, Pinot grigio, rossi del Piave), pollame vivo e macellato il martedì; uve da vino durante la vendemmia. Dal 2018.",
+  "notes": [
+    "Le unità di misura cambiano da voce a voce: cereali e mangimi a tonnellata, vini a denominazione a litro, molti vini IGT e generici a ettogrado, uve e pollame a chilo, pulcini e pollastre a capo.",
+    "Un campo vuoto vuol dire «non quotato»: succede a molti vini e, fuori stagione, alle uve.",
+    "La Camera considera i prezzi indicativi, desunti anche dalle tendenze del mercato.",
+    "Il riferimento ufficiale resta il listino pubblicato dalla Camera di Commercio di Treviso - Belluno."
+  ]
+}

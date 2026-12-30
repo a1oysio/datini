@@ -12,23 +12,29 @@ fonte finiscono in ``revisions.csv``.
 
     python -m pipeline.update  --exchange verona-energia
     python -m pipeline.rebuild --exchange verona-energia   # da data/verona-energia
+
+Treviso ha una fonte fatta allo stesso modo -- XML numerati, elencati in una pagina, con
+i codici prodotto -- e passa di qui con il suo lettore: vedi ``Source`` e
+``pipeline/treviso.py``.
 """
 from __future__ import annotations
 
 import sys
 import time
+from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
+from types import ModuleType
 from typing import Optional
 
-from exchanges.verona import energia as source
+from exchanges.verona import energia as reader
 from pipeline import csvstore
 
 # Per csvstore.write_meta, che legge questi nomi dal modulo della borsa.
 CODE = "VR-EN"
 NAME = "Prodotti petroliferi di Verona"
 SLUG = "verona-energia"
-SOURCE_URL = source.PORTAL
+SOURCE_URL = reader.PORTAL
 LICENSE = "CC-BY-4.0"
 
 VALUES = ["price", "price_with_excise", "vat_rate", "consumer_price"]
@@ -48,8 +54,23 @@ SITE_SERIES = (("netto", 0, "prezzo netto"),
 Prices = dict[tuple[str, str], tuple[Optional[float], ...]]
 
 
+@dataclass(frozen=True)
+class Source:
+    """Una fonte a XML numerati: il modulo con nome e licenza, quello che elenca,
+    scarica e legge (``list_numbers``, ``fetch``, ``parse_file``, ``is_empty``) e le
+    colonne dei suoi CSV."""
+    exchange: ModuleType
+    reader: ModuleType
+    price_header: list[str]
+    revision_header: list[str]
+
+
+ENERGIA = Source(sys.modules[__name__], reader, PRICE_HEADER, REVISION_HEADER)
+
+
 def merge(files: list[tuple[int, Path]], prices: Prices,
-          products: dict[str, csvstore.Product], near: Optional[date] = None) -> dict:
+          products: dict[str, csvstore.Product], near: Optional[date] = None,
+          source: Source = ENERGIA) -> dict:
     """Unisce le rilevazioni a ``prices``, dal numero piu' basso: se la fonte ne
     ripubblica una con un numero nuovo, vince l'ultima."""
     stats = {"parsed": 0, "failed": 0, "new_rows": 0, "last_issue": None,
@@ -57,9 +78,9 @@ def merge(files: list[tuple[int, Path]], prices: Prices,
     fresh: set[tuple[str, str]] = set()
     for issue, path in sorted(files):
         try:
-            day, rows = source.parse_file(path, near)
+            day, rows = source.reader.parse_file(path, near)
         except ValueError as exc:
-            if not source.is_empty(path):
+            if not source.reader.is_empty(path):
                 stats["failed"] += 1
             print(f"  ! {exc}", file=sys.stderr)
             continue
@@ -79,26 +100,27 @@ def merge(files: list[tuple[int, Path]], prices: Prices,
     return stats
 
 
-def _write(dataset: Path, prices: Prices, products, last_issue: Optional[int]) -> int:
-    counts = csvstore.write_prices(dataset / "prices", prices, PRICE_HEADER)
+def _write(dataset: Path, prices: Prices, products, last_issue: Optional[int],
+           source: Source = ENERGIA) -> int:
+    counts = csvstore.write_prices(dataset / "prices", prices, source.price_header)
     n_products = csvstore.write_products(dataset / "products.csv", products, prices)
     csvstore.write_meta(dataset / "meta.json", prices, n_products, counts,
-                        last_issue, exchange=sys.modules[__name__])
+                        last_issue, exchange=source.exchange)
     return n_products
 
 
-def rebuild(src: Path, dataset: Path) -> dict:
+def rebuild(src: Path, dataset: Path, source: Source = ENERGIA) -> dict:
     files = [(int(p.stem), p) for p in src.glob("*.xml") if p.stem.isdigit()]
     prices: Prices = {}
     products: dict[str, csvstore.Product] = {}
-    stats = merge(files, prices, products)
-    stats["products"] = _write(dataset, prices, products, stats["last_issue"])
+    stats = merge(files, prices, products, source=source)
+    stats["products"] = _write(dataset, prices, products, stats["last_issue"], source)
     stats["prices"] = len(prices)
     return stats
 
 
 def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
-           sleep: float = 1.0, dry_run: bool = False) -> dict:
+           sleep: float = 1.0, dry_run: bool = False, source: Source = ENERGIA) -> dict:
     """Scarica le rilevazioni nuove, ricontrolla le ultime e le unisce ai CSV."""
     import requests
 
@@ -107,10 +129,10 @@ def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
     products = csvstore.read_products(dataset / "products.csv")
     last = meta.get("last_issue_number")
     if last is None:
-        raise SystemExit("dataset dei petroliferi vuoto: prima "
-                         "`python -m pipeline.rebuild --exchange verona-energia`.")
+        slug = source.exchange.SLUG
+        raise SystemExit(f"dataset {slug} vuoto: prima `python -m pipeline.rebuild --exchange {slug}`.")
 
-    numbers = source.list_numbers()
+    numbers = source.reader.list_numbers()
     old = [n for n in numbers if n <= last][-recheck:] if recheck else []
     new = [n for n in numbers if n > last]
 
@@ -119,12 +141,12 @@ def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
         if i:
             time.sleep(sleep)
         try:
-            files.append((num, source.fetch(num, staging)))
+            files.append((num, source.reader.fetch(num, staging)))
         except requests.RequestException as exc:
             # In indice ma non scaricabile: un guasto, non una quindicina vuota.
             raise SystemExit(f"rilevazione {num} non scaricata: {exc}")
 
-    stats = merge(files, prices, products, date.fromisoformat(meta["last_date"]))
+    stats = merge(files, prices, products, date.fromisoformat(meta["last_date"]), source)
     if stats["failed"]:
         raise SystemExit(f"{stats['failed']} rilevazioni illeggibili: il dataset non e' stato toccato.")
 
@@ -142,8 +164,8 @@ def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
     if dry_run or not (stats["new_rows"] or revisions):
         return stats
 
-    csvstore.append_revisions(dataset / "revisions.csv", revisions, REVISION_HEADER)
-    _write(dataset, prices, products, max(stats["last_issue"] or 0, last))
+    csvstore.append_revisions(dataset / "revisions.csv", revisions, source.revision_header)
+    _write(dataset, prices, products, max(stats["last_issue"] or 0, last), source)
     return stats
 
 
@@ -160,12 +182,12 @@ def for_site(products: dict[str, csvstore.Product], prices: Prices):
     return site_products, site_prices
 
 
-def main_update(args) -> int:
+def main_update(args, source: Source = ENERGIA) -> int:
     import tempfile
     with tempfile.TemporaryDirectory() as tmp:
         stats = update(args.dataset, args.staging or Path(tmp),
                        RECHECK_ISSUES if args.recheck is None else args.recheck,
-                       args.sleep, args.dry_run)
+                       args.sleep, args.dry_run, source)
     print(
         f"  rilevazioni ricontroll.: {stats['rechecked']}\n"
         f"  rilevazioni nuove      : {stats['downloaded']}\n"
@@ -178,13 +200,13 @@ def main_update(args) -> int:
     return 0
 
 
-def main_rebuild(args) -> int:
+def main_rebuild(args, source: Source = ENERGIA) -> int:
     if not args.src.is_dir() or not any(args.src.glob("*.xml")):
         print(f"Nessun XML in {args.src}. Per scaricarli:\n"
-              f"    python -m exchanges.verona.energia --dest {args.src}", file=sys.stderr)
+              f"    python -m {source.reader.__name__} --dest {args.src}", file=sys.stderr)
         return 1
     print(f"Ricostruzione di {args.dataset} da {args.src} …")
-    s = rebuild(args.src, args.dataset)
+    s = rebuild(args.src, args.dataset, source)
     print(
         f"  rilevazioni lette  : {s['parsed']}\n"
         f"  illeggibili        : {s['failed']}\n"

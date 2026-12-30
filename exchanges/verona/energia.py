@@ -54,10 +54,10 @@ def list_numbers(timeout: float = 20.0) -> list[int]:
     return numbers
 
 
-def fetch(num: int, dest: Path, timeout: float = 20.0) -> Path:
+def fetch(num: int, dest: Path, timeout: float = 20.0, url: str = XML_URL) -> Path:
     """Scarica (sempre, sovrascrivendo) l'XML della rilevazione ``num``."""
     import requests
-    resp = requests.get(XML_URL.format(num=num), headers=_HEADERS, timeout=timeout)
+    resp = requests.get(url.format(num=num), headers=_HEADERS, timeout=timeout)
     resp.raise_for_status()
     dest.mkdir(parents=True, exist_ok=True)
     out = dest / f"{num}.xml"

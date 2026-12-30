@@ -426,7 +426,7 @@ si fanno qui e semmai si riportano in agx-scraper, non il contrario.
 
 ## 7. Aggiungere un'altra borsa
 
-Le fonti sono quattro e fatte diversamente, quindi ognuna ha la sua strada fino ai
+Le fonti sono fatte diversamente, quindi ognuna ha la sua strada fino ai
 CSV; da lì in poi (validazione, pubblicazione, sito) è tutto comune.
 
 | | Verona | Bologna | Foggia | Petroliferi di Verona |
@@ -532,6 +532,24 @@ commercio di Bologna. Se l'aggiornamento salta una settimana la recupera la colo
 python -m exchanges.cun.fetcher --dest data/cun-grano-duro     # ~35 PDF, ~2 minuti
 python -m pipeline.rebuild --exchange cun-grano-duro
 python -m tests.test_cun
+```
+
+### Treviso
+
+Il portale di Treviso è parente di quello di Verona: XML numerati, con codici prodotto
+stabili. Li legge il parser di Verona, e i CSV li scrive `pipeline/energia.py` (con
+`Source`, via `pipeline/treviso.py`). I numeri si prendono dalle pagine dell'archivio,
+perché lo stesso contatore numera anche i petroliferi.
+
+L'unità di misura c'è solo nei PDF. La regola è in `unit_of`
+(`exchanges/treviso/__init__.py`): se compare una voce `unknown`, si apre il PDF dello
+stesso numero (`…/download/report/pdf/<numero>`), si legge la colonna "Unita' di misura"
+e si aggiunge il caso.
+
+```bash
+python -m exchanges.treviso --dest data/treviso     # ~900 file, ~35 minuti
+python -m pipeline.rebuild --exchange treviso
+python -m tests.test_treviso
 ```
 
 ### Un'altra borsa ancora

@@ -1,0 +1,26 @@
+{
+  "exchange_code": "TV",
+  "exchange_name": "Borsa Merci di Treviso",
+  "source_url": "https://portaleprezzitrevisobelluno.it/it/borsa-merci/borsa-merci",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di Commercio di Treviso - Belluno",
+  "generated_at": "2026-12-30T12:52:34+00:00",
+  "last_issue_number": 1514,
+  "first_date": "2018-01-09",
+  "last_date": "2026-12-23",
+  "n_products": 332,
+  "n_observations": 99399,
+  "n_quoted": 67445,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2018": 11080,
+    "2019": 11354,
+    "2020": 10629,
+    "2021": 10938,
+    "2022": 11178,
+    "2023": 11465,
+    "2024": 11300,
+    "2025": 11059,
+    "2026": 10396
+  }
+}

@@ -25,7 +25,7 @@ from pipeline import csvstore, paths
 
 VALID_UNITS = {
     "EUR/t", "EUR/kg", "EUR/100kg", "EUR/L", "EUR/1000L",
-    "EUR/grado-hL", "EUR/grado-100kg", "EUR/100pz", "unknown",
+    "EUR/grado-hL", "EUR/grado-100kg", "EUR/100pz", "EUR/pz", "unknown",
     "EUR/m3", "EUR/bombola",                # prodotti petroliferi
 }
 
