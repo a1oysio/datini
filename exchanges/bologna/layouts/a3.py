@@ -25,7 +25,20 @@ class A3(Layout):
         # delle due lo dicono le note dei singoli titoli, non la tabella.
         return ""
 
+    # Dal luglio 2011 titolo e primo sottotitolo dei risi stanno su una riga sola:
+    # "RISO - Risoni: (1 - 9)".
+    _riso = re.compile(r"^RISO - (Risoni)\b")
+
+    def heading(self, name: str, previous: str, seen: set[str]) -> str:
+        return "RISO" if self._riso.match(name) else super().heading(name, previous, seen)
+
+    def heading_sub(self, name: str) -> str:
+        m = self._riso.match(name)
+        return m[1] if m else ""
+
     def is_heading(self, name: str) -> bool:
+        if self._riso.match(name):
+            return True
         letters = [c for c in clean(name) if c.isalpha()]
         return len(letters) >= 3 and sum(c.isupper() for c in letters) / len(letters) >= 0.8
 

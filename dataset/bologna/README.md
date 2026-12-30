@@ -35,17 +35,27 @@ FRANCO PARTENZA > FRUMENTO TENERO di produzione nazionale 2026
 n° 1 - speciali di forza - prot. 13,5% min, p.s. 80 kg/hl min, c.e. 1%
 ```
 
-Quando la borsa cambia l'annata nel titolo o una caratteristica nel nome, quella
-è **un'altra voce**, con un altro codice. Non c'è nessun raggruppamento: dire che
-due diciture sono "lo stesso prodotto" sarebbe un giudizio di chi compila il
-dataset, non un dato della fonte. La conseguenza è che molte serie durano un
-anno; `first_date` e `last_date` in `products.csv` dicono quale.
+Quando la borsa cambia l'annata nel titolo o una caratteristica nel nome
+(proteine, peso specifico, resa), quella è **un'altra voce**, con un altro codice.
+Per questo molte serie durano un anno; `first_date` e `last_date` in
+`products.csv` dicono quale.
+
+Le **semplici riscritture** invece sono unite, sotto l'ultima dicitura usata: nel
+giugno 2016 il listino ha cambiato formato e tutti i nomi, e `Crusca e Cruschello`
+è diventata `crusca e cruschello`. L'elenco completo, vecchia dicitura → nuova, è
+in [`exchanges/bologna/aliases.py`](../../exchanges/bologna/aliases.py). Ci entra
+solo un cambio confermato dal prezzo: il primo listino con il nome nuovo riporta,
+per la settimana prima, il prezzo che aveva il vecchio. Se in quel momento la voce
+non era quotata la conferma manca, e le due serie restano separate.
+
+Gli avvisi `(prezzo nominale)` e `(1a quotazione)`, che la borsa aggiunge al nome
+per qualche settimana, sono tolti: per sapere quando c'erano serve il PDF.
 
 Il `code` è un numero progressivo assegnato alla prima comparsa della voce. Non
 viene dalla fonte e non ha significato, ma è stabile: `pipeline.rebuild` rilegge
 `products.csv` e riusa i codici già assegnati.
 
-Dal testo vengono tolti solo i richiami di nota — `(1)`, `(*)` — e i due punti
+Dal testo vengono tolti anche i richiami di nota — `(1)`, `(*)` — e i due punti
 finali. Nei listini fino al 2016 alcuni nomi sono troncati dal bordo della
 colonna (`… c.e.1% max; p`): restano troncati, com'erano stampati.
 
@@ -56,7 +66,10 @@ colonna (`… c.e.1% max; p`): restano troncati, com'erano stampati.
 - **Resa.** Dal 9 giugno 2016 il primo livello di `category_path` è `FRANCO
   PARTENZA` o `FRANCO ARRIVO`. Prima il listino dichiarava "resa franco arrivo o
   partenza" per tutto il foglio e la distinzione stava nelle note: il percorso
-  comincia direttamente dal titolo.
+  comincia direttamente dal titolo. Una voce unita porta il percorso attuale su
+  **tutta** la serie, anche per gli anni in cui il listino diceva altro: nel luglio
+  2020 frumenti esteri, granoturco e molti cereali minori sono passati da `FRANCO
+  PARTENZA` a `FRANCO ARRIVO`, e i risi il contrario, senza che il prezzo cambiasse.
 - **Minimo maggiore del massimo.** Per alcune voci le due colonne sono due
   qualità o due provenienze (lo dicono le note del listino), non una forbice.
 - **Non quotato.** `n.q.`, il trattino e lo `0,00` con cui il listino riempie le

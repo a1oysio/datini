@@ -4,9 +4,9 @@ Stessa destinazione di Verona -- ``dataset/bologna/`` con lo stesso schema -- ma
 strada diversa, per tre ragioni.
 
 * **Non ci sono codici prodotto.**  Una voce del listino e' la coppia (percorso,
-  nome) scritta esattamente com'e': quando la borsa ritocca una dicitura nasce
-  una voce nuova, e la vecchia finisce li'.  Nessun raggruppamento: decidere che
-  due diciture sono "lo stesso prodotto" sarebbe un giudizio nostro.  Il codice
+  nome): quando la borsa cambia l'annata o una caratteristica nasce una voce
+  nuova, e la vecchia finisce li'.  Si uniscono solo le riscritture confermate
+  dal prezzo, elencate in ``exchanges/bologna/aliases.py``.  Il codice
   e' un numero progressivo assegnato alla prima comparsa e conservato in
   ``products.csv``, che per Bologna e' quindi anche il registro dei codici.
 * **I listini non hanno un indirizzo per numero.**  Si legge l'elenco del sito

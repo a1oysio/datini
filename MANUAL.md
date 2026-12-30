@@ -479,7 +479,9 @@ python -m pipeline.rebuild --exchange bologna
 git diff --stat dataset/bologna       # deve cambiare solo quello che ci si aspetta
 ```
 
-Le voci di Bologna non sono raggruppate: vedi `dataset/bologna/README.md`.
+Quando la borsa riscrive un nome senza cambiare prodotto né prezzo, la vecchia
+dicitura si collega alla nuova in `exchanges/bologna/aliases.py` e si rifà il
+`rebuild`. Che cosa si unisce e che cosa no: `dataset/bologna/README.md`.
 
 ### Foggia
 

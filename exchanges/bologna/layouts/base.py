@@ -15,6 +15,7 @@ from datetime import date
 from typing import Optional
 
 from exchanges.bologna import table
+from exchanges.bologna.aliases import canonical
 from exchanges.bologna.pdfwords import Page
 
 # Richiami di nota: "(1)", "(4 - 8)", "(*)", "(**)".
@@ -86,6 +87,10 @@ class Layout:
         """Il titolo come entra nel percorso dei prodotti che gli stanno sotto."""
         return clean(name)
 
+    def heading_sub(self, name: str) -> str:
+        """Il sottotitolo, quando sta sulla stessa riga del titolo."""
+        return ""
+
     # -- il percorso -----------------------------------------------------------
 
     def entries(self, pages: list[Page], issue: date) -> list[Entry]:
@@ -128,10 +133,16 @@ class Layout:
                 elif self.is_heading(name):
                     st.section = self.heading(name, st.section, seen)
                     seen.add(st.section)
-                    st.sub, st.lead, st.dashed, st.base_x = "", "", False, row.x
+                    st.sub, st.lead, st.dashed, st.base_x = self.heading_sub(name), "", False, row.x
                 elif self.is_sub(name):
                     st.sub, st.dashed, st.lead = clean(name), False, ""
                     st.base_x = row.x
+        before = {(e.path, e.name) for e in out}
+        for e in out:
+            e.path, e.name = canonical(e.path, e.name)
+        if len({(e.path, e.name) for e in out}) < len(before):
+            # Una sovrascriverebbe il prezzo dell'altra: l'elenco e' sbagliato.
+            raise ValueError(f"listino del {issue}: due voci diverse unite in una (aliases.py)")
         return out
 
     def _product(self, out: list[Entry], page: int, row: table.Row, st: "_State") -> None:

@@ -165,9 +165,10 @@ def iter_rows(page: Page, headers: list[Header]) -> Iterator[Row]:
         y = words[0].y
         for h in _governing(headers, page.number, y):
             mine = [w for w in words if h.left <= w.x0 < h.right]
-            # Una cifra isolata a sinistra dei nomi e' l'ultima di un numero
-            # della tabella accanto, tagliato dal bordo della sua colonna.
-            while mine and mine[0].x0 < start.get(h.left, 0) - 3 and len(mine[0].text) <= 2 \
+            # Un numero a sinistra dei nomi non e' del nome: e' la coda di un
+            # prezzo della tabella accanto, o il numero di riga del foglio di
+            # calcolo rimasto in qualche listino ("112 Colza", fino a tre cifre).
+            while mine and mine[0].x0 < start.get(h.left, 0) - 3 and len(mine[0].text) <= 3 \
                     and not mine[0].text.isalpha():
                 mine = mine[1:]
             if not mine:

@@ -16,7 +16,7 @@ from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
 
-from exchanges.bologna import layouts
+from exchanges.bologna import aliases, layouts
 from exchanges.bologna.pdfwords import parse_tsv
 from exchanges.bologna.table import parse_day, parse_number
 from exchanges.foggia import parser as fg_parser
@@ -66,8 +66,37 @@ def _check_bologna(name: str, day: date, n: int) -> None:
 def test_bologna_a3():
     _check_bologna("2004-01-29_n05", date(2004, 1, 29), 108)
     e = next(e for e in _bologna("2004-01-29_n05", date(2004, 1, 29))
-             if e.name.startswith("Nazionale comune"))
-    assert (e.path, e.low, e.high, e.prev_date) == (("GRANOTURCO",), 193, 194, date(2004, 1, 22))
+             if e.name == "nazionale ad uso zootecnico (c.tto 103)")
+    assert (e.low, e.high, e.prev_date) == (193, 194, date(2004, 1, 22))
+
+
+def test_bologna_a3_2016():
+    """Numeri di riga davanti ai nomi ("112 Colza") e "RISO - Risoni" in un titolo solo."""
+    _check_bologna("2016-02-25_n08", date(2016, 2, 25), 126)
+    entries = _bologna("2016-02-25_n08", date(2016, 2, 25))
+    assert not [e for e in entries if e.name[:3].isdigit() or e.path[-1][:3].isdigit()]
+    assert (("RISO", "Risoni"), "Indica (60/62)") in {(e.path, e.name) for e in entries}
+
+
+def test_bologna_aliases():
+    for old in aliases.RENAMED:
+        assert aliases.canonical(*old) not in aliases.RENAMED     # ogni catena finisce
+    now = (("FRANCO ARRIVO", "CRUSCAMI di frumento tenero"), "crusca e cruschello")
+    assert aliases.canonical(("CRUSCAMI DI F. TENERO", "(rinfusa - arrivo)"), "Crusca e Cruschello") == now
+    # Un'altra annata e' un'altra voce.
+    wheat = (("FRANCO PARTENZA", "FRUMENTO TENERO di produzione nazionale 2025"), "n° 3 - fino")
+    assert aliases.canonical(*wheat) == wheat
+    # Due voci dello stesso listino unite per sbaglio: errore, non sovrascrittura.
+    a, b = [(e.path, e.name) for e in _bologna("2026-10-08_n39", date(2026, 10, 8))][:2]
+    aliases.RENAMED[a] = b
+    try:
+        _bologna("2026-10-08_n39", date(2026, 10, 8))
+    except ValueError as exc:
+        assert "aliases.py" in str(exc)
+    else:
+        raise AssertionError("due voci unite in una senza errore")
+    finally:
+        del aliases.RENAMED[a]
 
 
 def test_bologna_a4():
