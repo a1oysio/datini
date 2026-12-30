@@ -9,12 +9,12 @@ Serie storiche dei prezzi all'ingrosso dei prodotti agricoli rilevati dalle
 borse merci italiane, in formato aperto (CSV) e aggiornate automaticamente ogni
 giorno.
 
-Fino al dicembre 2026 il progetto si chiamava Datini. L'indirizzo del sito e
-dell'interfaccia JSON è cambiato da `a1oysio.github.io/datini/` a
-`a1oysio.github.io/spai/`, senza reindirizzamento; i percorsi sotto `api/` sono
-gli stessi.
+Fino al dicembre 2026 il progetto si chiamava Datini. Il sito e l'interfaccia
+JSON sono ora su `spai.markets`: gli indirizzi sotto `a1oysio.github.io/spai/`
+vengono reindirizzati, quelli sotto `a1oysio.github.io/datini/` no. I percorsi
+sotto `api/` sono gli stessi.
 
-**[Consulta i grafici](https://a1oysio.github.io/spai/)** ·
+**[Consulta i grafici](https://spai.markets/)** ·
 **[Scarica i dati](dataset/)** ·
 **[Avvertenze](DISCLAIMER.md)**
 
@@ -123,7 +123,7 @@ già uniti (`date, code, name, category_path, unit, low, high`; per i
 petroliferi i quattro prezzi al posto di `low, high`):
 
 ```python
-df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
+df = pd.read_csv("https://spai.markets/api/verona/all.csv.gz")
 ```
 
 `verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `verona-energia`. Si rigenera a ogni aggiornamento.
@@ -131,7 +131,7 @@ df = pd.read_csv("https://a1oysio.github.io/spai/api/verona/all.csv.gz")
 ### Interfaccia JSON
 
 Il sito non ha un backend: legge file JSON statici, che chiunque può usare.
-L'indirizzo base è `https://a1oysio.github.io/spai/api/`.
+L'indirizzo base è `https://spai.markets/api/`.
 
 | Percorso | Contenuto |
 |---|---|

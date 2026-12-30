@@ -103,7 +103,8 @@ trigger `workflow_run` invece che direttamente sul push.
 `Actions` → `Aggiorna i dati` → `Run workflow`.
 
 Verifica poi che `Pubblica il sito` sia partito e che
-`https://<utente>.github.io/spai/` risponda.
+`https://spai.markets/` risponda (in un fork senza dominio proprio:
+`https://<utente>.github.io/spai/`).
 
 Se il dataset e' gia' aggiornato, questa prima esecuzione trovera' **zero
 bollettini nuovi** e non committera' nulla: e' il comportamento corretto, non un
@@ -283,7 +284,7 @@ fallisce.
 
 ## 4. Il sito
 
-`https://<utente>.github.io/spai/` — catalogo con ricerca, filtri per
+`https://spai.markets/` — catalogo con ricerca, filtri per
 comparto e unità, grafico per prodotto con banda minimo-massimo, statistiche,
 download della singola serie in CSV.
 
