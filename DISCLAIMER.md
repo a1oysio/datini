@@ -21,7 +21,8 @@ Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavi
 [`dataset/piacenza/README.md`](dataset/piacenza/README.md), quelli di Reggio Emilia in
 [`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md), quelli di Bari in
 [`dataset/bari/README.md`](dataset/bari/README.md), quelli di Perugia in
-[`dataset/perugia/README.md`](dataset/perugia/README.md).
+[`dataset/perugia/README.md`](dataset/perugia/README.md), quelli delle Marche in
+[`dataset/marche/README.md`](dataset/marche/README.md).
 
 ## Gli indici SPAI
 

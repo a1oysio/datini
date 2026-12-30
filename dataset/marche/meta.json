@@ -1,0 +1,25 @@
+{
+  "exchange_code": "MAR",
+  "exchange_name": "Prezzi agricoli delle Marche",
+  "source_url": "https://www.agerborsamerci.it/listino-borsa/rilevazione-prezzi-regione-marche/",
+  "license": "Listini pubblici di AGER Borsa Merci Bologna, citare la fonte",
+  "generated_at": "2026-12-30T23:42:56+00:00",
+  "last_issue_number": 52,
+  "first_date": "2019-02-27",
+  "last_date": "2026-12-23",
+  "n_products": 71,
+  "n_observations": 12779,
+  "n_quoted": 8204,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2019": 1253,
+    "2020": 1562,
+    "2021": 1598,
+    "2022": 1598,
+    "2023": 1674,
+    "2024": 1670,
+    "2025": 1693,
+    "2026": 1731
+  }
+}

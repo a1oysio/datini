@@ -654,6 +654,19 @@ python -m pipeline.rebuild --exchange perugia
 python -m tests.test_perugia
 ```
 
+### Marche
+
+Passano per `pipeline/bologna.py`, via `pipeline/marche.py`. Una pagina sola elenca tutti i
+listini dal 2019. Una voce che comincia con parole nuove ferma la lettura: si aggiunge a `GROUPS`,
+in `exchanges/marche/aliases.py`. Lì `to_quintale` decide se un prezzo senza unità è al quintale
+o a tonnellata: se olive, uve o trifoglio passano i 150 € al quintale, la soglia va rivista.
+
+```bash
+python -m exchanges.marche.fetcher --dest data/marche     # ~370 PDF, riprendibile
+python -m pipeline.rebuild --exchange marche
+python -m tests.test_marche
+```
+
 ### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
 Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un
