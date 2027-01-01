@@ -3,13 +3,13 @@
   "exchange_name": "Prezzi all'ingrosso di Cuneo",
   "source_url": "https://www.cuneoprezzi.it/ingrosso/",
   "license": "Listini pubblici della Camera di commercio di Cuneo, citare la fonte",
-  "generated_at": "2026-12-30T15:10:30+00:00",
-  "last_issue_number": 20622,
+  "generated_at": "2027-01-01T16:50:09+00:00",
+  "last_issue_number": 20659,
   "first_date": "2010-11-05",
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-27",
   "n_products": 1082,
-  "n_observations": 299231,
-  "n_quoted": 137610,
+  "n_observations": 299438,
+  "n_quoted": 137662,
   "n_averages": 0,
   "n_revisions": 0,
   "observations_per_year": {
@@ -29,6 +29,6 @@
     "2023": 14825,
     "2024": 14762,
     "2025": 11316,
-    "2026": 9170
+    "2026": 9377
   }
 }
