@@ -122,10 +122,16 @@ jobs:
           grep -q "certificate has expired" "$RUNNER_TEMP/roma.log" || exit 1
           echo "::warning::Roma non aggiornata: il certificato di www.borsamerciroma.com e' scaduto."
 
+      # Il sito non ha mai accettato una connessione dai server di GitHub: come Roma, un
+      # avviso e niente nuovi tentativi.  Si aggiorna a mano da un computer in Italia.
       - name: Scarica i listini nuovi di Mantova
         id: mantova
         continue-on-error: true
-        run: python -m pipeline.update --exchange mantova
+        run: |
+          set -o pipefail
+          python -m pipeline.update --exchange mantova 2>&1 | tee "$RUNNER_TEMP/mantova.log" && exit 0
+          grep -q "ConnectTimeout" "$RUNNER_TEMP/mantova.log" || exit 1
+          echo "::warning::Mantova non aggiornata: il sito non accetta connessioni da GitHub. Va aggiornata a mano, vedi MANUAL.md."
 
       - name: Scarica i listini nuovi di Pavia
         id: pavia
@@ -263,6 +269,9 @@ jobs:
             messaggio="$messaggio ($rettifiche rettifiche della fonte)"
           fi
           git commit -m "$messaggio"
+          # Un'esecuzione puo' durare 40 minuti: se intanto main e' andato avanti, il push
+          # da solo verrebbe respinto e i dati raccolti andrebbero persi (2027-01-01).
+          git pull --rebase
           git push
 
       - name: Fa valere i guasti delle fonti

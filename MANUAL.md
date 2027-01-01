@@ -567,6 +567,17 @@ perché possono già rispondere con prezzi non definitivi.
 
 Il server regge **una richiesta alla volta**: con venti insieme si blocca per tutti.
 
+Dai server di GitHub il sito **non accetta connessioni**: l'aggiornamento automatico lascia
+un avviso e passa oltre, e i listini nuovi, uno a settimana, si caricano da un computer in
+Italia:
+
+```bash
+git pull --rebase
+python -m pipeline.update --exchange mantova
+python -m pipeline.validate
+git add dataset/mantova && git commit -m "dati: Mantova" && git push
+```
+
 I codici sono della fonte, che qualche volta li riusa per un prodotto diverso: quelli
 divisi sono in `_SPLIT`. Se `validate` segnala un salto, si confrontano le diciture prima
 e dopo; se è cambiato il prodotto si aggiunge il codice, con la data.
@@ -717,6 +728,10 @@ a `CATEGORIES`: il numero è nell'indirizzo della pagina (`?category=…`).
 
 Ogni aggiornamento ricontrolla 30 listini e non 3, perché le categorie escono in giorni
 diversi: una in ritardo ha una data già superata dalle altre.
+
+Le cinque borse stanno su **un solo server**, che dal 31 dicembre 2026 dopo una trentina di
+connessioni ravvicinate smette di rispondere per qualche minuto. Per questo il fetcher usa
+una connessione sola e, se cade, aspetta e riprende dallo stesso listino.
 
 ```bash
 python -m exchanges.pavia.fetcher --dest data/pavia     # ~3100 CSV, meno di un'ora

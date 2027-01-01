@@ -51,14 +51,37 @@ def parse_index(page: str, base: str, category: str) -> list[Bulletin]:
             for n, label in _LIST.findall(page)]
 
 
+_session = None     # la connessione aperta; None finche' il server non ha risposto
+
+
+def _get(url: str, timeout: float):
+    """Una pagina, sempre sulla stessa connessione: dal 2026-12-31 il server, che e' uno
+    solo per tutte le borse del portale, dopo una trentina di connessioni ravvicinate non
+    ne accetta altre per qualche minuto.  Se succede si aspetta e si riprende da li'; un
+    server che non ha mai risposto e' invece un guasto, e non si aspetta."""
+    import requests
+    global _session
+    for wait in (60, 180, None):
+        session = _session or requests.Session()
+        try:
+            resp = session.get(url, headers=_HEADERS, timeout=timeout)
+        except requests.RequestException as exc:
+            if _session is None or wait is None:
+                raise
+            print(f"  ! {url}: {type(exc).__name__}, riprovo fra {wait} secondi", flush=True)
+            time.sleep(wait)
+        else:
+            _session = session
+            return resp
+
+
 def list_bulletins(base: str, categories: dict[str, str], timeout: float = 30.0,
                    sleep: float = 0.5) -> list[Bulletin]:
     """I listini di tutte le categorie (numero -> sezione del sito), dal piu' vecchio."""
-    import requests
     out: list[Bulletin] = []
     for cat, section in categories.items():
         url = f"{base}/ingrosso/{section}/?category={cat}"
-        resp = requests.get(url, headers=_HEADERS, timeout=timeout)
+        resp = _get(url, timeout)
         resp.raise_for_status()
         found = parse_index(resp.text, base, cat)
         if not found:
@@ -75,7 +98,7 @@ def fetch(b: Bulletin, dest: Path, overwrite: bool = False, timeout: float = 30.
     if out.exists() and not overwrite:
         return 200, out
     try:
-        resp = requests.get(b.url, headers=_HEADERS, timeout=timeout)
+        resp = _get(b.url, timeout)
     except requests.RequestException:
         return 0, None
     # Un errore del portale arriva come pagina HTML, anche con stato 200.

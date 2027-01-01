@@ -4,6 +4,7 @@ Parma, Piacenza e Reggio Emilia, su CSV veri in tests/fixtures/.  ``python -m te
 import tempfile
 from datetime import date
 from pathlib import Path
+from unittest.mock import patch
 
 from exchanges.cuneo import parser as cuneo
 from exchanges.cuneo.aliases import canonical as cuneo_canonical
@@ -12,6 +13,7 @@ from exchanges.parma import parser as parma
 from exchanges.pavia.aliases import canonical
 from exchanges.piacenza import parser as piacenza
 from exchanges.portale import parser as portale
+from exchanges.portale import fetcher
 from exchanges.portale.fetcher import parse_index
 from exchanges.reggio_emilia import parser as reggio_emilia
 from pipeline import csvstore
@@ -34,6 +36,35 @@ def test_index():
             'del 23 novembre 2026</a><a href="?listCategory=7">Rilevazione del  1° marzo 2010</a>')
     assert [(b.number, b.date, b.filename) for b in parse_index(page, "http://x", "28")] == [
         (12, date(2026, 11, 23), "28/2026-11-23_n12.csv"), (7, date(2010, 3, 1), "28/2010-03-01_n7.csv")]
+
+
+def test_blocked_server():
+    import requests
+
+    def run(*answers):
+        answers, waits = list(answers), []
+
+        class Session:
+            def get(self, url, **_):
+                answer = answers.pop(0)
+                if answer is None:
+                    raise requests.ConnectTimeout("bloccato")
+                return answer
+        fetcher._session = None
+        with patch.object(requests, "Session", Session), patch.object(fetcher.time, "sleep", waits.append):
+            got = []
+            while answers:
+                try:
+                    got.append(fetcher._get("http://x", 1))
+                except requests.ConnectTimeout:
+                    got.append("errore")
+        fetcher._session = None
+        return got, waits
+
+    # Cade a meta': aspetta e riprende.  Mai risposto, o caduto del tutto: errore.
+    assert run("a", None, "b") == (["a", "b"], [60])
+    assert run(None) == (["errore"], [])
+    assert run("a", None, None, None) == (["a", "errore"], [60, 180])
 
 
 def test_first_bulletin():
