@@ -25,7 +25,8 @@ Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavi
 [`dataset/marche/README.md`](dataset/marche/README.md), quelli di Pescara in
 [`dataset/pescara/README.md`](dataset/pescara/README.md), quelli di Bolzano in
 [`dataset/bolzano/README.md`](dataset/bolzano/README.md), quelli di Catanzaro in
-[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md).
+[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md), quelli di Padova in
+[`dataset/padova/README.md`](dataset/padova/README.md).
 
 ## Cosa il progetto modifica rispetto alla fonte
 

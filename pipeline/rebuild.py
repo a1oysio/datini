@@ -90,7 +90,7 @@ def main() -> int:
     ap.add_argument("--exchange", choices=["verona", "bologna", "foggia", "foggia-olivicoli", "torino", "cun-grano-duro",
                                            "treviso", "milano", "roma", "mantova", "pavia", "cuneo",
                                            "parma", "piacenza", "reggio-emilia", "bari", "perugia", "marche", "pescara",
-                                           "bolzano", "catanzaro",
+                                           "bolzano", "catanzaro", "padova",
                                            "verona-energia"],
                     default="verona")
     ap.add_argument("--src", type=Path, default=None)
@@ -151,6 +151,9 @@ def main() -> int:
     if args.exchange == "pescara":
         from pipeline import pescara
         return pescara.main_rebuild(args)
+    if args.exchange == "padova":
+        from pipeline import padova
+        return padova.main_rebuild(args)
     if args.exchange == "bolzano":
         from pipeline import bolzano
         return bolzano.main_rebuild(args)

@@ -1,0 +1,27 @@
+{
+  "exchange_code": "PD",
+  "exchange_name": "Prezzi all'ingrosso di Padova",
+  "source_url": "https://www.pd.camcom.it/it/tutela-impresa-e-consumatore/prezzi",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di Commercio di Padova",
+  "generated_at": "2027-01-01T15:39:14+00:00",
+  "last_issue_number": 52,
+  "first_date": "2017-12-22",
+  "last_date": "2026-12-21",
+  "n_products": 145,
+  "n_observations": 27050,
+  "n_quoted": 23916,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2017": 22,
+    "2018": 2639,
+    "2019": 2430,
+    "2020": 2541,
+    "2021": 2903,
+    "2022": 3072,
+    "2023": 3128,
+    "2024": 3129,
+    "2025": 3117,
+    "2026": 4069
+  }
+}

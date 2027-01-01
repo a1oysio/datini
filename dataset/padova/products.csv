@@ -1,0 +1,146 @@
+code,name,category_path,unit,first_date,last_date,n_observations,n_quoted
+1,Limousine,Bestiame bovino > Da macello > Vitelloni maschi,EUR/kg,2018-01-08,2026-12-21,434,432
+2,Charollaise ed incroci francesi,Bestiame bovino > Da macello > Vitelloni maschi,EUR/kg,2018-01-08,2026-12-21,434,432
+3,Incroci nazionali,Bestiame bovino > Da macello > Vitelloni maschi,EUR/kg,2018-01-08,2026-12-21,434,432
+4,Simmenthal,Bestiame bovino > Da macello > Vitelloni maschi,EUR/kg,2018-01-08,2026-12-21,434,432
+5,Pezzati neri,Bestiame bovino > Da macello > Vitelloni maschi,EUR/kg,2018-01-08,2026-12-21,434,432
+6,Razze pregiate da carne extra,Bestiame bovino > Da macello > Vitelloni femmine,EUR/kg,2018-01-08,2026-12-21,434,431
+7,Limousine,Bestiame bovino > Da macello > Vitelloni femmine,EUR/kg,2018-01-08,2026-12-21,434,431
+8,Charollaise ed incroci francesi,Bestiame bovino > Da macello > Vitelloni femmine,EUR/kg,2018-01-08,2026-12-21,434,431
+9,Incroci nazionali,Bestiame bovino > Da macello > Vitelloni femmine,EUR/kg,2018-01-08,2026-12-21,434,431
+10,Simmenthal,Bestiame bovino > Da macello > Vitelloni femmine,EUR/kg,2018-01-08,2026-12-21,434,431
+11,Vitelli Blue Belga da latte (carne bianca),Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2018-01-08,2021-07-05,162,160
+12,Vitelli Bianchi e Rossi da latte (carne bianca),Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2018-01-08,2021-07-05,162,160
+13,Vitelli Bianchi e Neri da latte (carne bianca),Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2018-01-08,2021-07-05,162,160
+14,Vacche di 1^ qualità (da macelleria),Bestiame bovino > Da macello > Vacche,EUR/kg,2018-01-08,2026-12-21,434,420
+15,Vacche di 2^ qualità,Bestiame bovino > Da macello > Vacche,EUR/kg,2018-01-08,2026-12-21,434,420
+16,Vacche di 3^ qualità (da industria),Bestiame bovino > Da macello > Vacche,EUR/kg,2018-01-08,2026-12-21,434,420
+17,Vitelli Limousine 300 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+18,Vitelli Limousine 350 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+19,Vitelli Limousine 400 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+20,Vitelli Charollaise e incroci francesi 350 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+21,Vitelli Charollaise e incroci francesi 400 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+22,Vitelli Charollaise e incroci francesi 450 kg,Bestiame bovino > Da ristallo > Vitelli maschi,EUR/kg,2018-01-08,2026-12-21,434,429
+23,Vitelli Limousine 300 kg,Bestiame bovino > Da ristallo > Vitelli femmine,EUR/kg,2018-01-08,2026-12-21,434,429
+24,Vitelli Limousine 350 kg,Bestiame bovino > Da ristallo > Vitelli femmine,EUR/kg,2018-01-08,2026-12-21,434,429
+25,Vitelli Charollaise e incroci francesi 300 kg,Bestiame bovino > Da ristallo > Vitelli femmine,EUR/kg,2018-01-08,2026-12-21,434,429
+26,Vitelli Charollaise e incroci francesi 350 kg,Bestiame bovino > Da ristallo > Vitelli femmine,EUR/kg,2018-01-08,2026-12-21,434,429
+27,Vitelli Charollaise e incroci francesi 400 kg,Bestiame bovino > Da ristallo > Vitelli femmine,EUR/kg,2018-01-08,2026-12-21,434,429
+28,Pezzati neri nazionali (circa 50 kg),Bestiame bovino > Da ristallo > Vitelli maschi da latte,EUR/kg,2018-01-08,2021-07-05,162,153
+29,Simmenthal pezzato rosso nazionale (circa 65 kg),Bestiame bovino > Da ristallo > Vitelli maschi da latte,EUR/kg,2018-01-08,2021-07-05,162,153
+30,Blue Belga (65-70 kg),Bestiame bovino > Da ristallo > Vitelli maschi da latte,EUR/kg,2018-01-08,2021-07-05,162,153
+31,Blue Belga (65-70 kg),Bestiame bovino > Da ristallo > Vitelli femmine da latte,EUR/kg,2018-01-08,2021-07-05,162,153
+32,Colli Euganei bianchi DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,357
+33,Colli Euganei Pinot bianco e Chardonnay DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,357
+34,Colli Euganei Serprino DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,358
+35,Colli Euganei Moscato DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,354
+36,Colli Euganei Fior d'Arancio DOCG,Vini,EUR/L,2017-12-22,2026-12-18,398,355
+37,Colli Euganei Merlot e Rossi DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,374
+38,Colli Euganei Cabernet DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,375
+39,Friularo DOCG Bagnoli,Vini,EUR/L,2017-12-22,2026-12-18,398,276
+40,Glera atta a Prosecco DOC,Vini,EUR/L,2017-12-22,2026-12-18,398,375
+41,Glera IGT Veneto,Vini,EUR/L,2017-12-22,2026-12-18,398,313
+42,Pinot grigio atto a DOC delle Venezie,Vini,EUR/L,2017-12-22,2026-12-18,398,350
+43,Moscato IGT Veneto,Vini,EUR/L,2017-12-22,2026-12-18,398,323
+44,Raboso IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,359
+45,Merlot (gradi 10-12) IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,374
+46,Cabernet (gradi 11-12) IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,376
+47,Vino rosso,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,372
+48,Vino bianco,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,359
+49,Rosso (gradi 10-12) IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,371
+50,Bianco (gradi 10-12) IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,357
+51,Pinot bianco IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,338
+52,Chardonnay IGT Veneto,Vini,EUR/grado-hL,2017-12-22,2026-12-18,398,337
+53,Mosto concentrato rettificato (franco arrivo),Vini,EUR/grado-100kg,2017-12-22,2026-12-18,398,365
+54,Friulara DOCG Bagnoli,Uve,EUR/100kg,2018-08-17,2026-10-09,70,8
+55,Rabosa IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,21
+56,Merlot IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,29
+57,Cabernet IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,27
+58,Glera atta a Prosecco DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,46
+59,Glera IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,35
+60,Chardonnay e Pinot bianco IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,25
+61,Pinot grigio atto a DOC delle Venezie,Uve,EUR/100kg,2018-08-17,2026-10-09,70,24
+62,Moscato IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,38
+63,Bianca IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,36
+64,Rossa IGT,Uve,EUR/100kg,2018-08-17,2026-10-09,70,31
+65,Colli Euganei bianco DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,29
+66,Colli Euganei Pinot bianco e Chardonnay DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,18
+67,Colli Euganei Serprino DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,33
+68,Colli Euganei Merlot e rosso DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,26
+69,Colli Euganei Cabernet DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,23
+70,Colli Euganei Moscato DOC,Uve,EUR/100kg,2018-08-17,2026-10-09,70,22
+71,Colli Euganei Fior d'Arancio DOCG,Uve,EUR/100kg,2018-08-17,2026-10-09,70,28
+72,Colli Euganei bianchi DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,10
+73,Colli Euganei Pinot bianco e Chardonnay DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,11
+74,Colli Euganei Serprino DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,13
+75,Colli Euganei Moscato DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,15
+76,Colli Euganei Fior d'Arancio DOCG,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,14
+77,Colli Euganei Merlot e Rossi DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,3
+78,Colli Euganei Cabernet DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,2
+79,Friularo DOCG Bagnoli,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,1
+80,Glera atta a Prosecco DOC,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,49
+81,Glera IGT Veneto,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,36
+82,Pinot grigio atto a DOC delle Venezie,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,52
+83,Moscato IGT Veneto,Vini > Nuova annata,EUR/L,2018-08-31,2026-10-09,53,46
+84,Raboso IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,5
+85,Merlot (gradi 10-12) IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,20
+86,Cabernet (gradi 11-12) IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,17
+87,Vino rosso,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,18
+88,Vino bianco,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,35
+89,Rosso (gradi 10-12) IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,18
+90,Bianco (gradi 10-12) IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,32
+91,Pinot bianco IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,37
+92,Chardonnay IGT Veneto,Vini > Nuova annata,EUR/grado-hL,2018-08-31,2026-10-09,53,37
+93,Mosto concentrato rettificato (franco arrivo),Vini > Nuova annata,EUR/grado-100kg,2018-08-31,2026-10-09,53,39
+94,Glera atta a Prosecco DOC Biologica,Uve,EUR/100kg,2019-08-30,2026-10-09,61,40
+95,Pinot grigio atto a DOC delle Venezie Biologica,Uve,EUR/100kg,2019-08-30,2026-10-09,61,20
+96,Glera atta a Prosecco DOC Biologico,Vini > Nuova annata,EUR/L,2019-09-27,2026-10-09,44,35
+97,Pinot grigio atto a DOC delle Venezie Biologico,Vini > Nuova annata,EUR/L,2019-09-27,2026-10-09,44,38
+98,Glera atta a Prosecco DOC Biologico,Vini,EUR/L,2019-11-08,2026-12-18,325,300
+99,Pinot grigio atto a DOC delle Venezie Biologico,Vini,EUR/L,2019-11-08,2026-12-18,325,285
+100,Pinot Nero IGT,Uve,EUR/100kg,2020-08-21,2025-10-03,46,12
+101,Pinot Nero atto al taglio con Prosecco DOC (a ettogrado),Vini > Nuova annata,EUR/grado-hL,2020-09-18,2020-10-23,6,6
+102,Pinot Nero atto al taglio con Prosecco DOC (a ettogrado),Vini,EUR/grado-hL,2020-10-30,2021-01-15,10,9
+103,Pinot Nero atto al taglio con Prosecco DOC,Vini,EUR/L,2021-01-22,2026-12-18,168,145
+104,Vitelli Blue Belga,Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2021-07-12,2026-12-21,272,249
+105,Vitelli Bianchi e Rossi,Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2021-07-12,2026-12-21,272,249
+106,Vitelli Bianchi e Neri,Bestiame bovino > Da macello > Vitelli (carne bianca),EUR/kg,2021-07-12,2026-12-21,272,249
+107,Pezzati neri nazionali (45-55 kg),Bestiame bovino > Da ristallo > Vitelli baliotti,EUR/kg,2021-07-12,2026-12-21,272,261
+108,Simmenthal pezzato rosso nazionale (60-70 kg),Bestiame bovino > Da ristallo > Vitelli baliotti,EUR/kg,2021-07-12,2026-12-21,272,261
+109,Blue Belga (55-64 kg),Bestiame bovino > Da ristallo > Vitelli baliotti,EUR/kg,2021-07-12,2026-12-21,272,261
+110,Blue Belga (65-75 kg),Bestiame bovino > Da ristallo > Vitelli baliotti,EUR/kg,2021-07-12,2026-12-21,272,261
+111,Pinot Bianco Grigio Chardonnay atto al taglio Prosecco DOC,Uve,EUR/100kg,2021-07-30,2026-10-09,46,18
+112,Pinot Nero atto a Prosecco Rosé,Uve,EUR/100kg,2021-07-30,2026-10-09,46,13
+113,Pinot Nero atto a Prosecco Rosé,Vini > Nuova annata,EUR/L,2021-09-17,2023-11-17,16,12
+114,Pinot Nero atto a Prosecco Rosé,Vini,EUR/L,2021-10-08,2024-02-16,119,102
+115,Pinot Nero atto al taglio con Prosecco DOC,Vini > Nuova annata,EUR/L,2024-09-13,2026-10-09,17,13
+116,"Frumento n. 1 (p.s. min. 80 - imp 1% - umidità 14% - W min. 300 - prot. 13,5%)",Cereali > Frumenti teneri nazionali,EUR/t,2026-03-20,2026-12-18,36,35
+117,"Frumento n. 2 (p.s. min. 78 - imp. 1% - umidità 14% - W min. 250 - prot. 12,5%)",Cereali > Frumenti teneri nazionali,EUR/t,2026-03-20,2026-12-18,36,35
+118,Frumento n. 3 (p.s. min. 78 - imp. 1% - umidità 14% - prot. 11%),Cereali > Frumenti teneri nazionali,EUR/t,2026-03-20,2026-12-18,36,35
+119,CWRS n. 1 (Ravenna),Cereali > Frumenti esteri,EUR/t,2026-03-20,2026-12-18,36,36
+120,Northern spring n. 2 (prot. 15% minimo) (Ravenna),Cereali > Frumenti esteri,EUR/t,2026-03-20,2026-12-18,36,36
+121,Frumento tenero estero panificabile (p.s. 76 - prot. 11% - W 220) (franco arrivo),Cereali > Frumenti esteri,EUR/t,2026-03-20,2026-12-18,36,36
+122,Giallo ibrido farinoso Padova - Max 5 ppb Aflatossine,Cereali > Granoni (mais) nazionali,EUR/t,2026-03-20,2026-12-18,36,36
+123,Giallo ibrido farinoso Padova - Max 20 ppb Aflatossine,Cereali > Granoni (mais) nazionali,EUR/t,2026-03-20,2026-12-18,36,36
+124,Giallo alimentare nazionale,Cereali > Granoni (mais) nazionali,EUR/t,2026-03-20,2026-12-18,36,36
+125,Giallo ibrido nazionale da essiccare base 25% di umidità,Cereali > Granoni (mais) nazionali,EUR/t,2026-03-20,2026-12-18,36,7
+126,Farinosi esteri Franco Arrivo - Uso Alimentare,Cereali > Granoni (mais) esteri,EUR/t,2026-03-20,2026-12-18,36,35
+127,Farinosi esteri Franco Arrivo - Zootecnico - Max 5 ppb Aflatossine,Cereali > Granoni (mais) esteri,EUR/t,2026-03-20,2026-12-18,36,35
+128,Farinosi esteri Franco Partenza Porto (Venezia/Ravenna),Cereali > Granoni (mais) esteri,EUR/t,2026-03-20,2026-12-18,36,35
+129,Avena estera bianca p.s. 50/55 (franco arrivo),Cereali > Altri cereali,EUR/t,2026-03-20,2026-12-18,36,28
+130,Orzo nazionale p.s. 60/62 umidità 14%,Cereali > Altri cereali,EUR/t,2026-03-20,2026-12-18,36,29
+131,Orzo nazionale p.s. 63/65 umidità 14%,Cereali > Altri cereali,EUR/t,2026-03-20,2026-12-18,36,29
+132,Orzo estero p.s. 64/65 (franco arrivo),Cereali > Altri cereali,EUR/t,2026-03-20,2026-12-18,36,33
+133,Sorgo nazionale,Cereali > Altri cereali,EUR/t,2026-03-20,2026-12-18,36,19
+134,Crusca / Cruschello (Rinfusa - Franco Arrivo),Prodotti della macinazione > Prodotti del grano tenero,EUR/t,2026-03-20,2026-12-18,36,36
+135,Crusca / Cruschello (Sacco - Franco Partenza),Prodotti della macinazione > Prodotti del grano tenero,EUR/t,2026-03-20,2026-12-18,36,35
+136,Germe (rinfusa),Prodotti della macinazione > Prodotti del granoturco,EUR/t,2026-03-20,2026-12-18,36,15
+137,Farinetta per uso zootecnico (rinfusa),Prodotti della macinazione > Prodotti del granoturco,EUR/t,2026-03-20,2026-12-18,36,23
+138,Seme di soja integrale nazionale umid. 13% c.e. 2%,Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,35
+139,Seme di soja integrale estero umid. 13% c.e. 2%,Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,34
+140,Seme di soja tostato umid. 13%,Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,30
+141,"Farina di estrazione di soja (prot. 46,5%) (Nazionale/Estera)",Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,29
+142,Farina di estrazione di soja (prot. 44%) (Nazionale/Estera),Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,28
+143,Farina di estrazione di girasole estero Pellets (37/38% prot.),Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,25
+144,Farina estrazione girasole estero Farina (27/30% prot.),Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,25
+145,Farina estrazione colza e ravizzone estera e/o nazionale (33-34% prot.),Materie prime per mangimifici > Semi oleosi e proteici,EUR/t,2026-03-20,2026-12-18,36,21

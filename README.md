@@ -51,6 +51,7 @@ li mantiene aggiornati.
 | Borsa Merci di Pescara | Camera di commercio Chieti Pescara, listini PDF | 2017 | cereali, farine, semole e paste, foraggi, legumi, sementi, oli d'oliva e di semi, olive, vini e uve d'Abruzzo, bovini, ovini | [`dataset/pescara/`](dataset/pescara/README.md) |
 | Prezzi all'ingrosso di Bolzano | IRE, Camera di commercio di Bolzano, listini PDF mensili | 2025 | mele per varietà e calibro, mele biologiche, vini DOC dell'Alto Adige, birra, latte e formaggi, bestiame da macello, sementi, fertilizzanti, fitofarmaci, legna e cippato | [`dataset/bolzano/`](dataset/bolzano/README.md) |
 | Olio di oliva della Calabria | Camera di commercio di Catanzaro, Crotone e Vibo Valentia, listini PDF | 2023 | olio extravergine, biologico, Calabria IGP, vergine, lampante, sansa greggia; fermo al giugno 2026 | [`dataset/catanzaro/`](dataset/catanzaro/README.md) |
+| Prezzi all'ingrosso di Padova | Camera di Commercio di Padova, listini PDF | 2018 | bovini da macello e da ristallo, vini dei Colli Euganei e del Veneto, uve; dal marzo 2026 cereali, mais, soia e farine per mangimi | [`dataset/padova/`](dataset/padova/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -115,7 +116,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://spai.markets/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `marche`, `pescara`, `bolzano`, `catanzaro`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `marche`, `pescara`, `bolzano`, `catanzaro`, `padova`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -137,7 +138,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Roma, Bari, Perugia, Marche, Pescara, Bolzano, Catanzaro e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Roma, Bari, Perugia, Marche, Pescara, Bolzano, Catanzaro, Padova e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -203,11 +204,12 @@ Pavia, di Cuneo, dell'Emilia, dell'Umbria, dell'AGER per le Marche e dell'IRE di
 [`dataset/bolzano/README.md`](dataset/bolzano/README.md). Bari e Pescara chiedono
 un'autorizzazione per la riproduzione, vedi
 [`dataset/bari/README.md`](dataset/bari/README.md) e
-[`dataset/pescara/README.md`](dataset/pescara/README.md). I dati di Torino, Treviso e Catanzaro
+[`dataset/pescara/README.md`](dataset/pescara/README.md). I dati di Torino, Treviso, Catanzaro e Padova
 hanno una licenza più restrittiva, CC BY-NC-ND 3.0 IT: vedi
 [`dataset/torino/README.md`](dataset/torino/README.md),
-[`dataset/treviso/README.md`](dataset/treviso/README.md) e
-[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md). I dati di Milano sono di
+[`dataset/treviso/README.md`](dataset/treviso/README.md),
+[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md) e
+[`dataset/padova/README.md`](dataset/padova/README.md). I dati di Milano sono di
 proprietà dell'Associazione Granaria di Milano: si citano e **non si rivendono**, vedi
 [`dataset/milano/README.md`](dataset/milano/README.md). I prezzi della
 CUN del grano duro sono pubblici: si usano citando la fonte, vedi

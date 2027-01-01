@@ -1,0 +1,19 @@
+{
+  "name": "Prezzi all'ingrosso di Padova",
+  "place": "Padova",
+  "lat": 45.4064,
+  "lon": 11.8768,
+  "label": "below",
+  "section": "Prodotti agricoli",
+  "publisher": "Camera di Commercio di Padova",
+  "source_url": "https://www.pd.camcom.it/it/tutela-impresa-e-consumatore/prezzi",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di Commercio di Padova",
+  "description": "Prezzi all'ingrosso in provincia di Padova, ogni settimana: bovini da macello e da ristallo il lunedì; vini dei Colli Euganei, Friularo, Glera e Pinot grigio, uve durante la vendemmia, cereali, mais, soia e farine per mangimi il venerdì. Vini e bovini dal 2018, cereali dal marzo 2026.",
+  "notes": [
+    "I prezzi sono medie delle risposte di un campione di operatori, calcolate dalla Camera.",
+    "Fra settembre e novembre il listino dei vini ha due annate: quella in corso sta in «Vini», la nuova in «Vini > Nuova annata». Quando la vecchia esce dal listino la nuova ne prende il posto: lì il prezzo può saltare.",
+    "Le unità cambiano da voce a voce: cereali a tonnellata, bovini a chilo di peso vivo, uve al quintale, vini a litro o a ettogrado.",
+    "Un campo vuoto vuol dire «non quotato». Mancano sette rilevazioni fra il 2018 e il 2021, che la Camera ha online solo in Excel.",
+    "Il riferimento ufficiale resta il listino pubblicato dalla Camera di Commercio di Padova."
+  ]
+}

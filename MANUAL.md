@@ -693,6 +693,20 @@ python -m pipeline.rebuild --exchange catanzaro
 python -m tests.test_catanzaro
 ```
 
+### Padova
+
+Passa per `pipeline/bologna.py`, via `pipeline/padova.py`. L'indice viene dall'API JSON del sito
+(Plone), una sezione per listino, in `LISTS`. Un'intestazione di gruppo nuova ferma la lettura: si
+aggiunge a `HEADINGS`, in `exchanges/padova/parser.py`, e una riga di note a `_TEXT`. Un PDF
+illeggibile dei vini va in `_WRONG`, in `exchanges/padova/fetcher.py`: i suoi prezzi si prendono dal
+listino dopo.
+
+```bash
+python -m exchanges.padova.fetcher --dest data/padova     # ~855 PDF, riprendibile
+python -m pipeline.rebuild --exchange padova
+python -m tests.test_padova
+```
+
 ### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
 Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un
