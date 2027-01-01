@@ -1,0 +1,16 @@
+{
+  "name": "Olio di oliva della Calabria",
+  "place": "Catanzaro",
+  "lat": 38.9098,
+  "lon": 16.5877,
+  "section": "Olio di oliva",
+  "publisher": "Camera di commercio di Catanzaro, Crotone e Vibo Valentia",
+  "source_url": "https://czkrvv.camcom.it/informazione-economica/prezzi/",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di commercio di Catanzaro, Crotone e Vibo Valentia",
+  "description": "Prezzi all'ingrosso dell'olio di oliva in Calabria, rilevati dalla commissione prezzi della Camera di commercio quasi ogni settimana: extravergine, biologico, Calabria IGP, vergine, lampante e sansa greggia. Dal 26 ottobre 2023.",
+  "notes": [
+    "La serie si ferma al 18 giugno 2026: da luglio i prezzi escono solo come immagini, che qui non si leggono. Riprende se la Camera pubblica i PDF.",
+    "Prezzi alla produzione, merce alla rinfusa, franco luogo di conservazione, IVA esclusa.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino della Camera di commercio."
+  ]
+}

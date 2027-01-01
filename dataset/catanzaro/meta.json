@@ -1,0 +1,21 @@
+{
+  "exchange_code": "CZ",
+  "exchange_name": "Olio di oliva della Calabria",
+  "source_url": "https://czkrvv.camcom.it/informazione-economica/prezzi/",
+  "license": "CC BY-NC-ND 3.0 IT, Camera di commercio di Catanzaro, Crotone e Vibo Valentia",
+  "generated_at": "2027-01-01T14:50:58+00:00",
+  "last_issue_number": 25,
+  "first_date": "2023-10-26",
+  "last_date": "2026-06-18",
+  "n_products": 7,
+  "n_observations": 651,
+  "n_quoted": 613,
+  "n_averages": 0,
+  "n_revisions": 0,
+  "observations_per_year": {
+    "2023": 63,
+    "2024": 217,
+    "2025": 224,
+    "2026": 147
+  }
+}

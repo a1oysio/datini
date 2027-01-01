@@ -1,0 +1,17 @@
+{
+  "name": "Prezzi all'ingrosso di Bolzano",
+  "place": "Bolzano",
+  "lat": 46.4983,
+  "lon": 11.3548,
+  "section": "Prodotti agricoli",
+  "publisher": "IRE, Camera di commercio di Bolzano",
+  "source_url": "https://www.wifo.bz.it/it/temi/rilevazioni-dei-prezzi/prezzi-all-ingrosso.html",
+  "license": "Listini pubblici dell'IRE, riutilizzabili citando la fonte",
+  "description": "Prezzi all'ingrosso in provincia di Bolzano, ogni mese: mele per varietà e calibro, anche biologiche, vini DOC dell'Alto Adige, birra, latte e formaggi, bestiame da macello, sementi, concimi, fitofarmaci, legna e cippato. Dal gennaio 2025.",
+  "notes": [
+    "La rilevazione è mensile: la data è l'ultimo giorno del mese.",
+    "Mancano marzo e maggio 2026: in quei PDF i prezzi sono disegnati e non si leggono in automatico.",
+    "Alcuni fitofarmaci hanno prezzi palesemente sbagliati nella fonte, soprattutto fra maggio 2025 e febbraio 2026: qui restano come pubblicati.",
+    "Lettura automatica dei PDF: il riferimento ufficiale resta il listino dell'IRE."
+  ]
+}

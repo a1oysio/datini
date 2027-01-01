@@ -43,7 +43,7 @@ from pipeline import csvstore
 RECHECK_ISSUES = 3
 
 # Sotto queste parole un PDF senza prezzi e' un avviso di chiusura o una pagina
-# vuota: il listino vero piu' corto (Foggia, olivicoli, n. 1 del 2024) ne ha 372.
+# vuota: il listino vero piu' corto (Catanzaro, n. 1 del 2023) ne ha 114.
 NOTICE_WORDS = 100
 
 Prices = dict[tuple[str, str], tuple[Optional[float], Optional[float]]]
@@ -66,7 +66,8 @@ BOLOGNA = Source(exchange, fetcher, parser)
 
 def _is_notice(path: Path) -> bool:
     try:
-        return sum(len(p.words) for p in read_pages(path)) < NOTICE_WORDS
+        # Solo parole con una lettera: nei listini di Bolzano disegnati il testo e' fatto di numeri di riga.
+        return sum(any(c.isalpha() for c in w.text) for p in read_pages(path) for w in p.words) < NOTICE_WORDS
     except ValueError:
         return False        # PDF corrotto: un guasto
 

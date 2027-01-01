@@ -49,6 +49,8 @@ li mantiene aggiornati.
 | Borsa Merci di Perugia | Camera di commercio dell'Umbria, listini PDF | 2025 | frumento tenero, farine e semole, cruscami, cereali minori, tartufi e zafferano, biologico, legumi, oli d'oliva e di semi, vini, bovini da allevamento e da macello, ovini, equini, avicoli, fieno e paglia | [`dataset/perugia/`](dataset/perugia/README.md) |
 | Prezzi agricoli delle Marche | AGER Borsa Merci, listini PDF | 2019 | frumento duro e tenero, orzo, sorgo, granoturco, cruscami, farine di soia, favino, ceci, piselli, sementi, olive, uve, fieno e paglia | [`dataset/marche/`](dataset/marche/README.md) |
 | Borsa Merci di Pescara | Camera di commercio Chieti Pescara, listini PDF | 2017 | cereali, farine, semole e paste, foraggi, legumi, sementi, oli d'oliva e di semi, olive, vini e uve d'Abruzzo, bovini, ovini | [`dataset/pescara/`](dataset/pescara/README.md) |
+| Prezzi all'ingrosso di Bolzano | IRE, Camera di commercio di Bolzano, listini PDF mensili | 2025 | mele per varietà e calibro, mele biologiche, vini DOC dell'Alto Adige, birra, latte e formaggi, bestiame da macello, sementi, fertilizzanti, fitofarmaci, legna e cippato | [`dataset/bolzano/`](dataset/bolzano/README.md) |
+| Olio di oliva della Calabria | Camera di commercio di Catanzaro, Crotone e Vibo Valentia, listini PDF | 2023 | olio extravergine, biologico, Calabria IGP, vergine, lampante, sansa greggia; fermo al giugno 2026 | [`dataset/catanzaro/`](dataset/catanzaro/README.md) |
 | Prodotti petroliferi di Verona | Camera di Commercio di Verona, rilevazioni quindicinali XML | 2016 | gasolio da riscaldamento, autotrazione e agricolo, olio combustibile, GPL | [`dataset/verona-energia/`](dataset/verona-energia/README.md) |
 
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
@@ -128,7 +130,7 @@ petroliferi i quattro prezzi al posto di `low, high`):
 df = pd.read_csv("https://spai.markets/api/verona/all.csv.gz")
 ```
 
-`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `marche`, `pescara`, `verona-energia`. Si rigenera a ogni aggiornamento.
+`verona`, `bologna`, `foggia`, `foggia-olivicoli`, `torino`, `cun-grano-duro`, `treviso`, `milano`, `pavia`, `cuneo`, `mantova`, `roma`, `parma`, `piacenza`, `reggio-emilia`, `bari`, `perugia`, `marche`, `pescara`, `bolzano`, `catanzaro`, `verona-energia`. Si rigenera a ogni aggiornamento.
 
 ### Interfaccia JSON
 
@@ -152,7 +154,7 @@ README prima di essere pubblicato.
 ## Architettura
 
 ```
-exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Roma, Bari, Perugia, Marche, Pescara e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
+exchanges/   scaricamento e lettura delle fonti (XML di Verona e Treviso, PDF di Bologna, Foggia, Torino, Milano, Roma, Bari, Perugia, Marche, Pescara, Bolzano, Catanzaro e CUN, CSV di Pavia, Cuneo, Parma, Piacenza e Reggio Emilia, HTML di Mantova)
 pipeline/    update, rebuild, validate, publish
 dataset/     i CSV: la sorgente di verità
 site/        sito statico; site/api/ è generato al deploy e non è versionato
@@ -206,21 +208,23 @@ citando la fonte, vedi [`dataset/bologna/README.md`](dataset/bologna/README.md).
 stesso vale per i listini pubblici della Camera di Commercio di Foggia, vedi
 [`dataset/foggia/README.md`](dataset/foggia/README.md), per quelli della Borsa Merci di
 Roma, vedi [`dataset/roma/README.md`](dataset/roma/README.md), e di quelle di Cremona - Mantova -
-Pavia, di Cuneo, dell'Emilia, dell'Umbria e dell'AGER per le Marche, che non dichiarano una licenza, vedi
+Pavia, di Cuneo, dell'Emilia, dell'Umbria, dell'AGER per le Marche e dell'IRE di Bolzano, che non dichiarano una licenza, vedi
 [`dataset/pavia/README.md`](dataset/pavia/README.md),
 [`dataset/mantova/README.md`](dataset/mantova/README.md),
 [`dataset/cuneo/README.md`](dataset/cuneo/README.md),
 [`dataset/parma/README.md`](dataset/parma/README.md),
 [`dataset/piacenza/README.md`](dataset/piacenza/README.md),
 [`dataset/reggio-emilia/README.md`](dataset/reggio-emilia/README.md),
-[`dataset/perugia/README.md`](dataset/perugia/README.md) e
-[`dataset/marche/README.md`](dataset/marche/README.md). Bari e Pescara chiedono
+[`dataset/perugia/README.md`](dataset/perugia/README.md),
+[`dataset/marche/README.md`](dataset/marche/README.md) e
+[`dataset/bolzano/README.md`](dataset/bolzano/README.md). Bari e Pescara chiedono
 un'autorizzazione per la riproduzione, vedi
 [`dataset/bari/README.md`](dataset/bari/README.md) e
-[`dataset/pescara/README.md`](dataset/pescara/README.md). I dati di Torino e Treviso
+[`dataset/pescara/README.md`](dataset/pescara/README.md). I dati di Torino, Treviso e Catanzaro
 hanno una licenza più restrittiva, CC BY-NC-ND 3.0 IT: vedi
-[`dataset/torino/README.md`](dataset/torino/README.md) e
-[`dataset/treviso/README.md`](dataset/treviso/README.md). I dati di Milano sono di
+[`dataset/torino/README.md`](dataset/torino/README.md),
+[`dataset/treviso/README.md`](dataset/treviso/README.md) e
+[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md). I dati di Milano sono di
 proprietà dell'Associazione Granaria di Milano: si citano e **non si rivendono**, vedi
 [`dataset/milano/README.md`](dataset/milano/README.md). I prezzi della
 CUN del grano duro sono pubblici: si usano citando la fonte, vedi

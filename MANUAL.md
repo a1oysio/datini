@@ -681,6 +681,32 @@ python -m pipeline.rebuild --exchange pescara
 python -m tests.test_pescara
 ```
 
+### Bolzano
+
+Passa per `pipeline/bologna.py`, via `pipeline/bolzano.py`. Il listino è mensile: vale la data
+dell'ultimo giorno del mese. Un'unità nuova ferma la lettura: si aggiunge a `_UNITS`, in
+`exchanges/bolzano/parser.py`. Se un PDF ha i prezzi disegnati invece che scritti (marzo e maggio
+2026) l'aggiornamento lo salta con un avviso, e quel mese resta vuoto finché l'IRE non lo ripubblica.
+
+```bash
+python -m exchanges.bolzano.fetcher --dest data/bolzano     # ~23 PDF da 3,5 MB
+python -m pipeline.rebuild --exchange bolzano
+python -m tests.test_bolzano
+```
+
+### Catanzaro (olio di oliva della Calabria)
+
+Passa per `pipeline/bologna.py`, via `pipeline/catanzaro.py`. L'aggiornamento legge le pagine degli
+ultimi due anni. Le voci sono sette, in `_NAMES`, in `exchanges/catanzaro/parser.py`: se cambiano la
+lettura si ferma. Dal luglio 2026 i prezzi escono solo come immagini fra le notizie del sito; se la
+Camera carica i PDF, come ha fatto più volte a blocchi, entrano da soli.
+
+```bash
+python -m exchanges.catanzaro.fetcher --dest data/catanzaro     # ~90 PDF
+python -m pipeline.rebuild --exchange catanzaro
+python -m tests.test_catanzaro
+```
+
 ### Pavia, Cuneo, Parma, Piacenza e Reggio Emilia
 
 Passano per `pipeline/bologna.py`, via `pipeline/<borsa>.py`. I listini sono CSV di un

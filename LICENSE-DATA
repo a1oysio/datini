@@ -37,6 +37,11 @@ Nessuna licenza dichiarata trovata: citare la fonte. Vedi dataset/marche/README.
 I dati di dataset/pescara/ vengono dai listini pubblici della Camera di commercio Chieti
 Pescara, che sul sito vieta ogni utilizzo non autorizzato. Le condizioni sono in
 dataset/pescara/README.md.
+I dati di dataset/bolzano/ vengono dai listini pubblici dell'IRE, Camera di commercio di
+Bolzano. Nessuna licenza dichiarata trovata: citare la fonte. Vedi dataset/bolzano/README.md.
+I dati di dataset/catanzaro/ vengono dai listini della Camera di commercio di Catanzaro,
+Crotone e Vibo Valentia, che sul sito dichiara la licenza CC BY-NC-ND 3.0 Italia: nessun uso
+commerciale, nessuna opera derivata. Vedi dataset/catanzaro/README.md.
 I prezzi di dataset/cun-grano-duro/ sono quelli pubblici della Commissione Unica
 Nazionale del grano duro: citare la fonte. Vedi dataset/cun-grano-duro/README.md.
 

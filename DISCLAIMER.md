@@ -23,7 +23,9 @@ Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavi
 [`dataset/bari/README.md`](dataset/bari/README.md), quelli di Perugia in
 [`dataset/perugia/README.md`](dataset/perugia/README.md), quelli delle Marche in
 [`dataset/marche/README.md`](dataset/marche/README.md), quelli di Pescara in
-[`dataset/pescara/README.md`](dataset/pescara/README.md).
+[`dataset/pescara/README.md`](dataset/pescara/README.md), quelli di Bolzano in
+[`dataset/bolzano/README.md`](dataset/bolzano/README.md), quelli di Catanzaro in
+[`dataset/catanzaro/README.md`](dataset/catanzaro/README.md).
 
 ## Gli indici SPAI
 
