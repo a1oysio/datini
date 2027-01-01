@@ -10,8 +10,6 @@ const fmtNum = (n) => n.toLocaleString('it-IT');
 const fmtPrice = (v) => v == null ? '—'
   : v.toLocaleString('it-IT', { maximumFractionDigits: Math.abs(v) < 10 ? 3 : 2 });
 
-const REPO = 'https://github.com/a1oysio/spai';
-
 let EXCHANGE = null, API = '';
 let CATALOG = [];
 let META = {};
@@ -76,7 +74,6 @@ async function boot() {
   $('#crumb-place').textContent = EXCHANGE.place;
   $('#crumb-place').href = placeUrl(EXCHANGE.place);
   $('#crumb-section').textContent = EXCHANGE.section;
-  $('#nav-csv').href = `${REPO}/tree/main/dataset/${EXCHANGE.slug}`;
   // Generato al deploy da pipeline.publish: prezzi e anagrafica in un CSV solo.
   $('#nav-bulk').href = `${API}/all.csv.gz`;
   $('#nav-bulk').hidden = false;

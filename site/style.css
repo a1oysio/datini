@@ -44,13 +44,29 @@ a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 header {
-  padding: 12px var(--gutter); border-bottom: 1px solid var(--rule);
+  position: relative; padding: 12px 80px 12px var(--gutter); border-bottom: 1px solid var(--rule);
   display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline;
 }
 header h1 { font-size: 34px; font-weight: 700; line-height: 1; }
 header h1 a { color: inherit; text-decoration: none; }
 header .sub { font: 500 20px/1.2 var(--serif); }
-header nav { margin-left: auto; display: flex; gap: 6px 22px; flex-wrap: wrap; }
+header nav { margin-left: auto; align-self: center; display: flex; gap: 6px 22px; flex-wrap: wrap; align-items: center; }
+/* Il disegno fa da pulsante: il nome sta in aria-label e title. */
+.download { align-self: center; border-radius: 3px; }
+.download svg { display: block; height: 44px; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.download .sheet, .download .label { fill: var(--panel); }
+.download .arrow { fill: var(--accent); stroke: var(--panel); paint-order: stroke; stroke-width: 3; transition: transform .15s; }
+.download .crate { fill: var(--band); }
+.download .rim { fill: #d9b062; }
+.download .slat { fill: none; stroke-width: 1.5; }
+.download:hover .arrow { transform: translateY(3px); }
+/* L'angolo di pagina piegato col gatto di GitHub: si tocca solo il triangolo. */
+.corner { position: absolute; top: 0; right: 0; width: 64px; height: 64px; clip-path: polygon(0 0, 100% 0, 100% 100%); }
+.corner svg { display: block; fill: var(--panel); }
+.corner .fold { fill: var(--accent); }
+.corner:hover .fold { fill: var(--ochre); }
+.corner:focus-visible { outline: none; }
+.corner:focus-visible .fold { fill: var(--ochre); }
 
 /* ---------- prima pagina: mappa e pannello ---------- */
 #home {
@@ -188,7 +204,7 @@ aside { border-right: 1px solid var(--rule); display: flex; flex-direction: colu
 .note { margin-top: 16px; padding: 10px 12px; border: 1px solid var(--band); background: var(--accent-soft); font-size: 14px; max-width: 80ch; }
 footer { padding: 9px var(--gutter); border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
 
-@media (prefers-reduced-motion: reduce) { .pin::before { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .pin::before, .download .arrow { transition: none; } }
 
 /* ---------- telefoni e tablet stretti ----------
    Una colonna sola e due viste alternate: l'elenco riempie lo schermo, la
@@ -198,10 +214,11 @@ footer { padding: 9px var(--gutter); border-top: 1px solid var(--rule); font-siz
   :root { --gutter: 16px; }
   body { height: auto; display: block; }
 
-  header { padding: 10px var(--gutter); }
+  header { padding: 10px 68px 10px var(--gutter); }
+  .corner { width: 60px; height: 60px; }
   header h1 { font-size: 28px; }
   header .sub { font-size: 17px; }
-  header nav { margin-left: 0; flex: 1 1 100%; font-size: 14px; }
+  header nav { margin: 0 -52px 0 0; flex: 1 1 calc(100% + 52px); font-size: 14px; }
 
   #home { display: block; overflow: visible; }
   .map { height: auto; max-height: none; width: 100%; max-width: 520px; margin: 0 auto 24px; }
