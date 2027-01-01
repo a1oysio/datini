@@ -2,8 +2,10 @@
 Parma, Piacenza e Reggio Emilia, su CSV veri in tests/fixtures/.  ``python -m tests.test_portale``.
 """
 import tempfile
-from datetime import date
+from dataclasses import replace
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from exchanges.cuneo import parser as cuneo
@@ -16,7 +18,8 @@ from exchanges.portale import parser as portale
 from exchanges.portale import fetcher
 from exchanges.portale.fetcher import parse_index
 from exchanges.reggio_emilia import parser as reggio_emilia
-from pipeline import csvstore
+from pipeline import bologna, csvstore
+from pipeline.pavia import PAVIA
 
 ROOT = Path(__file__).parent
 FIXTURES = ROOT / "fixtures"
@@ -62,9 +65,32 @@ def test_blocked_server():
         return got, waits
 
     # Cade a meta': aspetta e riprende.  Mai risposto, o caduto del tutto: errore.
-    assert run("a", None, "b") == (["a", "b"], [60])
+    pause = fetcher.PAUSE
+    assert run("a", None, "b") == (["a", "b"], [pause, 60])
     assert run(None) == (["errore"], [])
-    assert run("a", None, None, None) == (["a", "errore"], [60, 180])
+    assert run("a", None, None, None) == (["a", "errore"], [pause, 60, 180])
+
+
+def test_weekly_recheck():
+    lunedi = datetime(2027, 1, 4, 14)
+    assert bologna.recheck_today(PAVIA, lunedi)
+    assert not bologna.recheck_today(PAVIA, lunedi.replace(hour=0))
+    assert not bologna.recheck_today(PAVIA, lunedi.replace(day=5))
+    assert bologna.recheck_today(bologna.BOLOGNA, lunedi.replace(hour=0))
+
+    # Gli altri giorni: la data nuova e il numero uscito in ritardo, non i gia' visti.
+    meta = csvstore.read_meta(DATASET / "pavia" / "meta.json")
+    last, number = date.fromisoformat(meta["last_date"]), meta["last_issue_number"]
+    listed = [fetcher.Bulletin(number - 1, last, "28", "visto"), fetcher.Bulletin(number, last, "28", "visto"),
+              fetcher.Bulletin(number + 1, last - timedelta(2), "27", "in ritardo"),
+              fetcher.Bulletin(number + 2, last + timedelta(7), "28", "nuovo")]
+    for only_unseen, want in (True, ["in ritardo", "nuovo"]), (False, ["in ritardo", "visto", "visto", "nuovo"]):
+        asked = []
+        fake = SimpleNamespace(list_bulletins=lambda: sorted(listed, key=lambda b: (b.date, b.number)),
+                               fetch=lambda b, *_, **__: (200, asked.append(b.url) or Path(b.filename)))
+        with patch.object(bologna, "merge", return_value={"failed": 0, "new_rows": 0, "before": {}, "origin": {}}):
+            bologna.update(DATASET / "pavia", Path("unused"), 30, 0, True, replace(PAVIA, fetcher=fake), only_unseen)
+        assert asked == want
 
 
 def test_first_bulletin():

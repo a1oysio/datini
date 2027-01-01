@@ -726,23 +726,27 @@ portale comune a più Camere di Commercio: indice, download e parser stanno in
 del percorso di ognuna (`ROOTS`) e le diciture unite (`aliases.py`). Una categoria nuova va aggiunta a mano
 a `CATEGORIES`: il numero è nell'indirizzo della pagina (`?category=…`).
 
-Ogni aggiornamento ricontrolla 30 listini e non 3, perché le categorie escono in giorni
-diversi: una in ritardo ha una data già superata dalle altre.
+Ogni aggiornamento scarica solo i listini mai visti: quelli con una data nuova, o con un
+numero oltre l'ultimo se escono in ritardo. Gli ultimi 30 si ricontrollano **una volta a
+settimana**, un giorno per borsa da lunedì (Pavia) a venerdì (Reggio Emilia), nell'esecuzione
+di giorno (`recheck_day`): una rettifica della fonte arriva quindi con qualche giorno di
+ritardo. `--recheck 30` lo forza.
 
 Le cinque borse stanno su **un solo server**, che dal 31 dicembre 2026 dopo una trentina di
 connessioni ravvicinate smette di rispondere per qualche minuto. Per questo il fetcher usa
-una connessione sola e, se cade, aspetta e riprende dallo stesso listino.
+una connessione sola, lascia 10 secondi fra una richiesta e l'altra (`PAUSE`) e, se la
+connessione cade, aspetta e riprende dallo stesso listino.
 
 ```bash
-python -m exchanges.pavia.fetcher --dest data/pavia     # ~3100 CSV, meno di un'ora
+python -m exchanges.pavia.fetcher --dest data/pavia     # ~3100 CSV, 9-10 ore, riprendibile
 python -m pipeline.rebuild --exchange pavia
-python -m exchanges.cuneo.fetcher --dest data/cuneo     # ~6400 CSV, un'ora e mezza
+python -m exchanges.cuneo.fetcher --dest data/cuneo     # ~6400 CSV, circa 20 ore, riprendibile
 python -m pipeline.rebuild --exchange cuneo
-python -m exchanges.parma.fetcher --dest data/parma     # ~1100 CSV, mezz'ora
+python -m exchanges.parma.fetcher --dest data/parma     # ~1100 CSV, oltre 3 ore
 python -m pipeline.rebuild --exchange parma
-python -m exchanges.piacenza.fetcher --dest data/piacenza     # ~400 CSV
+python -m exchanges.piacenza.fetcher --dest data/piacenza     # ~400 CSV, oltre un'ora
 python -m pipeline.rebuild --exchange piacenza
-python -m exchanges.reggio_emilia.fetcher --dest data/reggio-emilia     # ~430 CSV
+python -m exchanges.reggio_emilia.fetcher --dest data/reggio-emilia     # ~430 CSV, oltre un'ora
 python -m pipeline.rebuild --exchange reggio-emilia
 python -m tests.test_portale
 ```

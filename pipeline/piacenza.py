@@ -13,7 +13,8 @@ from exchanges.piacenza import fetcher, parser
 from pipeline import bologna
 
 # I listini escono in giorni diversi: uno in ritardo ha una data gia' superata dagli altri.
-PIACENZA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30)
+PIACENZA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30,
+                          recheck_day=3)     # giovedi': un giorno a testa, il server e' lo stesso
 
 
 def main_update(args) -> int:

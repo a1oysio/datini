@@ -53,12 +53,14 @@ Prices = dict[tuple[str, str], tuple[Optional[float], Optional[float]]]
 class Source:
     """Una borsa a listini senza codici: il modulo con nome e licenza, il fetcher (con
     ``list_bulletins`` e ``fetch``), il parser (con ``parse_file``), l'estensione dei
-    listini e quanti ricontrollarne a ogni aggiornamento."""
+    listini e quanti ricontrollarne a ogni aggiornamento.  Con ``recheck_day`` (0 = lunedi')
+    il ricontrollo si fa solo quel giorno: gli altri bastano i listini mai visti."""
     exchange: ModuleType
     fetcher: ModuleType
     parser: ModuleType
     suffix: str = ".pdf"
     recheck: int = RECHECK_ISSUES
+    recheck_day: Optional[int] = None
 
 
 BOLOGNA = Source(exchange, fetcher, parser)
@@ -179,9 +181,16 @@ def rebuild(src: Path, dataset: Path, source: Source = BOLOGNA) -> dict:
     return stats
 
 
+def recheck_today(source: Source, now: datetime) -> bool:
+    # Di giorno soltanto: le esecuzioni sono due, e quella della sera parte anche dopo mezzanotte.
+    return source.recheck_day is None or (now.weekday() == source.recheck_day and 6 <= now.hour < 20)
+
+
 def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
-           sleep: float = 1.0, dry_run: bool = False, source: Source = BOLOGNA) -> dict:
-    """Scarica i listini nuovi, ricontrolla gli ultimi e li unisce ai CSV."""
+           sleep: float = 1.0, dry_run: bool = False, source: Source = BOLOGNA,
+           only_unseen: bool = False) -> dict:
+    """Scarica i listini nuovi, ricontrolla gli ultimi e li unisce ai CSV.  ``only_unseen``:
+    degli ultimi solo quelli usciti in ritardo, con un numero oltre l'ultimo acquisito."""
     meta = csvstore.read_meta(dataset / "meta.json")
     prices = csvstore.read_prices(dataset / "prices")
     book = Codebook(csvstore.read_products(dataset / "products.csv"))
@@ -196,6 +205,8 @@ def update(dataset: Path, staging: Path, recheck: int = RECHECK_ISSUES,
         # Bologna e Foggia nel dicembre 2026), non una settimana senza listini.
         raise SystemExit(f"nessun listino nell'indice {source.exchange.SOURCE_URL}")
     old = [b for b in bulletins if b.date.isoformat() <= last][-recheck:] if recheck else []
+    if only_unseen:
+        old = [b for b in old if b.number > meta["last_issue_number"]]
     new = [b for b in bulletins if b.date.isoformat() > last]
 
     files: list[Path] = []
@@ -240,7 +251,8 @@ def main_update(args, source: Source = BOLOGNA) -> int:
     with tempfile.TemporaryDirectory() as tmp:
         stats = update(args.dataset, args.staging or Path(tmp),
                        source.recheck if args.recheck is None else args.recheck,
-                       args.sleep, args.dry_run, source)
+                       args.sleep, args.dry_run, source,
+                       args.recheck is None and not recheck_today(source, datetime.now(timezone.utc)))
     print(
         f"  listini ricontroll.: {stats['rechecked']}\n"
         f"  listini nuovi      : {stats['downloaded']}\n"

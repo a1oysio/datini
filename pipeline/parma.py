@@ -13,7 +13,8 @@ from exchanges.parma import fetcher, parser
 from pipeline import bologna
 
 # I listini escono in giorni diversi: uno in ritardo ha una data gia' superata dagli altri.
-PARMA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30)
+PARMA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30,
+                       recheck_day=2)     # mercoledi': un giorno a testa, il server e' lo stesso
 
 
 def main_update(args) -> int:

@@ -14,7 +14,8 @@ from pipeline import bologna
 
 # Piu' largo che altrove: i listini settimanali e quelli mensili escono in giorni diversi,
 # e uno in ritardo ha una data gia' superata dagli altri.  Un mese ne conta una ventina.
-CUNEO = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30)
+CUNEO = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30,
+                       recheck_day=1)     # martedi': un giorno a testa, il server e' lo stesso
 
 
 def main_update(args) -> int:

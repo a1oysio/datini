@@ -13,7 +13,8 @@ from exchanges.reggio_emilia import fetcher, parser
 from pipeline import bologna
 
 # I listini escono in giorni diversi: uno in ritardo ha una data gia' superata dagli altri.
-REGGIO_EMILIA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30)
+REGGIO_EMILIA = bologna.Source(exchange, fetcher, parser, suffix=".csv", recheck=30,
+                               recheck_day=4)     # venerdi': un giorno a testa, il server e' lo stesso
 
 
 def main_update(args) -> int:

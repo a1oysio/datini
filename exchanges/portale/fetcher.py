@@ -51,6 +51,10 @@ def parse_index(page: str, base: str, category: str) -> list[Bulletin]:
             for n, label in _LIST.findall(page)]
 
 
+# Secondi fra una richiesta e l'altra: le borse del portale stanno su un server solo, di
+# enti pubblici, e non abbiamo fretta.
+PAUSE = 10.0
+
 _session = None     # la connessione aperta; None finche' il server non ha risposto
 
 
@@ -61,6 +65,8 @@ def _get(url: str, timeout: float):
     server che non ha mai risposto e' invece un guasto, e non si aspetta."""
     import requests
     global _session
+    if _session is not None:
+        time.sleep(PAUSE)
     for wait in (60, 180, None):
         session = _session or requests.Session()
         try:
@@ -75,8 +81,7 @@ def _get(url: str, timeout: float):
             return resp
 
 
-def list_bulletins(base: str, categories: dict[str, str], timeout: float = 30.0,
-                   sleep: float = 0.5) -> list[Bulletin]:
+def list_bulletins(base: str, categories: dict[str, str], timeout: float = 30.0) -> list[Bulletin]:
     """I listini di tutte le categorie (numero -> sezione del sito), dal piu' vecchio."""
     out: list[Bulletin] = []
     for cat, section in categories.items():
@@ -87,7 +92,6 @@ def list_bulletins(base: str, categories: dict[str, str], timeout: float = 30.0,
         if not found:
             raise ValueError(f"nessun listino in {url}: la pagina e' cambiata?")
         out += found
-        time.sleep(sleep)
     return sorted(out, key=lambda b: (b.date, b.number))
 
 
