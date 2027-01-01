@@ -73,18 +73,13 @@ async function boot() {
 
   document.title = `${EXCHANGE.name} — SPAI`;
   $('#exchange').hidden = false;
-  // Gli indici vengono da più borse: niente città, niente CSV unico, niente conteggi.
-  const isIndex = EXCHANGE.slug === 'indici';
-  $('#crumb-city').hidden = $('#stats').hidden = isIndex;
-  if (!isIndex) {
-    $('#crumb-place').textContent = EXCHANGE.place;
-    $('#crumb-place').href = placeUrl(EXCHANGE.place);
-    $('#nav-csv').href = `${REPO}/tree/main/dataset/${EXCHANGE.slug}`;
-    // Generato al deploy da pipeline.publish: prezzi e anagrafica in un CSV solo.
-    $('#nav-bulk').href = `${API}/all.csv.gz`;
-    $('#nav-bulk').hidden = false;
-  }
+  $('#crumb-place').textContent = EXCHANGE.place;
+  $('#crumb-place').href = placeUrl(EXCHANGE.place);
   $('#crumb-section').textContent = EXCHANGE.section;
+  $('#nav-csv').href = `${REPO}/tree/main/dataset/${EXCHANGE.slug}`;
+  // Generato al deploy da pipeline.publish: prezzi e anagrafica in un CSV solo.
+  $('#nav-bulk').href = `${API}/all.csv.gz`;
+  $('#nav-bulk').hidden = false;
   if (EXCHANGE.source_url) {
     $('#nav-source').href = EXCHANGE.source_url;
     $('#nav-source').hidden = false;
@@ -162,8 +157,6 @@ async function bootHome(params) {
   $('#pins-north').innerHTML = north.map((x) => pin(x, NORTH)).join('');
   $('#nord img').style = boxStyle(NORTH, MAP);
 
-  renderTickers();
-
   const show = () => showPlace(places);
   $('#home').addEventListener('click', (e) => {
     const pin = e.target.closest('[data-place]');
@@ -178,36 +171,6 @@ async function bootHome(params) {
   });
   window.addEventListener('popstate', show);
   show();
-}
-
-// Gli indici nazionali sopra la presentazione. Se mancano, la pagina resta com'era.
-async function renderTickers() {
-  const data = await fetchJson('api/indici/index.json').catch(() => null);
-  if (!data) return;
-  $('#tickers').innerHTML = `
-    <h3>I prezzi in Italia</h3>
-    ${data.products.map((p) => `
-      <a class="ticker" href="?b=indici&p=${p.code}">
-        <b>${escapeHtml(p.name)}</b>
-        <span class="v">${fmtPrice(p.now[0])} <small>${escapeHtml(p.unit)}</small></span>
-        <span class="m">${tickerNote(p)}</span>
-      </a>`).join('')}`;
-  $('#tickers').hidden = false;
-}
-
-function tickerNote(p) {
-  if (p.last < p.listed) return `ora non quotata, ultimo valore del ${fmtDate(p.last)}`;
-  return [
-    p.before && `${percentHtml(p.now[0], p.before[0])} in 7 giorni`,
-    p.year != null && `${percentHtml(p.now[0], p.year)} in un anno`,
-    `${p.markets.filter((m) => m.live).length} piazze, al ${fmtDate(p.last)}`,
-  ].filter(Boolean).join(' · ');
-}
-
-function percentHtml(now, before) {
-  const d = Math.round(1000 * (now / before - 1)) / 10;
-  const text = d === 0 ? '=' : `${d > 0 ? '▲ +' : '▼ −'}${fmtPrice(Math.abs(d))}%`;
-  return `<span class="chg">${text}</span>`;
 }
 
 const placeUrl = (place) => `./?c=${encodeURIComponent(place.toLowerCase())}`;
@@ -352,7 +315,7 @@ function priceHtml(p) {
   // Ancora nel listino ma non quotata (le olive fuori stagione): l'ultimo
   // prezzo è vecchio, e lo si dice invece di mostrarne la variazione.
   if (p.listed && p.last < p.listed) return `${price} ${escapeHtml(p.unit)} · ora non quotato`;
-  return `${price} ${escapeHtml(p.unit)} ${changeHtml(p.now, p.before)}${p.markets && p.before ? ' in 7 giorni' : ''}`;
+  return `${price} ${escapeHtml(p.unit)} ${changeHtml(p.now, p.before)}`;
 }
 
 function changeHtml(now, before) {
@@ -402,7 +365,6 @@ async function select(code) {
   ensureChart();
   applyRange();
   renderFacts();
-  renderMarkets();
 }
 
 function ensureChart() {
@@ -539,25 +501,23 @@ function periodOf(iso, mode) {
 // Da rilevazioni a periodi. Minimo e massimo sono gli estremi toccati nel
 // periodo; la linea e' la media delle rilevazioni, non il centro della banda:
 // un mese con tre settimane a 200 e una a 300 vale 225, non 250.
-// Il valore di una rilevazione: il centro fra minimo e massimo, o la mediana delle piazze
-// che gli indici portano come quarto valore.
-const midOf = (lo, hi, median) => median ?? ((lo != null && hi != null) ? (lo + hi) / 2 : (lo ?? hi));
-
 function aggregate(pts, mode) {
+  const midOf = (lo, hi) => (lo != null && hi != null) ? (lo + hi) / 2 : (lo ?? hi);
+
   if (!mode) {
-    return pts.map(([d, lo, hi, median]) => (
-      { time: d, label: d, low: lo ?? hi, high: hi ?? lo, mid: midOf(lo, hi, median), n: 1 }
+    return pts.map(([d, lo, hi]) => (
+      { time: d, label: d, low: lo ?? hi, high: hi ?? lo, mid: midOf(lo, hi), n: 1 }
     ));
   }
 
   const acc = new Map();
-  for (const [d, lo, hi, median] of pts) {
+  for (const [d, lo, hi] of pts) {
     const { time, label } = periodOf(d, mode);
     let b = acc.get(time);
     if (!b) { b = { time, label, low: Infinity, high: -Infinity, sum: 0, n: 0 }; acc.set(time, b); }
     b.low = Math.min(b.low, lo ?? hi);
     b.high = Math.max(b.high, hi ?? lo);
-    b.sum += midOf(lo, hi, median);
+    b.sum += midOf(lo, hi);
     b.n += 1;
   }
   return [...acc.values()]
@@ -609,14 +569,13 @@ function updateLegend(hover) {
     : fmtPrice(b.high ?? b.low);
   const quante = b.n > 1 ? ` <i>(${b.n} rilevazioni)</i>` : '';
   const coda = hover ? '' : (bucket ? ' <i>(ultimo periodo)</i>' : ' <i>(ultima rilevazione)</i>');
-  const value = current.markets
-    ? `<b>${fmtPrice(b.mid)}</b> ${current.unit}, piazze ${span}` : `<b>${span}</b> ${current.unit}`;
-  $('#legend').innerHTML = `${b.label} &nbsp; ${value}${quante}${coda}`;
+  $('#legend').innerHTML =
+    `${b.label} &nbsp; <b>${span}</b> ${current.unit}${quante}${coda}`;
 }
 
 function renderFacts() {
   const vals = currentPoints
-    .map(([, lo, hi, median]) => midOf(lo, hi, median))
+    .map(([, lo, hi]) => (lo != null && hi != null) ? (lo + hi) / 2 : (lo ?? hi))
     .filter((v) => v != null)
     .sort((a, b) => a - b);
   const median = vals.length ? vals[Math.floor(vals.length / 2)] : null;
@@ -642,37 +601,9 @@ function renderFacts() {
   }
 }
 
-// Solo per gli indici: da quali prezzi viene il valore, e quanto ogni piazza se ne scosta.
-function renderMarkets() {
-  const box = $('#markets');
-  box.hidden = !current.markets;
-  if (!current.markets) return;
-  const index = current.now[0];
-  const gap = (m) => {
-    if (!m.live) return 'fuori dal calcolo: prezzo vecchio';
-    const d = Math.round(100 * (midOf(...m.price) - index)) / 100;
-    return d === 0 ? '=' : `${d > 0 ? '+' : '−'}${fmtPrice(Math.abs(d))}`;
-  };
-  const span = ([lo, hi]) => lo === hi ? fmtPrice(lo) : `${fmtPrice(lo)} – ${fmtPrice(hi)}`;
-  box.innerHTML = `
-    <table>
-      <caption>Le piazze dell'indice, dalla più cara</caption>
-      <thead><tr><th>Piazza</th><th>${escapeHtml(current.unit)}</th><th>Listino del</th><th>Sull'indice</th></tr></thead>
-      <tbody>${current.markets.map((m) => `
-        <tr><td><a href="?b=${m.exchange}&p=${m.code}">${escapeHtml(m.name)}</a></td>
-          <td>${span(m.price)}</td><td>${fmtDate(m.date)}</td><td>${gap(m)}</td></tr>`).join('')}
-      </tbody>
-    </table>
-    <p>${escapeHtml(EXCHANGE.publisher)}.</p>
-    <ul>${EXCHANGE.notes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}</ul>
-    <p>Licenza dei dati: ${escapeHtml(EXCHANGE.license)}.</p>`;
-}
-
 function downloadCsv() {
-  const isIndex = Boolean(current.markets);
-  const rows = [['date', 'low', 'high', ...(isIndex ? ['index'] : []), 'unit']]
-    .concat(currentPoints.map(([d, lo, hi, median]) =>
-      [d, lo ?? '', hi ?? '', ...(isIndex ? [median] : []), current.unit]));
+  const rows = [['date', 'low', 'high', 'unit']]
+    .concat(currentPoints.map(([d, lo, hi]) => [d, lo ?? '', hi ?? '', current.unit]));
   const blob = new Blob([rows.map((r) => r.join(',')).join('\n')],
                         { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a');

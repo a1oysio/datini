@@ -8,8 +8,7 @@ inaccettabile.
 Ogni cartella di ``dataset/`` e' una borsa e finisce in ``api/<borsa>/``; in
 cima, ``api/index.json`` le elenca tutte per la prima pagina del sito.  Accanto
 alle serie, ``api/<borsa>/all.csv.gz`` e' l'intera borsa in un file solo, gia'
-unita all'anagrafica: per chi vuole i dati e non il grafico.  ``api/indici/`` ha la
-stessa forma ma viene da piu' borse insieme: vedi ``pipeline/indices.py``.
+unita all'anagrafica: per chi vuole i dati e non il grafico.
 
     python -m pipeline.publish
 """
@@ -24,7 +23,7 @@ import shutil
 from collections import defaultdict
 from pathlib import Path
 
-from pipeline import csvstore, energia, indices, paths
+from pipeline import csvstore, energia, paths
 
 
 def read_exchange(dataset: Path) -> dict:
@@ -151,10 +150,6 @@ def main() -> int:
         json.dumps({"exchanges": exchanges}, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    # Fuori da api/index.json: non sono una borsa e non hanno un punto sulla mappa.
-    print("  Indici SPAI")
-    for ticker, n in indices.publish(args.datasets, args.out / indices.SLUG).items():
-        print(f"    {ticker:<19}: {n} giorni")
     size = sum(f.stat().st_size for f in args.out.rglob("*") if f.is_file())
     print(f"  peso totale        : {size/1024/1024:.1f} MB in {args.out}")
     return 0

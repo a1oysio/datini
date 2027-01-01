@@ -56,21 +56,6 @@ li mantiene aggiornati.
 I conteggi aggiornati (prodotti, rilevazioni, ultimo bollettino) sono in
 `dataset/<borsa>/meta.json`, rigenerato a ogni aggiornamento.
 
-## Gli indici SPAI
-
-Un prezzo nazionale per prodotto, calcolato dalle piazze che lo quotano: per ora
-**soia** (`SPAI-SOIA`, dal 2009) e **mais** (`SPAI-MAIS`, dal 2004), in euro per
-tonnellata. Si aggiornano ogni giorno in cui almeno una piazza pubblica il listino.
-
-Il metodo: di ogni piazza si prende l'ultimo prezzo (a metà fra minimo e massimo),
-se non ha più di 28 giorni; con almeno tre piazze l'indice è la mediana. Quando le
-borse smettono di quotare, come d'estate per la soia, l'indice si ferma. I panieri,
-solo merce nazionale e convenzionale, e il calcolo sono in
-[`pipeline/indices.py`](pipeline/indices.py).
-
-È un'elaborazione di SPAI, non una quotazione ufficiale: vedi
-[DISCLAIMER.md](DISCLAIMER.md#gli-indici-spai).
-
 ## I dati
 
 ```
@@ -143,8 +128,6 @@ L'indirizzo base è `https://spai.markets/api/`.
 | `<borsa>/index.json` | La scheda della borsa e il catalogo: `{"exchange": …, "products": [{code, name, path, group, category, unit, n, first, last}]}` |
 | `<borsa>/series/<code>.json` | Una serie: `{"code", "name", "unit", "points": [[data, minimo, massimo], …]}`, solo le rilevazioni quotate |
 | `<borsa>/all.csv.gz` | La borsa intera in CSV, vedi sopra |
-| `indici/index.json` | Gli indici SPAI, con le piazze di ciascuno e il loro ultimo prezzo |
-| `indici/series/<ticker>.json` | Un indice: `"points": [[data, piazza più bassa, piazza più alta, mediana], …]` |
 
 Per i petroliferi ogni prodotto diventa tre serie, `<code>-netto`,
 `<code>-accisa` e `<code>-consumo`, con minimo uguale al massimo. Questi nomi e

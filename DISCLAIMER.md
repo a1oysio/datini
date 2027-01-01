@@ -27,21 +27,6 @@ Milano in [`dataset/milano/README.md`](dataset/milano/README.md), quelli di Pavi
 [`dataset/bolzano/README.md`](dataset/bolzano/README.md), quelli di Catanzaro in
 [`dataset/catanzaro/README.md`](dataset/catanzaro/README.md).
 
-## Gli indici SPAI
-
-`SPAI-SOIA` e `SPAI-MAIS` non sono pubblicati da nessuna borsa: li calcola questo
-progetto dai listini, e valgono come informazione. Non sono una quotazione ufficiale
-né un indice di riferimento per contratti o strumenti finanziari.
-
-- Le piazze non quotano tutte alle stesse condizioni: a Bologna, per esempio, il mais è
-  franco arrivo. Parte della differenza fra una piazza e l'altra viene da qui.
-- Le piazze del paniere aumentano negli anni, da tre a nove o più: i valori più vecchi
-  poggiano su meno prezzi.
-- Se una borsa corregge un listino, cambia anche l'indice di quei giorni.
-- Entrano listini con condizioni di riuso diverse, che restano quelle di ogni borsa:
-  Torino e Treviso sono CC BY-NC-ND 3.0 IT (nessun uso commerciale, nessuna opera
-  derivata), Milano vieta la rivendita.
-
 ## Cosa il progetto modifica rispetto alla fonte
 
 I file XML della borsa non contengono un campo per l'unità di misura: è scritta
